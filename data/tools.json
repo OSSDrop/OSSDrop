@@ -4604,5 +4604,20 @@
       }
     ],
     "added": "2026-11-30"
+  },
+  {
+    "name": "Soloknuckle",
+    "repo": "z99wE/soloknuckle",
+    "homepage": "https://github.com/z99wE/soloknuckle",
+    "category": "developer-tools-cli",
+    "description": "Local production-hygiene gate for AI coding agents: secret scanning, command firewall, test-quality scoring and MCP verdicts.",
+    "license": "ISC",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/z99wE/soloknuckle#readme"
+      }
+    ],
+    "added": "2026-11-30"
   }
 ]
