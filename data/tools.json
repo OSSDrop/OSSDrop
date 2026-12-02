@@ -4634,5 +4634,14 @@
       }
     ],
     "added": "2026-11-30"
+  },
+  {
+    "name": "Agent Barn",
+    "repo": "aai-labs/agent-barn",
+    "homepage": "https://agentbarn.dev",
+    "category": "ai-coding-agents",
+    "description": "Control plane for AI agents on your own Kubernetes: chat in Slack or Teams; every call, log and cost is recorded.",
+    "license": "Apache-2.0",
+    "added": "2026-11-30"
   }
 ]
