@@ -4619,5 +4619,20 @@
       }
     ],
     "added": "2026-11-30"
+  },
+  {
+    "name": "TheoremOS",
+    "repo": "HuggingMath/theorem-os",
+    "homepage": "https://theoremos.top/en/",
+    "category": "science-education",
+    "description": "Gives mathematics researchers a web workbench and Linux CLI to explore agent-generated proof candidates and verify them with Lean 4.",
+    "license": "AGPL-3.0-only",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/HuggingMath/theorem-os/blob/main/README.md#quick-start"
+      }
+    ],
+    "added": "2026-11-30"
   }
 ]
