@@ -4580,5 +4580,14 @@
       }
     ],
     "added": "2026-11-29"
+  },
+  {
+    "name": "ChatTable",
+    "repo": "Garyxie-ing/chattable",
+    "homepage": "https://garyxie-ing.github.io/chattable/",
+    "category": "communication-social",
+    "description": "Multi-AI group chat: GPT, Claude, DeepSeek and more discuss in one room, with meeting modes and auto minutes.",
+    "license": "MIT",
+    "added": "2026-11-29"
   }
 ]
