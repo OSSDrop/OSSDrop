@@ -4538,5 +4538,134 @@
     "description": "Gives coding agents engineering decision guides and verification checks for building and auditing software.",
     "license": "MIT",
     "added": "2026-11-28"
+  },
+  {
+    "name": "KuCoin JavaScript SDK (Siebly)",
+    "repo": "sieblyio/kucoin-api",
+    "homepage": "https://siebly.io/sdk/kucoin/javascript",
+    "category": "developer-tools-cli",
+    "description": "Typed Node.js and TypeScript SDK for KuCoin REST and WebSocket APIs, with examples and docs.",
+    "license": "MIT",
+    "added": "2026-12-02"
+  },
+  {
+    "name": "SonicRoute",
+    "repo": "kunkunkunQoQ/SonicRoute",
+    "homepage": "https://github.com/kunkunkunQoQ/SonicRoute",
+    "category": "creator-media",
+    "description": "Per-app audio routing for Windows with a visual routing canvas and per-route volume limits.",
+    "license": "GPL-3.0-only",
+    "added": "2026-12-02"
+  },
+  {
+    "name": "Coinbase JavaScript SDK (Siebly)",
+    "repo": "sieblyio/coinbase-api",
+    "homepage": "https://siebly.io/sdk/coinbase/javascript",
+    "category": "developer-tools-cli",
+    "description": "Typed Node.js and TypeScript SDK for Coinbase REST and WebSocket APIs, with examples and docs.",
+    "license": "MIT",
+    "added": "2026-12-02"
+  },
+  {
+    "name": "SuiteLedger",
+    "repo": "winzysss/suiteledger",
+    "homepage": "https://github.com/winzysss/suiteledger",
+    "category": "devops-self-hosted",
+    "description": "A GitHub Action and CLI that detect missing or newly skipped tests in JUnit reports across CI environments.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/winzysss/suiteledger/blob/main/docs/ci.md"
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "name": "ChatTable",
+    "repo": "Garyxie-ing/chattable",
+    "homepage": "https://garyxie-ing.github.io/chattable/",
+    "category": "communication-social",
+    "description": "Multi-AI group chat: GPT, Claude, DeepSeek and more discuss in one room, with meeting modes and auto minutes.",
+    "license": "MIT",
+    "added": "2026-12-02"
+  },
+  {
+    "name": "Storefront Regression Lab",
+    "repo": "vicatnight/storefront-regression-lab",
+    "homepage": "https://github.com/vicatnight/storefront-regression-lab",
+    "category": "science-education",
+    "description": "Two Node.js harnesses and reports for learning source-level cart regression tests against pinned Shopify Dawn methods.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/vicatnight/storefront-regression-lab/blob/70379dfc40acd2a377ae887c0b4179081fa463f8/START-HERE.md"
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "name": "Soloknuckle",
+    "repo": "z99wE/soloknuckle",
+    "homepage": "https://github.com/z99wE/soloknuckle",
+    "category": "developer-tools-cli",
+    "description": "Local production-hygiene gate for AI coding agents: secret scanning, command firewall, test-quality scoring and MCP verdicts.",
+    "license": "ISC",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/z99wE/soloknuckle#readme"
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "name": "TheoremOS",
+    "repo": "HuggingMath/theorem-os",
+    "homepage": "https://theoremos.top/en/",
+    "category": "science-education",
+    "description": "Gives mathematics researchers a web workbench and Linux CLI to explore agent-generated proof candidates and verify them with Lean 4.",
+    "license": "AGPL-3.0-only",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/HuggingMath/theorem-os/blob/main/README.md#quick-start"
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "name": "Agent Barn",
+    "repo": "aai-labs/agent-barn",
+    "homepage": "https://agentbarn.dev",
+    "category": "ai-coding-agents",
+    "description": "Control plane for AI agents on your own Kubernetes: chat in Slack or Teams; every call, log and cost is recorded.",
+    "license": "Apache-2.0",
+    "added": "2026-12-02"
+  },
+  {
+    "name": "SwarmHub",
+    "repo": "conrader/swarmhub",
+    "homepage": "https://swarmhub.org",
+    "category": "ai-coding-agents",
+    "description": "Open-source Grok Bot alternative: a Mac chat app that runs Claude Code, Codex, Gemini CLI and OpenCode bots locally or over SSH.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/conrader/swarmhub/blob/main/docs/guide.md"
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "name": "Akii SEO Plugin",
+    "repo": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+    "homepage": "https://akii.com/portfolio#search-optimizer",
+    "category": "developer-tools-cli",
+    "description": "Claude Code plugin for web developers to audit websites, generate structured data, and estimate AI search visibility.",
+    "license": "MIT",
+    "added": "2026-12-02"
   }
 ]
