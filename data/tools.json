@@ -4556,5 +4556,14 @@
     "description": "Per-app audio routing for Windows with a visual routing canvas and per-route volume limits.",
     "license": "GPL-3.0-only",
     "added": "2026-11-29"
+  },
+  {
+    "name": "Coinbase JavaScript SDK (Siebly)",
+    "repo": "sieblyio/coinbase-api",
+    "homepage": "https://siebly.io/sdk/coinbase/javascript",
+    "category": "developer-tools-cli",
+    "description": "Typed Node.js and TypeScript SDK for Coinbase REST and WebSocket APIs, with examples and docs.",
+    "license": "MIT",
+    "added": "2026-11-29"
   }
 ]
