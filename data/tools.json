@@ -4643,5 +4643,20 @@
     "description": "Control plane for AI agents on your own Kubernetes: chat in Slack or Teams; every call, log and cost is recorded.",
     "license": "Apache-2.0",
     "added": "2026-11-30"
+  },
+  {
+    "name": "SwarmHub",
+    "repo": "conrader/swarmhub",
+    "homepage": "https://swarmhub.org",
+    "category": "ai-coding-agents",
+    "description": "Open-source Grok Bot alternative: a Mac chat app that runs Claude Code, Codex, Gemini CLI and OpenCode bots locally or over SSH.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/conrader/swarmhub/blob/main/docs/guide.md"
+      }
+    ],
+    "added": "2026-11-30"
   }
 ]
