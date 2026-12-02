@@ -4589,5 +4589,20 @@
     "description": "Multi-AI group chat: GPT, Claude, DeepSeek and more discuss in one room, with meeting modes and auto minutes.",
     "license": "MIT",
     "added": "2026-11-29"
+  },
+  {
+    "name": "Storefront Regression Lab",
+    "repo": "vicatnight/storefront-regression-lab",
+    "homepage": "https://github.com/vicatnight/storefront-regression-lab",
+    "category": "science-education",
+    "description": "Two Node.js harnesses and reports for learning source-level cart regression tests against pinned Shopify Dawn methods.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/vicatnight/storefront-regression-lab/blob/70379dfc40acd2a377ae887c0b4179081fa463f8/START-HERE.md"
+      }
+    ],
+    "added": "2026-11-30"
   }
 ]
