@@ -4547,5 +4547,14 @@
     "description": "Typed Node.js and TypeScript SDK for KuCoin REST and WebSocket APIs, with examples and docs.",
     "license": "MIT",
     "added": "2026-11-28"
+  },
+  {
+    "name": "SonicRoute",
+    "repo": "kunkunkunQoQ/SonicRoute",
+    "homepage": "https://github.com/kunkunkunQoQ/SonicRoute",
+    "category": "creator-media",
+    "description": "Per-app audio routing for Windows with a visual routing canvas and per-route volume limits.",
+    "license": "GPL-3.0-only",
+    "added": "2026-11-29"
   }
 ]
