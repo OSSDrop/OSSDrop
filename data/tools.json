@@ -4565,5 +4565,20 @@
     "description": "Typed Node.js and TypeScript SDK for Coinbase REST and WebSocket APIs, with examples and docs.",
     "license": "MIT",
     "added": "2026-11-29"
+  },
+  {
+    "name": "SuiteLedger",
+    "repo": "winzysss/suiteledger",
+    "homepage": "https://github.com/winzysss/suiteledger",
+    "category": "devops-self-hosted",
+    "description": "A GitHub Action and CLI that detect missing or newly skipped tests in JUnit reports across CI environments.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/winzysss/suiteledger/blob/main/docs/ci.md"
+      }
+    ],
+    "added": "2026-11-29"
   }
 ]
