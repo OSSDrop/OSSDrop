@@ -4658,5 +4658,14 @@
       }
     ],
     "added": "2026-11-30"
+  },
+  {
+    "name": "Akii SEO Plugin",
+    "repo": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+    "homepage": "https://akii.com/portfolio#search-optimizer",
+    "category": "developer-tools-cli",
+    "description": "Claude Code plugin for web developers to audit websites, generate structured data, and estimate AI search visibility.",
+    "license": "MIT",
+    "added": "2026-12-01"
   }
 ]
