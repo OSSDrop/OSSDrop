@@ -4667,5 +4667,14 @@
     "description": "Claude Code plugin for web developers to audit websites, generate structured data, and estimate AI search visibility.",
     "license": "MIT",
     "added": "2026-12-02"
+  },
+  {
+    "name": "TrueDraft CAD",
+    "repo": "truedraftcad/truedraft-cad",
+    "homepage": "https://www.truedraftcad.com",
+    "category": "creator-media",
+    "description": "Browser 2D/3D architectural floor plan CAD studio that exports AutoCAD DXF, vector Blueprint PDF, 3D OBJ, and watertight STL.",
+    "license": "AGPL-3.0",
+    "added": "2026-12-04"
   }
 ]
