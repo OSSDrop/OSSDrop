@@ -4667,5 +4667,14 @@
     "description": "Claude Code plugin for web developers to audit websites, generate structured data, and estimate AI search visibility.",
     "license": "MIT",
     "added": "2026-12-02"
-  }
+  },
+  {
+    "name": "Hearl",
+    "repo": "io-oi-ai/hearl",
+    "homepage": "https://hearl.org",
+    "category": "communication-social",
+    "description": "MIT-licensed inbox for public product mentions on X, Reddit and Hacker News, with owners and outcomes.",
+    "license": "MIT",
+    "added": "2026-12-05"
+  }  
 ]
