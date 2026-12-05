@@ -4667,5 +4667,22 @@
     "description": "Claude Code plugin for web developers to audit websites, generate structured data, and estimate AI search visibility.",
     "license": "MIT",
     "added": "2026-12-02"
-  }
+  },
+    {
+    "name": "Web2MD",
+    "repo": "io-oi-ai/web2md",
+    "homepage": "https://web2md.org",
+    "category": "productivity",
+    "description": "Open-source engine and tooling that turns webpages into clean Markdown for people and AI agents.",
+    "license": "MIT",
+    "added": "2026-12-05"
+    }
+
+
+
+
+
+
+
+
 ]
