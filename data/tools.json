@@ -4667,5 +4667,20 @@
     "description": "Claude Code plugin for web developers to audit websites, generate structured data, and estimate AI search visibility.",
     "license": "MIT",
     "added": "2026-12-02"
+  },
+  {
+    "name": "Orkas",
+    "repo": "Orkas-AI/Orkas",
+    "homepage": "https://orkas.ai/?source=gh_ossdrop",
+    "category": "ai-coding-agents",
+    "description": "Local-first desktop AI workspace that coordinates specialist agents and installed coding CLIs on shared project files.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://orkas.ai/docs/?source=gh_ossdrop"
+      }
+    ],
+    "added": "2026-12-05"
   }
 ]
