@@ -4682,5 +4682,20 @@
       }
     ],
     "added": "2026-12-02"
+  },
+  {
+    "name": "Mercury CLI",
+    "repo": "Whq02/MercuryCLI",
+    "homepage": "https://mercury-cli.ai",
+    "category": "ai-coding-agents",
+    "description": "Open-source coding harness for the terminal: switch cloud/local models mid-chat and review every commit with another lab's model.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://mercury-cli.ai/docs/"
+      }
+    ],
+    "added": "2026-12-04"
   }
 ]
