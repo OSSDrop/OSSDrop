@@ -4772,5 +4772,20 @@
     "description": "Browser tools for screenshots, images, PDFs, QR codes, video, OCR and documents; files are processed locally.",
     "license": "MIT",
     "added": "2026-12-06"
+  },
+  {
+    "name": "Free LLM API Hub",
+    "repo": "pacocartones/free-llm-api-hub",
+    "homepage": "https://freellmapihub.com",
+    "category": "ai-coding-agents",
+    "description": "Dated, sourced dataset of free-tier and trial-credit LLM APIs, with a JSON API and an MCP server for developers.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/pacocartones/free-llm-api-hub/blob/main/docs/methodology.md"
+      }
+    ],
+    "added": "2026-12-06"
   }
 ]
