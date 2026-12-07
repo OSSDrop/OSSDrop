@@ -4697,5 +4697,14 @@
       }
     ],
     "added": "2026-12-04"
+  },
+  {
+    "name": "Agent Desk",
+    "repo": "yellowstake/agent-desk",
+    "homepage": "https://yellowstake.com/tools/agent-desk",
+    "category": "finance-business",
+    "description": "Evaluates configured call and text rules for U.S. insurance lead outreach and cites the sources.",
+    "license": "MIT",
+    "added": "2026-12-04"
   }
 ]
