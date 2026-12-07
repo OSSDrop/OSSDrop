@@ -4787,5 +4787,14 @@
       }
     ],
     "added": "2026-12-06"
+  },
+  {
+    "name": "Emojery",
+    "repo": "khasky/emojery",
+    "homepage": "https://emojery.app",
+    "category": "communication-social",
+    "description": "Browser extension that adds 600+ emoji reactions beside Like, Star and vote buttons, with public counts anyone can recount.",
+    "license": "GPL-3.0",
+    "added": "2026-12-07"
   }
 ]
