@@ -4748,5 +4748,20 @@
     "description": "MIT-licensed CLI and MCP server that turns AI output into editable decks, reports and live links.",
     "license": "MIT",
     "added": "2026-12-05"
+  },
+  {
+    "name": "Corneta",
+    "repo": "pitroldev/corneta",
+    "homepage": "https://www.corneta.live/en",
+    "category": "creator-media",
+    "description": "Multistream from OBS and follow Twitch, YouTube, and Kick chat in one open-source Windows app.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://www.corneta.live/en/help/getting-started/first-stream"
+      }
+    ],
+    "added": "2026-12-06"
   }
 ]
