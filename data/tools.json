@@ -4715,5 +4715,20 @@
     "description": "Browser 2D/3D architectural floor plan CAD studio that exports AutoCAD DXF, vector Blueprint PDF, 3D OBJ, and watertight STL.",
     "license": "AGPL-3.0",
     "added": "2026-12-04"
+  },
+  {
+    "name": "Orkas",
+    "repo": "Orkas-AI/Orkas",
+    "homepage": "https://orkas.ai/?source=gh_ossdrop",
+    "category": "ai-coding-agents",
+    "description": "Local-first desktop AI workspace that coordinates specialist agents and installed coding CLIs on shared project files.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://orkas.ai/docs/?source=gh_ossdrop"
+      }
+    ],
+    "added": "2026-12-05"
   }
 ]
