@@ -4667,5 +4667,20 @@
     "description": "Claude Code plugin for web developers to audit websites, generate structured data, and estimate AI search visibility.",
     "license": "MIT",
     "added": "2026-12-02"
+  },
+  {
+    "name": "Keenable CLI",
+    "repo": "keenableai/keenable-cli",
+    "homepage": "https://keenable.ai",
+    "category": "developer-tools-cli",
+    "description": "Terminal client for Keenable web search: search the web, fetch pages as markdown, and add Keenable's MCP server to coding agents.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.keenable.ai/cli"
+      }
+    ],
+    "added": "2026-12-02"
   }
 ]
