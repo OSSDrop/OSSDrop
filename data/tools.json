@@ -4739,5 +4739,14 @@
     "description": "Open-source engine and tooling that turns webpages into clean Markdown for people and AI agents.",
     "license": "MIT",
     "added": "2026-12-05"
+  },
+  {
+    "name": "Inplain",
+    "repo": "io-oi-ai/inplain",
+    "homepage": "https://inplain.app",
+    "category": "productivity",
+    "description": "MIT-licensed CLI and MCP server that turns AI output into editable decks, reports and live links.",
+    "license": "MIT",
+    "added": "2026-12-05"
   }
 ]
