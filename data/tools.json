@@ -4763,5 +4763,14 @@
       }
     ],
     "added": "2026-12-06"
+  },
+  {
+    "name": "ShotEasy",
+    "repo": "CH563/shot-easy-website",
+    "homepage": "https://shoteasy.fun",
+    "category": "productivity",
+    "description": "Browser tools for screenshots, images, PDFs, QR codes, video, OCR and documents; files are processed locally.",
+    "license": "MIT",
+    "added": "2026-12-06"
   }
 ]
