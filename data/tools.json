@@ -4553,7 +4553,7 @@
     "repo": "kunkunkunQoQ/SonicRoute",
     "homepage": "https://github.com/kunkunkunQoQ/SonicRoute",
     "category": "creator-media",
-    "description": "Per-app audio routing for Windows with a visual routing canvas and per-route volume limits.",
+    "description": "Per-app audio routing for Windows: visual canvas with per-route volume 1%-300%, each app to its own device, plus Windows Link for two PCs.",
     "license": "GPL-3.0-only",
     "added": "2026-12-02"
   },
