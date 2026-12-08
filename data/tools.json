@@ -4553,7 +4553,7 @@
     "repo": "kunkunkunQoQ/SonicRoute",
     "homepage": "https://github.com/kunkunkunQoQ/SonicRoute",
     "category": "creator-media",
-    "description": "Per-app audio routing for Windows with a visual routing canvas and per-route volume limits.",
+    "description": "Per-app audio routing for Windows: visual canvas with per-route volume 1%-300%, each app to its own device, plus Windows Link for two PCs.",
     "license": "GPL-3.0-only",
     "added": "2026-12-02"
   },
@@ -4669,12 +4669,27 @@
     "added": "2026-12-02"
   },
   {
+    "name": "TexOwl",
+    "repo": "MatilyLabs/TexOwl",
+    "homepage": "https://texowl.com",
+    "category": "productivity",
+    "description": "Free, open-source offline LaTeX editor and Overleaf alternative for Windows, macOS and Linux; compiles on your own computer.",
+    "license": "AGPL-3.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://texowl.com/docs"
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
     "name": "Hearl",
     "repo": "io-oi-ai/hearl",
     "homepage": "https://hearl.org",
     "category": "communication-social",
-    "description": "MIT-licensed inbox for public product mentions on X, Reddit and Hacker News, with owners and outcomes.",
+    "description": "MIT-licensed CLI and MCP client for the Hearl inbox of public product mentions on X, Reddit and Hacker News.",
     "license": "MIT",
     "added": "2026-12-05"
-  }  
+  }
 ]
