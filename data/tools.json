@@ -4811,5 +4811,20 @@
     "description": "Browser extension that adds 600+ emoji reactions beside Like, Star and vote buttons, with public counts anyone can recount.",
     "license": "GPL-3.0",
     "added": "2026-12-08"
+  },
+  {
+    "name": "Work Address",
+    "repo": "work-address/dashboard",
+    "homepage": "https://address.work/en/",
+    "category": "productivity",
+    "description": "Self-hosted project time tracking, shareable client reports, and invoicing for freelancers and small teams.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://address.work/en/docs/self-hosting/server-install/"
+      }
+    ],
+    "added": "2026-12-10"
   }
 ]
