@@ -4811,5 +4811,14 @@
     "description": "Browser extension that adds 600+ emoji reactions beside Like, Star and vote buttons, with public counts anyone can recount.",
     "license": "GPL-3.0",
     "added": "2026-12-08"
+  },
+  {
+    "name": "CocoIndex Code",
+    "repo": "cocoindex-io/cocoindex-code",
+    "homepage": "https://github.com/cocoindex-io/cocoindex-code",
+    "category": "ai-coding-agents",
+    "description": "AST-based semantic code search for coding agents, used from the command line, as an agent skill, or as an MCP server.",
+    "license": "Apache-2.0",
+    "added": "2026-12-14"
   }
 ]
