@@ -4811,5 +4811,20 @@
     "description": "Browser extension that adds 600+ emoji reactions beside Like, Star and vote buttons, with public counts anyone can recount.",
     "license": "GPL-3.0",
     "added": "2026-12-08"
+  },
+  {
+    "name": "Textida",
+    "repo": "nks-hub/textida",
+    "homepage": "https://textida.nks-hub.cz/en/",
+    "category": "developer-tools-cli",
+    "description": "Text editor for developers that opens logs larger than RAM and shows JSON, XML and YAML as a tree.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://textida.nks-hub.cz/en/wiki/index"
+      }
+    ],
+    "added": "2026-12-14"
   }
 ]
