@@ -4811,5 +4811,14 @@
     "description": "Browser extension that adds 600+ emoji reactions beside Like, Star and vote buttons, with public counts anyone can recount.",
     "license": "GPL-3.0",
     "added": "2026-12-08"
+  },
+  {
+    "name": "WebMCPlet",
+    "repo": "JumperMCP/webmcplet",
+    "homepage": "https://github.com/JumperMCP/webmcplet",
+    "category": "ai-coding-agents",
+    "description": "Drop-in script that exposes an Awesome List page to in-browser AI agents as WebMCP tools (list_sections, list_find, list_get).",
+    "license": "MIT",
+    "added": "2026-12-14"
   }
 ]
