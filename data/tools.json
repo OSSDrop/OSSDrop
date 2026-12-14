@@ -4811,5 +4811,20 @@
     "description": "Browser extension that adds 600+ emoji reactions beside Like, Star and vote buttons, with public counts anyone can recount.",
     "license": "GPL-3.0",
     "added": "2026-12-08"
+  },
+  {
+    "name": "AgentTaint",
+    "repo": "Marouane2005/AgentTaint",
+    "homepage": "https://github.com/Marouane2005/AgentTaint",
+    "category": "security-privacy",
+    "description": "Stdio proxy for MCP that traces where tool-call arguments came from and allows, confirms or blocks the call.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Marouane2005/AgentTaint#readme"
+      }
+    ],
+    "added": "2026-12-14"
   }
 ]
