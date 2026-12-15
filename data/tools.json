@@ -4811,5 +4811,20 @@
     "description": "Browser extension that adds 600+ emoji reactions beside Like, Star and vote buttons, with public counts anyone can recount.",
     "license": "GPL-3.0",
     "added": "2026-12-08"
+  },
+  {
+    "name": "Software Factory",
+    "repo": "agentrail-co/software-factory",
+    "homepage": "https://factory.agentrail.co",
+    "category": "ai-coding-agents",
+    "description": "Local-first orchestration for AI coding agents, with sandboxed runs, verification gates, and commit-tied approvals.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/agentrail-co/software-factory#readme"
+      }
+    ],
+    "added": "2026-12-15"
   }
 ]
