@@ -4811,5 +4811,20 @@
     "description": "Browser extension that adds 600+ emoji reactions beside Like, Star and vote buttons, with public counts anyone can recount.",
     "license": "GPL-3.0",
     "added": "2026-12-08"
+  },
+  {
+    "name": "Moltskin Browser",
+    "repo": "yushui2022/Moltskin-Browser",
+    "homepage": "https://github.com/yushui2022/Moltskin-Browser",
+    "category": "automation-iot",
+    "description": "A Chromium browser that lets developers test web workflows in separate local sessions with Playwright or an AI agent.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/yushui2022/Moltskin-Browser/blob/main/docs/API.md"
+      }
+    ],
+    "added": "2026-12-15"
   }
 ]
