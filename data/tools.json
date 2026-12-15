@@ -4811,5 +4811,20 @@
     "description": "Browser extension that adds 600+ emoji reactions beside Like, Star and vote buttons, with public counts anyone can recount.",
     "license": "GPL-3.0",
     "added": "2026-12-08"
+  },
+  {
+    "name": "Agentrail",
+    "repo": "agentrail-co/agentrail",
+    "homepage": "https://www.agentrail.co",
+    "category": "developer-tools-cli",
+    "description": "Tests whether AI agents can discover, understand, and use a website, its docs, APIs, and MCP servers.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/agentrail-co/agentrail#check-your-site-in-detail"
+      }
+    ],
+    "added": "2026-12-15"
   }
 ]
