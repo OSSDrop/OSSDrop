@@ -4811,5 +4811,14 @@
     "description": "Browser extension that adds 600+ emoji reactions beside Like, Star and vote buttons, with public counts anyone can recount.",
     "license": "GPL-3.0",
     "added": "2026-12-08"
+  },
+  {
+    "name": "DevPilot",
+    "repo": "devpilotapp/devpilot",
+    "homepage": "https://github.com/devpilotapp/devpilot",
+    "category": "developer-tools-cli",
+    "description": "Local-first developer tool for repository scanning, Ruff analysis, and evidence-based issue investigation.",
+    "license": "MIT",
+    "added": "2026-12-15"
   }
 ]
