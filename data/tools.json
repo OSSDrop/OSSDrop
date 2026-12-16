@@ -4811,5 +4811,24 @@
     "description": "Browser extension that adds 600+ emoji reactions beside Like, Star and vote buttons, with public counts anyone can recount.",
     "license": "GPL-3.0",
     "added": "2026-12-08"
+  },
+  {
+    "name": "agent-inspect",
+    "repo": "rajudandigam/agent-inspect",
+    "homepage": "https://github.com/rajudandigam/agent-inspect",
+    "category": "ai-coding-agents",
+    "description": "Local TypeScript library that checks recorded agent tool calls and step order in CI.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://agentinspect.vercel.app/docs/"
+      },
+      {
+        "label": "npm",
+        "url": "https://www.npmjs.com/package/agent-inspect"
+      }
+    ],
+    "added": "2026-12-15"
   }
 ]
