@@ -4811,5 +4811,14 @@
     "description": "Browser extension that adds 600+ emoji reactions beside Like, Star and vote buttons, with public counts anyone can recount.",
     "license": "GPL-3.0",
     "added": "2026-12-08"
+  },
+  {
+    "name": "Knovum",
+    "repo": "madebyzan/knovum",
+    "homepage": "https://madebyzan.github.io/knovum/",
+    "category": "notes-knowledge",
+    "description": "Local-first knowledge workspace that transcribes recordings, OCRs scans and answers questions citing the exact page or timestamp.",
+    "license": "MIT",
+    "added": "2026-12-16"
   }
 ]
