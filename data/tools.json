@@ -4811,5 +4811,20 @@
     "description": "Browser extension that adds 600+ emoji reactions beside Like, Star and vote buttons, with public counts anyone can recount.",
     "license": "GPL-3.0",
     "added": "2026-12-08"
+  },
+  {
+    "name": "Kunavo Examples",
+    "repo": "cooldk/kunavo-examples",
+    "homepage": "https://cooldk.github.io/kunavo-examples/",
+    "category": "web-apis",
+    "description": "Replay API requests locally to diagnose model ID and endpoint errors in Python clients without sending prompts to a live service.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/cooldk/kunavo-examples/tree/main/sonnet-404"
+      }
+    ],
+    "added": "2026-12-17"
   }
 ]
