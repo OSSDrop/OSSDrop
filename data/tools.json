@@ -4811,5 +4811,14 @@
     "description": "Browser extension that adds 600+ emoji reactions beside Like, Star and vote buttons, with public counts anyone can recount.",
     "license": "GPL-3.0",
     "added": "2026-12-08"
+  },
+  {
+    "name": "AI Crawler & robots.txt Audit CLI",
+    "repo": "Pocketaigc/ai-crawler-robots-audit",
+    "homepage": "https://maxgrowth.ai/en/research/ai-crawler-checker.html",
+    "category": "developer-tools-cli",
+    "description": "Zero-dependency Python 3 CLI auditing robots.txt, llms.txt, and sitemap.xml access across major AI crawlers for web and SEO teams.",
+    "license": "MIT",
+    "added": "2026-12-16"
   }
 ]
