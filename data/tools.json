@@ -4961,5 +4961,20 @@
       }
     ],
     "added": "2026-12-10"
+  },
+  {
+    "name": "AX Engine SGLang",
+    "repo": "defai-digital/ax-engine-sglang",
+    "homepage": "https://github.com/defai-digital/ax-engine-sglang",
+    "category": "ai-coding-agents",
+    "description": "SGLang Python add-on for NVIDIA inference with DFlash2 recurrent-state replay and tree verification.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/defai-digital/ax-engine-sglang/blob/16bc3411c3932c6b273f9ec220913659056cd0cd/results/sglang_v1_stock_vs_ax_thor_2026-12-10/REPORT.md"
+      }
+    ],
+    "added": "2026-12-11"
   }
 ]
