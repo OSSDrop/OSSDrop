@@ -4913,5 +4913,14 @@
       }
     ],
     "added": "2026-12-14"
+  },
+  {
+    "name": "cocomem",
+    "repo": "cocoindex-io/cocomem",
+    "homepage": "https://github.com/cocoindex-io/cocomem",
+    "category": "ai-coding-agents",
+    "description": "Searches the session history that Claude Code, Codex, Gemini CLI, opencode and Cursor keep on disk, for coding agents and developers.",
+    "license": "Apache-2.0",
+    "added": "2026-12-14"
   }
 ]
