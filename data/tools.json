@@ -4813,6 +4813,195 @@
     "added": "2026-12-08"
   },
   {
+    "name": "HyperFrames",
+    "repo": "heygen-com/hyperframes",
+    "homepage": "https://hyperframes.studio",
+    "category": "creator-media",
+    "description": "Open-source AI video editor: write videos as HTML, CSS and JS animation, render them to MP4, and let coding agents make and edit them.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://hyperframes.heygen.com/introduction"
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "name": "AnyModelBot",
+    "repo": "modelflare-ai/AnyModelBot",
+    "homepage": "https://anymodel.bot/",
+    "category": "ai-coding-agents",
+    "description": "Open-source desktop AI agent for Windows, macOS, and Linux that runs a team of AI bots, each with its own role and model.",
+    "license": "MIT",
+    "added": "2026-12-10"
+  },
+  {
+    "name": "CocoIndex Code",
+    "repo": "cocoindex-io/cocoindex-code",
+    "homepage": "https://github.com/cocoindex-io/cocoindex-code",
+    "category": "ai-coding-agents",
+    "description": "AST-based semantic code search for coding agents, used from the command line, as an agent skill, or as an MCP server.",
+    "license": "Apache-2.0",
+    "added": "2026-12-14"
+  },
+  {
+    "name": "kwant",
+    "repo": "alexsergivan/kwant",
+    "homepage": "https://kwant.si",
+    "category": "ai-coding-agents",
+    "description": "Self-hosted team of AI bots in one Rust binary: bots hand off work, run routines and ask before risky steps.",
+    "license": "AGPL-3.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://kwant.si/docs/quickstart"
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "name": "Knovum",
+    "repo": "madebyzan/knovum",
+    "homepage": "https://madebyzan.github.io/knovum/",
+    "category": "notes-knowledge",
+    "description": "Local-first knowledge workspace that transcribes recordings, OCRs scans and answers questions citing the exact page or timestamp.",
+    "license": "MIT",
+    "added": "2026-12-16"
+  },
+  {
+    "name": "Software Factory",
+    "repo": "agentrail-co/software-factory",
+    "homepage": "https://factory.agentrail.co",
+    "category": "ai-coding-agents",
+    "description": "Local-first orchestration for AI coding agents, with sandboxed runs, verification gates, and commit-tied approvals.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/agentrail-co/software-factory#readme"
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "name": "Agentrail",
+    "repo": "agentrail-co/agentrail",
+    "homepage": "https://www.agentrail.co",
+    "category": "developer-tools-cli",
+    "description": "Tests whether AI agents can discover, understand, and use a website, its docs, APIs, and MCP servers.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/agentrail-co/agentrail#check-your-site-in-detail"
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "name": "Textida",
+    "repo": "nks-hub/textida",
+    "homepage": "https://textida.nks-hub.cz/en/",
+    "category": "developer-tools-cli",
+    "description": "Text editor for developers that opens logs larger than RAM and shows JSON, XML and YAML as a tree.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://textida.nks-hub.cz/en/wiki/index"
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "name": "cocomem",
+    "repo": "cocoindex-io/cocomem",
+    "homepage": "https://github.com/cocoindex-io/cocomem",
+    "category": "ai-coding-agents",
+    "description": "Searches the session history that Claude Code, Codex, Gemini CLI, opencode and Cursor keep on disk, for coding agents and developers.",
+    "license": "Apache-2.0",
+    "added": "2026-12-14"
+  },
+  {
+    "name": "Atlara Code",
+    "repo": "Atlara/atlara-code",
+    "homepage": "https://atlara.ai/tools/atlara-code",
+    "category": "ai-coding-agents",
+    "description": "Open-source coding agent, based on OpenCode, that plans changes for approval and can run on local models via the Atlara app.",
+    "license": "Apache-2.0",
+    "added": "2026-12-14"
+  },
+  {
+    "name": "Zilfu",
+    "repo": "zilfu/app",
+    "homepage": "https://zilfu.app",
+    "category": "communication-social",
+    "description": "Social media scheduler for Instagram, TikTok, LinkedIn, X and four more networks, with analytics, an inbox, an API and an MCP server.",
+    "license": "AGPL-3.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://zilfu.app/docs"
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "name": "Work Address",
+    "repo": "work-address/dashboard",
+    "homepage": "https://address.work/en/",
+    "category": "productivity",
+    "description": "Self-hosted project time tracking, shareable client reports, and invoicing for freelancers and small teams.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://address.work/en/docs/self-hosting/server-install/"
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "name": "AX Engine SGLang",
+    "repo": "defai-digital/ax-engine-sglang",
+    "homepage": "https://github.com/defai-digital/ax-engine-sglang",
+    "category": "ai-coding-agents",
+    "description": "SGLang Python add-on for NVIDIA inference with DFlash2 recurrent-state replay and tree verification.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/defai-digital/ax-engine-sglang/blob/16bc3411c3932c6b273f9ec220913659056cd0cd/results/sglang_v1_stock_vs_ax_thor_2026-12-10/REPORT.md"
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "name": "ReactPing",
+    "repo": "ElliotDrel/reactping",
+    "homepage": "https://reactping.com",
+    "category": "communication-social",
+    "description": "ReactPing sends you a Slack DM when someone reacts to your message, with their name, the emoji and a link back to the conversation.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://reactping.com/help"
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "name": "WebMCPlet",
+    "repo": "JumperMCP/webmcplet",
+    "homepage": "https://github.com/JumperMCP/webmcplet",
+    "category": "ai-coding-agents",
+    "description": "Drop-in script that exposes an Awesome List page to in-browser AI agents as WebMCP tools (list_sections, list_find, list_get).",
+    "license": "MIT",
+    "added": "2026-12-14"
+  },
+  {
     "name": "AgentTaint",
     "repo": "Marouane2005/AgentTaint",
     "homepage": "https://github.com/Marouane2005/AgentTaint",
