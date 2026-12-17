@@ -5066,5 +5066,14 @@
       }
     ],
     "added": "2026-12-15"
+  },
+  {
+    "name": "12happy CLI",
+    "repo": "12happyhq/12happy-cli",
+    "homepage": "https://www.12hpy.com/cli",
+    "category": "developer-tools-cli",
+    "description": "Terminal client for 12happy's free hosted check: tests a URL from New York, Amsterdam and Tel Aviv for status, timing and SSL days left.",
+    "license": "MIT",
+    "added": "2026-12-14"
   }
 ]
