@@ -4811,5 +4811,14 @@
     "description": "Browser extension that adds 600+ emoji reactions beside Like, Star and vote buttons, with public counts anyone can recount.",
     "license": "GPL-3.0",
     "added": "2026-12-08"
+  },
+  {
+    "name": "ztxexp",
+    "repo": "ztxtech/ztxexp",
+    "homepage": "https://ztxtech.github.io/ztxexp/",
+    "category": "science-education",
+    "description": "Run reproducible Python experiment grids and parameter sweeps for research, skipping completed runs and comparing metrics in pandas.",
+    "license": "MIT",
+    "added": "2026-12-17"
   }
 ]
