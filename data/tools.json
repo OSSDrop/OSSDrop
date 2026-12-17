@@ -5042,5 +5042,14 @@
     "description": "Local-first developer tool for repository scanning, Ruff analysis, and evidence-based issue investigation.",
     "license": "MIT",
     "added": "2026-12-15"
+  },
+  {
+    "name": "Hearl",
+    "repo": "io-oi-ai/hearl",
+    "homepage": "https://hearl.org",
+    "category": "communication-social",
+    "description": "MIT-licensed CLI and MCP client for the Hearl inbox of public product mentions on X, Reddit and Hacker News.",
+    "license": "MIT",
+    "added": "2026-12-05"
   }
 ]
