@@ -5090,5 +5090,20 @@
       }
     ],
     "added": "2026-12-17"
+  },
+  {
+    "name": "yoio",
+    "repo": "bitchballout/yoio-bot",
+    "homepage": "https://yoio.is-a.bot",
+    "category": "communication-social",
+    "description": "Brazilian rule-based Android chatbot, with no AI, that learns slang and builds its own replies.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://yoio.is-a.bot/docs"
+      }
+    ],
+    "added": "2026-12-16"
   }
 ]
