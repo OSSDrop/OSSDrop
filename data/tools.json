@@ -4898,5 +4898,20 @@
       }
     ],
     "added": "2026-12-15"
+  },
+  {
+    "name": "Textida",
+    "repo": "nks-hub/textida",
+    "homepage": "https://textida.nks-hub.cz/en/",
+    "category": "developer-tools-cli",
+    "description": "Text editor for developers that opens logs larger than RAM and shows JSON, XML and YAML as a tree.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://textida.nks-hub.cz/en/wiki/index"
+      }
+    ],
+    "added": "2026-12-14"
   }
 ]
