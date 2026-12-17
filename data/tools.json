@@ -4813,6 +4813,21 @@
     "added": "2026-12-08"
   },
   {
+    "name": "HyperFrames",
+    "repo": "heygen-com/hyperframes",
+    "homepage": "https://hyperframes.studio",
+    "category": "creator-media",
+    "description": "Open-source AI video editor: write videos as HTML, CSS and JS animation, render them to MP4, and let coding agents make and edit them.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://hyperframes.heygen.com/introduction"
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
     "name": "AnyModelBot",
     "repo": "modelflare-ai/AnyModelBot",
     "homepage": "https://anymodel.bot/",
