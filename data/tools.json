@@ -4811,5 +4811,20 @@
     "description": "Browser extension that adds 600+ emoji reactions beside Like, Star and vote buttons, with public counts anyone can recount.",
     "license": "GPL-3.0",
     "added": "2026-12-08"
+  },
+  {
+    "name": "Magic Hour MCP",
+    "repo": "magichourhq/magic-hour-mcp",
+    "homepage": "https://magichour.ai/mcp",
+    "category": "creator-media",
+    "description": "Open-source MCP server for generating and editing video, images, and audio from AI agents via the Magic Hour API.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.magichour.ai/"
+      }
+    ],
+    "added": "2026-12-17"
   }
 ]
