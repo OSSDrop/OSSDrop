@@ -5024,5 +5024,14 @@
     "description": "Run reproducible Python experiment grids and parameter sweeps for research, skipping completed runs and comparing metrics in pandas.",
     "license": "MIT",
     "added": "2026-12-17"
+  },
+  {
+    "name": "Atlas Care Core",
+    "repo": "AI-Labz-AI/atlas-care-core",
+    "homepage": "https://github.com/AI-Labz-AI/atlas-care-core",
+    "category": "developer-tools-cli",
+    "description": "Read-only macOS CLI that samples CPU, memory pressure, swap and storage while a Mac feels slow and explains what it measured.",
+    "license": "MIT",
+    "added": "2026-12-17"
   }
 ]
