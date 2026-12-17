@@ -4844,5 +4844,20 @@
     "description": "AST-based semantic code search for coding agents, used from the command line, as an agent skill, or as an MCP server.",
     "license": "Apache-2.0",
     "added": "2026-12-14"
+  },
+  {
+    "name": "kwant",
+    "repo": "alexsergivan/kwant",
+    "homepage": "https://kwant.si",
+    "category": "ai-coding-agents",
+    "description": "Self-hosted team of AI bots in one Rust binary: bots hand off work, run routines and ask before risky steps.",
+    "license": "AGPL-3.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://kwant.si/docs/quickstart"
+      }
+    ],
+    "added": "2026-12-13"
   }
 ]
