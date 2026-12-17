@@ -5051,5 +5051,20 @@
     "description": "MIT-licensed CLI and MCP client for the Hearl inbox of public product mentions on X, Reddit and Hacker News.",
     "license": "MIT",
     "added": "2026-12-05"
+  },
+  {
+    "name": "agent-inspect",
+    "repo": "rajudandigam/agent-inspect",
+    "homepage": "https://github.com/rajudandigam/agent-inspect",
+    "category": "ai-coding-agents",
+    "description": "Local TypeScript library that checks recorded agent tool calls and step order in CI.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://agentinspect.vercel.app/docs/"
+      }
+    ],
+    "added": "2026-12-15"
   }
 ]
