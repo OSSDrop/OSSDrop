@@ -4976,5 +4976,20 @@
       }
     ],
     "added": "2026-12-11"
+  },
+  {
+    "name": "ReactPing",
+    "repo": "ElliotDrel/reactping",
+    "homepage": "https://reactping.com",
+    "category": "communication-social",
+    "description": "ReactPing sends you a Slack DM when someone reacts to your message, with their name, the emoji and a link back to the conversation.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://reactping.com/help"
+      }
+    ],
+    "added": "2026-12-12"
   }
 ]
