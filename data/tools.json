@@ -4811,5 +4811,14 @@
     "description": "Browser extension that adds 600+ emoji reactions beside Like, Star and vote buttons, with public counts anyone can recount.",
     "license": "GPL-3.0",
     "added": "2026-12-08"
+  },
+  {
+    "name": "Atlas Care Core",
+    "repo": "AI-Labz-AI/atlas-care-core",
+    "homepage": "https://github.com/AI-Labz-AI/atlas-care-core",
+    "category": "developer-tools-cli",
+    "description": "Read-only macOS CLI that samples CPU, memory pressure, swap and storage while a Mac feels slow and explains what it measured.",
+    "license": "MIT",
+    "added": "2026-12-17"
   }
 ]
