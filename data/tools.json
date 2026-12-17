@@ -4922,5 +4922,14 @@
     "description": "Searches the session history that Claude Code, Codex, Gemini CLI, opencode and Cursor keep on disk, for coding agents and developers.",
     "license": "Apache-2.0",
     "added": "2026-12-14"
+  },
+  {
+    "name": "Atlara Code",
+    "repo": "Atlara/atlara-code",
+    "homepage": "https://atlara.ai/tools/atlara-code",
+    "category": "ai-coding-agents",
+    "description": "Open-source coding agent, based on OpenCode, that plans changes for approval and can run on local models via the Atlara app.",
+    "license": "Apache-2.0",
+    "added": "2026-12-14"
   }
 ]
