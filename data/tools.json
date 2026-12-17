@@ -4811,5 +4811,14 @@
     "description": "Browser extension that adds 600+ emoji reactions beside Like, Star and vote buttons, with public counts anyone can recount.",
     "license": "GPL-3.0",
     "added": "2026-12-08"
+  },
+  {
+    "name": "NKS WebDev Console",
+    "repo": "nks-hub/webdev-console",
+    "homepage": "https://github.com/nks-hub/webdev-console",
+    "category": "developer-tools-cli",
+    "description": "Local web development environment for Windows, macOS and Linux that runs Apache, PHP, MySQL or MariaDB and SSL for each site.",
+    "license": "MIT",
+    "added": "2026-12-18"
   }
 ]
