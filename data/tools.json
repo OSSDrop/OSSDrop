@@ -5015,5 +5015,14 @@
       }
     ],
     "added": "2026-12-14"
+  },
+  {
+    "name": "ztxexp",
+    "repo": "ztxtech/ztxexp",
+    "homepage": "https://ztxtech.github.io/ztxexp/",
+    "category": "science-education",
+    "description": "Run reproducible Python experiment grids and parameter sweeps for research, skipping completed runs and comparing metrics in pandas.",
+    "license": "MIT",
+    "added": "2026-12-17"
   }
 ]
