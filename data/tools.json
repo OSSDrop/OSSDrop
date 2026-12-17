@@ -4931,5 +4931,20 @@
     "description": "Open-source coding agent, based on OpenCode, that plans changes for approval and can run on local models via the Atlara app.",
     "license": "Apache-2.0",
     "added": "2026-12-14"
+  },
+  {
+    "name": "Zilfu",
+    "repo": "zilfu/app",
+    "homepage": "https://zilfu.app",
+    "category": "communication-social",
+    "description": "Social media scheduler for Instagram, TikTok, LinkedIn, X and four more networks, with analytics, an inbox, an API and an MCP server.",
+    "license": "AGPL-3.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://zilfu.app/docs"
+      }
+    ],
+    "added": "2026-12-13"
   }
 ]
