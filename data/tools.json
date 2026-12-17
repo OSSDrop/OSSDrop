@@ -4811,5 +4811,20 @@
     "description": "Browser extension that adds 600+ emoji reactions beside Like, Star and vote buttons, with public counts anyone can recount.",
     "license": "GPL-3.0",
     "added": "2026-12-08"
+  },
+  {
+    "name": "yoio",
+    "repo": "bitchballout/yoio-bot",
+    "homepage": "https://yoio.is-a.bot",
+    "category": "communication-social",
+    "description": "Brazilian rule-based Android chatbot with no AI that learns slang and mounts its own replies.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://yoio.is-a.bot/docs"
+      }
+    ],
+    "added": "2026-12-16"
   }
 ]
