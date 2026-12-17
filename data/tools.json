@@ -5105,5 +5105,14 @@
       }
     ],
     "added": "2026-12-16"
+  },
+  {
+    "name": "AI Crawler & robots.txt Audit CLI",
+    "repo": "Pocketaigc/ai-crawler-robots-audit",
+    "homepage": "https://github.com/Pocketaigc/ai-crawler-robots-audit",
+    "category": "developer-tools-cli",
+    "description": "Zero-dependency Python 3 CLI auditing robots.txt, llms.txt, and sitemap.xml access across major AI crawlers for web and SEO teams.",
+    "license": "MIT",
+    "added": "2026-12-16"
   }
 ]
