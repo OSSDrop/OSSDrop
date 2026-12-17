@@ -147,7 +147,7 @@
         "url": "https://address.work/en/docs/self-hosting/server-install/"
       }
     ],
-    "publishOn": "2026-12-18"
+    "publishOn": "2026-12-19"
   },
   {
     "name": "AX Engine SGLang",
@@ -162,7 +162,7 @@
         "url": "https://github.com/defai-digital/ax-engine-sglang/blob/16bc3411c3932c6b273f9ec220913659056cd0cd/results/sglang_v1_stock_vs_ax_thor_2026-12-10/REPORT.md"
       }
     ],
-    "publishOn": "2026-12-18"
+    "publishOn": "2026-12-19"
   },
   {
     "name": "ReactPing",
@@ -177,7 +177,7 @@
         "url": "https://reactping.com/help"
       }
     ],
-    "publishOn": "2026-12-18"
+    "publishOn": "2026-12-19"
   },
   {
     "name": "WebMCPlet",
@@ -186,7 +186,7 @@
     "category": "ai-coding-agents",
     "description": "Drop-in script that exposes an Awesome List page to in-browser AI agents as WebMCP tools (list_sections, list_find, list_get).",
     "license": "MIT",
-    "publishOn": "2026-12-18"
+    "publishOn": "2026-12-19"
   },
   {
     "name": "AgentTaint",
@@ -201,7 +201,7 @@
         "url": "https://github.com/Marouane2005/AgentTaint#readme"
       }
     ],
-    "publishOn": "2026-12-18"
+    "publishOn": "2026-12-19"
   },
   {
     "name": "ztxexp",
@@ -210,7 +210,7 @@
     "category": "science-education",
     "description": "Run reproducible Python experiment grids and parameter sweeps for research, skipping completed runs and comparing metrics in pandas.",
     "license": "MIT",
-    "publishOn": "2026-12-18"
+    "publishOn": "2026-12-19"
   },
   {
     "name": "Atlas Care Core",
@@ -219,7 +219,7 @@
     "category": "developer-tools-cli",
     "description": "Read-only macOS CLI that samples CPU, memory pressure, swap and storage while a Mac feels slow and explains what it measured.",
     "license": "MIT",
-    "publishOn": "2026-12-18"
+    "publishOn": "2026-12-19"
   },
   {
     "name": "DevPilot",
@@ -228,7 +228,7 @@
     "category": "developer-tools-cli",
     "description": "Local-first developer tool for repository scanning, Ruff analysis, and evidence-based issue investigation.",
     "license": "MIT",
-    "publishOn": "2026-12-18"
+    "publishOn": "2026-12-19"
   },
   {
     "name": "Hearl",
@@ -237,7 +237,7 @@
     "category": "communication-social",
     "description": "MIT-licensed CLI and MCP client for the Hearl inbox of public product mentions on X, Reddit and Hacker News.",
     "license": "MIT",
-    "publishOn": "2026-12-18"
+    "publishOn": "2026-12-19"
   },
   {
     "name": "agent-inspect",
@@ -261,7 +261,7 @@
     "category": "developer-tools-cli",
     "description": "Terminal client for 12happy's free hosted check: tests a URL from New York, Amsterdam and Tel Aviv for status, timing and SSL days left.",
     "license": "MIT",
-    "publishOn": "2026-12-18"
+    "publishOn": "2026-12-19"
   },
   {
     "name": "Raven MCP",
@@ -276,7 +276,7 @@
         "url": "https://sinsickworks.github.io/raven-mcp/handoff.html"
       }
     ],
-    "publishOn": "2026-12-18"
+    "publishOn": "2026-12-19"
   },
   {
     "name": "yoio",
@@ -291,7 +291,7 @@
         "url": "https://yoio.is-a.bot/docs"
       }
     ],
-    "publishOn": "2026-12-18"
+    "publishOn": "2026-12-19"
   },
   {
     "name": "AI Crawler & robots.txt Audit CLI",
@@ -300,6 +300,6 @@
     "category": "developer-tools-cli",
     "description": "Zero-dependency Python 3 CLI auditing robots.txt, llms.txt, and sitemap.xml access across major AI crawlers for web and SEO teams.",
     "license": "MIT",
-    "publishOn": "2026-12-18"
+    "publishOn": "2026-12-19"
   }
 ]
