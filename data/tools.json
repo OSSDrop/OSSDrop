@@ -5114,5 +5114,14 @@
     "description": "Zero-dependency Python 3 CLI auditing robots.txt, llms.txt, and sitemap.xml access across major AI crawlers for web and SEO teams.",
     "license": "MIT",
     "added": "2026-12-16"
+  },
+  {
+    "name": "LLM Route Mock",
+    "repo": "cooldk/llm-route-mock",
+    "homepage": "https://github.com/cooldk/llm-route-mock",
+    "category": "developer-tools-cli",
+    "description": "A local Python mock that shows developers which model API path their client calls and diagnoses routing errors.",
+    "license": "MIT",
+    "added": "2026-12-18"
   }
 ]
