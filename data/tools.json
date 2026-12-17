@@ -4835,5 +4835,14 @@
     "description": "Open-source desktop AI agent for Windows, macOS, and Linux that runs a team of AI bots, each with its own role and model.",
     "license": "MIT",
     "added": "2026-12-10"
+  },
+  {
+    "name": "CocoIndex Code",
+    "repo": "cocoindex-io/cocoindex-code",
+    "homepage": "https://github.com/cocoindex-io/cocoindex-code",
+    "category": "ai-coding-agents",
+    "description": "AST-based semantic code search for coding agents, used from the command line, as an agent skill, or as an MCP server.",
+    "license": "Apache-2.0",
+    "added": "2026-12-14"
   }
 ]
