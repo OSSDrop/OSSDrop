@@ -4868,5 +4868,20 @@
     "description": "Local-first knowledge workspace that transcribes recordings, OCRs scans and answers questions citing the exact page or timestamp.",
     "license": "MIT",
     "added": "2026-12-16"
+  },
+  {
+    "name": "Software Factory",
+    "repo": "agentrail-co/software-factory",
+    "homepage": "https://factory.agentrail.co",
+    "category": "ai-coding-agents",
+    "description": "Local-first orchestration for AI coding agents, with sandboxed runs, verification gates, and commit-tied approvals.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/agentrail-co/software-factory#readme"
+      }
+    ],
+    "added": "2026-12-15"
   }
 ]
