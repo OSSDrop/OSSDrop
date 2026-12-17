@@ -5033,5 +5033,14 @@
     "description": "Read-only macOS CLI that samples CPU, memory pressure, swap and storage while a Mac feels slow and explains what it measured.",
     "license": "MIT",
     "added": "2026-12-17"
+  },
+  {
+    "name": "DevPilot",
+    "repo": "devpilotapp/devpilot",
+    "homepage": "https://github.com/devpilotapp/devpilot",
+    "category": "developer-tools-cli",
+    "description": "Local-first developer tool for repository scanning, Ruff analysis, and evidence-based issue investigation.",
+    "license": "MIT",
+    "added": "2026-12-15"
   }
 ]
