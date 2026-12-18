@@ -4961,5 +4961,20 @@
       }
     ],
     "added": "2026-12-18"
+  },
+  {
+    "name": "Pitstop",
+    "repo": "jackpas23/pitstop",
+    "homepage": "https://jackpas23.github.io/pitstop/",
+    "category": "ai-coding-agents",
+    "description": "Keep long Claude Code tasks moving across context windows with local checkpoints in tmux.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/jackpas23/pitstop/blob/main/docs/install.md"
+      }
+    ],
+    "added": "2026-12-18"
   }
 ]
