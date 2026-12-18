@@ -4811,5 +4811,14 @@
     "description": "Browser extension that adds 600+ emoji reactions beside Like, Star and vote buttons, with public counts anyone can recount.",
     "license": "GPL-3.0",
     "added": "2026-12-08"
+  },
+  {
+    "name": "InterestRateHistory.com",
+    "repo": "ticklayer/interestratehistory",
+    "homepage": "https://www.interestratehistory.com",
+    "category": "ai-coding-agents",
+    "description": "Public MCP server, agent skill, and REST API for historical U.S. interest rates, Treasury yields, mortgages, FOMC, and CPI-U data.",
+    "license": "MIT",
+    "added": "2026-12-18"
   }
 ]
