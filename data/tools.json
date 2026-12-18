@@ -4789,6 +4789,15 @@
     "added": "2026-12-08"
   },
   {
+    "name": "LLM Route Mock",
+    "repo": "cooldk/llm-route-mock",
+    "homepage": "https://github.com/cooldk/llm-route-mock",
+    "category": "developer-tools-cli",
+    "description": "A local Python mock that shows developers which model API path their client calls and diagnoses routing errors.",
+    "license": "MIT",
+    "added": "2026-12-18"
+  },
+  {
     "name": "Free LLM API Hub",
     "repo": "pacocartones/free-llm-api-hub",
     "homepage": "https://freellmapihub.com",
