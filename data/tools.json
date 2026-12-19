@@ -3391,6 +3391,21 @@
     "added": "2026-09-03"
   },
   {
+    "name": "Claude Profile Switcher",
+    "repo": "Piwqust/claude-switcher",
+    "homepage": "https://claude-switcher.angleford.co",
+    "category": "productivity",
+    "description": "Unofficial Windows app that keeps several Claude Desktop accounts signed in at once, each in its own window.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Piwqust/claude-switcher/blob/main/docs/guide.md"
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
     "name": "Authier",
     "repo": "authier-pm/authier",
     "homepage": "https://www.authier.pm/",
