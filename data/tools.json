@@ -2227,6 +2227,15 @@
     "added": "2026-08-16"
   },
   {
+    "name": "Fount",
+    "repo": "Piwqust/font-grabber",
+    "homepage": "https://github.com/Piwqust/font-grabber",
+    "category": "creator-media",
+    "description": "Finds the fonts a website uses and saves them as TTF or OTF files, from a local web app, a command line or a Chrome extension.",
+    "license": "ISC",
+    "added": "2026-12-20"
+  },
+  {
     "name": "Ionic Framework",
     "repo": "ionic-team/ionic-framework",
     "homepage": "https://ionicframework.com",
