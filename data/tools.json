@@ -3607,6 +3607,15 @@
     "added": "2026-09-22"
   },
   {
+    "name": "Earnline",
+    "repo": "Piwqust/earnline",
+    "homepage": "https://github.com/Piwqust/earnline",
+    "category": "finance-business",
+    "description": "Local-first income ledger for independent workers on iPhone; it is not in the App Store, so you build it from source in Xcode.",
+    "license": "MIT",
+    "added": "2026-12-20"
+  },
+  {
     "name": "molt",
     "repo": "solvyxtech/molt",
     "homepage": "https://solvyx.xyz/work/molt",
