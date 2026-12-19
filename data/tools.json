@@ -1384,6 +1384,15 @@
     "added": "2026-08-03"
   },
   {
+    "name": "Tempro",
+    "repo": "Piwqust/tempro",
+    "homepage": "https://tempro.angleford.co",
+    "category": "productivity",
+    "description": "Automatic time tracker for Windows that sorts activity into projects and keeps the history in an encrypted database on your computer.",
+    "license": "MIT",
+    "added": "2026-12-20"
+  },
+  {
     "name": "Open edX Platform",
     "repo": "openedx/openedx-platform",
     "homepage": "https://openedx.org",
