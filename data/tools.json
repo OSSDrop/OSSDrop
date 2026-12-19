@@ -124,6 +124,15 @@
     "added": "2026-07-10"
   },
   {
+    "name": "DeepL Rust",
+    "repo": "Piwqust/deepl-rust",
+    "homepage": "https://github.com/Piwqust/deepl-rust",
+    "category": "productivity",
+    "description": "Unofficial DeepL desktop client, mainly for Windows, that translates selected text in a popup; needs a free or Pro DeepL account.",
+    "license": "MIT",
+    "added": "2026-12-20"
+  },
+  {
     "name": "KeePassXC",
     "repo": "keepassxreboot/keepassxc",
     "homepage": "https://keepassxc.org",
