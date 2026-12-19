@@ -991,6 +991,15 @@
     "added": "2026-07-29"
   },
   {
+    "name": "Toggl Desktop",
+    "repo": "Piwqust/toggl-desktop",
+    "homepage": "https://github.com/Piwqust/toggl-desktop",
+    "category": "productivity",
+    "description": "Unofficial Windows client for Toggl Track with a 24-hour day timeline and offline time entry; needs a Toggl Track account.",
+    "license": "MIT",
+    "added": "2026-12-20"
+  },
+  {
     "name": "OpenRefine",
     "repo": "OpenRefine/OpenRefine",
     "homepage": "https://openrefine.org/",
