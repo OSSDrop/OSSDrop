@@ -838,6 +838,15 @@
     "added": "2026-07-28"
   },
   {
+    "name": "BoltTorrent",
+    "repo": "Piwqust/BoltTorrent",
+    "homepage": "https://github.com/Piwqust/BoltTorrent",
+    "category": "files-sync",
+    "description": "BitTorrent client for Windows and macOS with a Rust engine and a qBittorrent-compatible Web API for tools such as Sonarr and Radarr.",
+    "license": "Apache-2.0",
+    "added": "2026-12-20"
+  },
+  {
     "name": "Odoo",
     "repo": "odoo/odoo",
     "homepage": "https://www.odoo.com",
