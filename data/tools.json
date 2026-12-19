@@ -4531,6 +4531,15 @@
     "added": "2026-11-28"
   },
   {
+    "name": "Blackboard Text",
+    "repo": "Piwqust/blackboard",
+    "homepage": "https://piwqust.github.io/blackboard/",
+    "category": "notes-knowledge",
+    "description": "Local-first notes app for Chrome and Edge that lets you draw over your text and works offline without an account.",
+    "license": "MIT",
+    "added": "2026-12-20"
+  },
+  {
     "name": "SeniorMode",
     "repo": "EnesKeremAYDIN/SeniorMode",
     "homepage": "https://github.com/EnesKeremAYDIN/SeniorMode",
