@@ -3112,6 +3112,21 @@
     "added": "2026-08-29"
   },
   {
+    "name": "Codex Account Switcher",
+    "repo": "Piwqust/codex-switcher",
+    "homepage": "https://github.com/Piwqust/codex-switcher",
+    "category": "developer-tools-cli",
+    "description": "Unofficial Windows app that switches Codex between your ChatGPT accounts without a new sign-in and shows each account's usage limits.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Piwqust/codex-switcher/blob/main/docs/guide.md"
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
     "name": "Pulumi",
     "repo": "pulumi/pulumi",
     "homepage": "https://www.pulumi.com",
