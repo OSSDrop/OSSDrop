@@ -1321,6 +1321,15 @@
     "added": "2026-08-02"
   },
   {
+    "name": "Moonbow",
+    "repo": "Piwqust/moonbow",
+    "homepage": "https://moonbow.angleford.co",
+    "category": "creator-media",
+    "description": "Windows media player built on libmpv for films, series and music, with a library, subtitle search and playback of torrents.",
+    "license": "GPL-3.0",
+    "added": "2026-12-20"
+  },
+  {
     "name": "RocksDB",
     "repo": "facebook/rocksdb",
     "homepage": "http://rocksdb.org",
