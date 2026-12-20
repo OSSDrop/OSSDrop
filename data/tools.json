@@ -4961,5 +4961,14 @@
       }
     ],
     "added": "2026-12-18"
+  },
+  {
+    "name": "WABA Raw HMAC",
+    "repo": "kinverylong-ai/waba-raw-hmac",
+    "homepage": "https://www.gurdharam.com/products/fizens",
+    "category": "web-apis",
+    "description": "Zero-dependency Node.js middleware verifying Meta WhatsApp Cloud API X-Hub-Signature-256 HMAC-SHA256 raw webhook payloads.",
+    "license": "MIT",
+    "added": "2026-12-20"
   }
 ]
