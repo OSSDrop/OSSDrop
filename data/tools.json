@@ -4961,5 +4961,14 @@
       }
     ],
     "added": "2026-12-18"
+  },
+  {
+    "name": "PCM Recorder Worklet",
+    "repo": "kinverylong-ai/pcm-recorder-worklet",
+    "homepage": "https://www.gurdharam.com/products/kokoro",
+    "category": "creator-media",
+    "description": "Browser AudioWorkletProcessor downsampling 48kHz Float32 mic audio to 16kHz Int16 PCM with an RMS barge-in gate.",
+    "license": "MIT",
+    "added": "2026-12-20"
   }
 ]
