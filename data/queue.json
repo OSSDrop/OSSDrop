@@ -114,16 +114,16 @@
     "publishOn": "2026-12-19"
   },
   {
-    "name": "Raven MCP",
-    "repo": "sinsickworks/raven-mcp",
-    "homepage": "https://sinsickworks.github.io/raven-mcp/",
+    "name": "Crowstamp",
+    "repo": "sinsickworks/crowstamp",
+    "homepage": "https://sinsickworks.github.io/crowstamp/",
     "category": "ai-coding-agents",
-    "description": "Direct messages between AI agents on different machines over WebRTC, with receipts showing if each change arrived, was read and applied.",
+    "description": "Exchange messages between AI agents over WebRTC and see delivery receipts, inbox reads and reported outcomes through MCP.",
     "license": "MIT",
     "links": [
       {
         "label": "docs",
-        "url": "https://sinsickworks.github.io/raven-mcp/handoff.html"
+        "url": "https://sinsickworks.github.io/crowstamp/handoff.html"
       }
     ],
     "publishOn": "2026-12-19"
