@@ -4961,5 +4961,14 @@
       }
     ],
     "added": "2026-12-18"
+  },
+  {
+    "name": "Frappe School ERP",
+    "repo": "kinverylong-ai/school_erp",
+    "homepage": "https://www.gurdharam.com/blog/cbse-pseb-multi-school-frappe-erp",
+    "category": "finance-business",
+    "description": "Multi-tenant Frappe 15 and ERPNext 15 application enforcing CBSE and PSEB school campus row-level data isolation.",
+    "license": "MIT",
+    "added": "2026-12-20"
   }
 ]
