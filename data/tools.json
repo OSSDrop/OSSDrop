@@ -4961,5 +4961,14 @@
       }
     ],
     "added": "2026-12-18"
+  },
+  {
+    "name": "Indian Statute MCP",
+    "repo": "kinverylong-ai/indian-statute-mcp",
+    "homepage": "https://www.gurdharam.com/products/orionix",
+    "category": "ai-coding-agents",
+    "description": "Zero-dependency Node.js STDIO MCP server with reference sections for the Indian DPDP Act 2023, IT Act 2000, and MSMED Act 2006.",
+    "license": "MIT",
+    "added": "2026-12-20"
   }
 ]
