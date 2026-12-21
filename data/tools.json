@@ -5114,5 +5114,20 @@
     "description": "BitTorrent client for Windows and macOS with a Rust engine and a qBittorrent-compatible Web API for tools such as Sonarr and Radarr.",
     "license": "Apache-2.0",
     "added": "2026-12-20"
+  },
+  {
+    "name": "A7s Builder",
+    "repo": "A7s-AI/a7s-builder",
+    "homepage": "https://builder.a7s.ai/",
+    "category": "web-apis",
+    "description": "Cloudflare-native AI product starter on Workers, D1, R2, and TanStack Start with auth, payments, CLI scaffolding, and an agent guide.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://builder.a7s.ai/start.md"
+      }
+    ],
+    "added": "2026-12-18"
   }
 ]
