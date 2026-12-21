@@ -5216,5 +5216,14 @@
     "description": "Windows media player built on libmpv for films, series and music, with a library, subtitle search and playback of torrents.",
     "license": "GPL-3.0",
     "added": "2026-12-20"
+  },
+  {
+    "name": "DeepL Rust",
+    "repo": "Piwqust/deepl-rust",
+    "homepage": "https://github.com/Piwqust/deepl-rust",
+    "category": "productivity",
+    "description": "Unofficial DeepL desktop client, mainly for Windows, that translates selected text in a popup; needs a free or Pro DeepL account.",
+    "license": "MIT",
+    "added": "2026-12-20"
   }
 ]
