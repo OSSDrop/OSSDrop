@@ -5234,5 +5234,14 @@
     "description": "Local-first notes app for Chrome and Edge that lets you draw over your text and works offline without an account.",
     "license": "MIT",
     "added": "2026-12-20"
+  },
+  {
+    "name": "Toggl Desktop",
+    "repo": "Piwqust/toggl-desktop",
+    "homepage": "https://github.com/Piwqust/toggl-desktop",
+    "category": "productivity",
+    "description": "Unofficial Windows client for Toggl Track with a 24-hour day timeline and offline time entry; needs a Toggl Track account.",
+    "license": "MIT",
+    "added": "2026-12-20"
   }
 ]
