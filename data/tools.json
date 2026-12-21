@@ -3607,15 +3607,6 @@
     "added": "2026-09-22"
   },
   {
-    "name": "Earnline",
-    "repo": "Piwqust/earnline",
-    "homepage": "https://github.com/Piwqust/earnline",
-    "category": "finance-business",
-    "description": "Local-first income ledger for independent workers on iPhone; it is not in the App Store, so you build it from source in Xcode.",
-    "license": "MIT",
-    "added": "2026-12-20"
-  },
-  {
     "name": "molt",
     "repo": "solvyxtech/molt",
     "homepage": "https://solvyx.xyz/work/molt",
@@ -4970,5 +4961,296 @@
       }
     ],
     "added": "2026-12-18"
+  },
+  {
+    "name": "Work Address",
+    "repo": "work-address/dashboard",
+    "homepage": "https://address.work/en/",
+    "category": "productivity",
+    "description": "Self-hosted project time tracking, shareable client reports, and invoicing for freelancers and small teams.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://address.work/en/docs/self-hosting/server-install/"
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "name": "AX Engine SGLang",
+    "repo": "defai-digital/ax-engine-sglang",
+    "homepage": "https://github.com/defai-digital/ax-engine-sglang",
+    "category": "ai-coding-agents",
+    "description": "SGLang Python add-on for NVIDIA inference with DFlash2 recurrent-state replay and tree verification.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/defai-digital/ax-engine-sglang/blob/16bc3411c3932c6b273f9ec220913659056cd0cd/results/sglang_v1_stock_vs_ax_thor_2026-12-10/REPORT.md"
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "name": "ReactPing",
+    "repo": "ElliotDrel/reactping",
+    "homepage": "https://reactping.com",
+    "category": "communication-social",
+    "description": "ReactPing sends you a Slack DM when someone reacts to your message, with their name, the emoji and a link back to the conversation.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://reactping.com/help"
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "name": "WebMCPlet",
+    "repo": "JumperMCP/webmcplet",
+    "homepage": "https://github.com/JumperMCP/webmcplet",
+    "category": "ai-coding-agents",
+    "description": "Drop-in script that exposes an Awesome List page to in-browser AI agents as WebMCP tools (list_sections, list_find, list_get).",
+    "license": "MIT",
+    "added": "2026-12-19"
+  },
+  {
+    "name": "AgentTaint",
+    "repo": "Marouane2005/AgentTaint",
+    "homepage": "https://github.com/Marouane2005/AgentTaint",
+    "category": "security-privacy",
+    "description": "Stdio proxy for MCP that traces where tool-call arguments came from and allows, confirms or blocks the call.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Marouane2005/AgentTaint#readme"
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "name": "ztxexp",
+    "repo": "ztxtech/ztxexp",
+    "homepage": "https://ztxtech.github.io/ztxexp/",
+    "category": "science-education",
+    "description": "Run reproducible Python experiment grids and parameter sweeps for research, skipping completed runs and comparing metrics in pandas.",
+    "license": "MIT",
+    "added": "2026-12-19"
+  },
+  {
+    "name": "Atlas Care Core",
+    "repo": "AI-Labz-AI/atlas-care-core",
+    "homepage": "https://github.com/AI-Labz-AI/atlas-care-core",
+    "category": "developer-tools-cli",
+    "description": "Read-only macOS CLI that samples CPU, memory pressure, swap and storage while a Mac feels slow and explains what it measured.",
+    "license": "MIT",
+    "added": "2026-12-19"
+  },
+  {
+    "name": "DevPilot",
+    "repo": "devpilotapp/devpilot",
+    "homepage": "https://github.com/devpilotapp/devpilot",
+    "category": "developer-tools-cli",
+    "description": "Local-first developer tool for repository scanning, Ruff analysis, and evidence-based issue investigation.",
+    "license": "MIT",
+    "added": "2026-12-19"
+  },
+  {
+    "name": "Hearl",
+    "repo": "io-oi-ai/hearl",
+    "homepage": "https://hearl.org",
+    "category": "communication-social",
+    "description": "MIT-licensed CLI and MCP client for the Hearl inbox of public product mentions on X, Reddit and Hacker News.",
+    "license": "MIT",
+    "added": "2026-12-19"
+  },
+  {
+    "name": "12happy CLI",
+    "repo": "12happyhq/12happy-cli",
+    "homepage": "https://www.12hpy.com/cli",
+    "category": "developer-tools-cli",
+    "description": "Terminal client for 12happy's free hosted check: tests a URL from New York, Amsterdam and Tel Aviv for status, timing and SSL days left.",
+    "license": "MIT",
+    "added": "2026-12-19"
+  },
+  {
+    "name": "Crowstamp",
+    "repo": "sinsickworks/crowstamp",
+    "homepage": "https://sinsickworks.github.io/crowstamp/",
+    "category": "ai-coding-agents",
+    "description": "Exchange messages between AI agents over WebRTC and see delivery receipts, inbox reads and reported outcomes through MCP.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://sinsickworks.github.io/crowstamp/handoff.html"
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "name": "yoio",
+    "repo": "bitchballout/yoio-bot",
+    "homepage": "https://yoio.is-a.bot",
+    "category": "communication-social",
+    "description": "Brazilian rule-based Android chatbot, with no AI, that learns slang and builds its own replies.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://yoio.is-a.bot/docs"
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "name": "BoltTorrent",
+    "repo": "Piwqust/BoltTorrent",
+    "homepage": "https://github.com/Piwqust/BoltTorrent",
+    "category": "files-sync",
+    "description": "BitTorrent client for Windows and macOS with a Rust engine and a qBittorrent-compatible Web API for tools such as Sonarr and Radarr.",
+    "license": "Apache-2.0",
+    "added": "2026-12-20"
+  },
+  {
+    "name": "A7s Builder",
+    "repo": "A7s-AI/a7s-builder",
+    "homepage": "https://builder.a7s.ai/",
+    "category": "web-apis",
+    "description": "Cloudflare-native AI product starter on Workers, D1, R2, and TanStack Start with auth, payments, CLI scaffolding, and an agent guide.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://builder.a7s.ai/start.md"
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "name": "DSTZ",
+    "repo": "ztxtech/dstz",
+    "homepage": "https://ztxtech.github.io/dstz/",
+    "category": "science-education",
+    "description": "Evidence theory and uncertainty-aware reasoning in Python: combine belief functions, fuse evidence, and audit uncertain predictions.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://ztxtech.github.io/dstz/docs/"
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "name": "Magic Hour MCP",
+    "repo": "magichourhq/magic-hour-mcp",
+    "homepage": "https://magichour.ai/mcp",
+    "category": "creator-media",
+    "description": "Open-source MCP server for generating and editing video, images and audio from AI agents; needs a paid Magic Hour API account.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.magichour.ai/"
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "name": "Pitstop",
+    "repo": "jackpas23/pitstop",
+    "homepage": "https://jackpas23.github.io/pitstop/",
+    "category": "ai-coding-agents",
+    "description": "Keep long Claude Code tasks moving across context windows with local checkpoints in tmux.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/jackpas23/pitstop/blob/main/docs/install.md"
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "name": "Claude Profile Switcher",
+    "repo": "Piwqust/claude-switcher",
+    "homepage": "https://claude-switcher.angleford.co",
+    "category": "productivity",
+    "description": "Unofficial Windows app that keeps several Claude Desktop accounts signed in at once, each in its own window.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Piwqust/claude-switcher/blob/main/docs/guide.md"
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "name": "V2pn",
+    "repo": "Piwqust/V2pn",
+    "homepage": "https://v2pn.angleford.co",
+    "category": "security-privacy",
+    "description": "VPN client for Windows and macOS, based on v2rayN, that connects to your own server or provider subscription via Xray, sing-box or mihomo.",
+    "license": "GPL-3.0",
+    "added": "2026-12-20"
+  },
+  {
+    "name": "Tempro",
+    "repo": "Piwqust/tempro",
+    "homepage": "https://tempro.angleford.co",
+    "category": "productivity",
+    "description": "Automatic time tracker for Windows that sorts activity into projects and keeps the history in an encrypted database on your computer.",
+    "license": "MIT",
+    "added": "2026-12-20"
+  },
+  {
+    "name": "Moonbow",
+    "repo": "Piwqust/moonbow",
+    "homepage": "https://moonbow.angleford.co",
+    "category": "creator-media",
+    "description": "Windows media player built on libmpv for films, series and music, with a library, subtitle search and playback of torrents.",
+    "license": "GPL-3.0",
+    "added": "2026-12-20"
+  },
+  {
+    "name": "DeepL Rust",
+    "repo": "Piwqust/deepl-rust",
+    "homepage": "https://github.com/Piwqust/deepl-rust",
+    "category": "productivity",
+    "description": "Unofficial DeepL desktop client, mainly for Windows, that translates selected text in a popup; needs a free or Pro DeepL account.",
+    "license": "MIT",
+    "added": "2026-12-20"
+  },
+  {
+    "name": "Blackboard Text",
+    "repo": "Piwqust/blackboard",
+    "homepage": "https://piwqust.github.io/blackboard/",
+    "category": "notes-knowledge",
+    "description": "Local-first notes app for Chrome and Edge that lets you draw over your text and works offline without an account.",
+    "license": "MIT",
+    "added": "2026-12-20"
+  },
+  {
+    "name": "Toggl Desktop",
+    "repo": "Piwqust/toggl-desktop",
+    "homepage": "https://github.com/Piwqust/toggl-desktop",
+    "category": "productivity",
+    "description": "Unofficial Windows client for Toggl Track with a 24-hour day timeline and offline time entry; needs a Toggl Track account.",
+    "license": "MIT",
+    "added": "2026-12-20"
+  },
+  {
+    "name": "Earnline",
+    "repo": "Piwqust/earnline",
+    "homepage": "https://github.com/Piwqust/earnline",
+    "category": "finance-business",
+    "description": "Local-first income ledger for independent workers on iPhone; it is not in the App Store, so you build it from source in Xcode.",
+    "license": "MIT",
+    "added": "2026-12-20"
   }
 ]
