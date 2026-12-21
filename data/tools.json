@@ -5189,5 +5189,14 @@
       }
     ],
     "added": "2026-12-20"
+  },
+  {
+    "name": "V2pn",
+    "repo": "Piwqust/V2pn",
+    "homepage": "https://v2pn.angleford.co",
+    "category": "security-privacy",
+    "description": "VPN client for Windows and macOS, based on v2rayN, that connects to your own server or provider subscription via Xray, sing-box or mihomo.",
+    "license": "GPL-3.0",
+    "added": "2026-12-20"
   }
 ]
