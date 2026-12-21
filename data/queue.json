@@ -1,1 +1,182 @@
-[]
+[
+  {
+    "name": "Crowstamp",
+    "repo": "sinsickworks/crowstamp",
+    "homepage": "https://sinsickworks.github.io/crowstamp/",
+    "category": "ai-coding-agents",
+    "description": "Exchange messages between AI agents over WebRTC and see delivery receipts, inbox reads and reported outcomes through MCP.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://sinsickworks.github.io/crowstamp/handoff.html"
+      }
+    ],
+    "publishOn": "2026-12-21"
+  },
+  {
+    "name": "BoltTorrent",
+    "repo": "Piwqust/BoltTorrent",
+    "homepage": "https://github.com/Piwqust/BoltTorrent",
+    "category": "files-sync",
+    "description": "BitTorrent client for Windows and macOS with a Rust engine and a qBittorrent-compatible Web API for tools such as Sonarr and Radarr.",
+    "license": "Apache-2.0",
+    "publishOn": "2026-12-21"
+  },
+  {
+    "name": "A7s Builder",
+    "repo": "A7s-AI/a7s-builder",
+    "homepage": "https://builder.a7s.ai/",
+    "category": "web-apis",
+    "description": "Cloudflare-native AI product starter on Workers, D1, R2, and TanStack Start with auth, payments, CLI scaffolding, and an agent guide.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://builder.a7s.ai/start.md"
+      }
+    ],
+    "publishOn": "2026-12-21"
+  },
+  {
+    "name": "DSTZ",
+    "repo": "ztxtech/dstz",
+    "homepage": "https://ztxtech.github.io/dstz/",
+    "category": "science-education",
+    "description": "Evidence theory and uncertainty-aware reasoning in Python: combine belief functions, fuse evidence, and audit uncertain predictions.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://ztxtech.github.io/dstz/docs/"
+      }
+    ],
+    "publishOn": "2026-12-21"
+  },
+  {
+    "name": "Magic Hour MCP",
+    "repo": "magichourhq/magic-hour-mcp",
+    "homepage": "https://magichour.ai/mcp",
+    "category": "creator-media",
+    "description": "Open-source MCP server for generating and editing video, images and audio from AI agents; needs a paid Magic Hour API account.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.magichour.ai/"
+      }
+    ],
+    "publishOn": "2026-12-21"
+  },
+  {
+    "name": "Pitstop",
+    "repo": "jackpas23/pitstop",
+    "homepage": "https://jackpas23.github.io/pitstop/",
+    "category": "ai-coding-agents",
+    "description": "Keep long Claude Code tasks moving across context windows with local checkpoints in tmux.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/jackpas23/pitstop/blob/main/docs/install.md"
+      }
+    ],
+    "publishOn": "2026-12-21"
+  },
+  {
+    "name": "Claude Profile Switcher",
+    "repo": "Piwqust/claude-switcher",
+    "homepage": "https://claude-switcher.angleford.co",
+    "category": "productivity",
+    "description": "Unofficial Windows app that keeps several Claude Desktop accounts signed in at once, each in its own window.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Piwqust/claude-switcher/blob/main/docs/guide.md"
+      }
+    ],
+    "publishOn": "2026-12-21"
+  },
+  {
+    "name": "V2pn",
+    "repo": "Piwqust/V2pn",
+    "homepage": "https://v2pn.angleford.co",
+    "category": "security-privacy",
+    "description": "VPN client for Windows and macOS, based on v2rayN, that connects to your own server or provider subscription via Xray, sing-box or mihomo.",
+    "license": "GPL-3.0",
+    "publishOn": "2026-12-21"
+  },
+  {
+    "name": "Tempro",
+    "repo": "Piwqust/tempro",
+    "homepage": "https://tempro.angleford.co",
+    "category": "productivity",
+    "description": "Automatic time tracker for Windows that sorts activity into projects and keeps the history in an encrypted database on your computer.",
+    "license": "MIT",
+    "publishOn": "2026-12-21"
+  },
+  {
+    "name": "Moonbow",
+    "repo": "Piwqust/moonbow",
+    "homepage": "https://moonbow.angleford.co",
+    "category": "creator-media",
+    "description": "Windows media player built on libmpv for films, series and music, with a library, subtitle search and playback of torrents.",
+    "license": "GPL-3.0",
+    "publishOn": "2026-12-21"
+  },
+  {
+    "name": "DeepL Rust",
+    "repo": "Piwqust/deepl-rust",
+    "homepage": "https://github.com/Piwqust/deepl-rust",
+    "category": "productivity",
+    "description": "Unofficial DeepL desktop client, mainly for Windows, that translates selected text in a popup; needs a free or Pro DeepL account.",
+    "license": "MIT",
+    "publishOn": "2026-12-21"
+  },
+  {
+    "name": "Blackboard Text",
+    "repo": "Piwqust/blackboard",
+    "homepage": "https://piwqust.github.io/blackboard/",
+    "category": "notes-knowledge",
+    "description": "Local-first notes app for Chrome and Edge that lets you draw over your text and works offline without an account.",
+    "license": "MIT",
+    "publishOn": "2026-12-21"
+  },
+  {
+    "name": "Toggl Desktop",
+    "repo": "Piwqust/toggl-desktop",
+    "homepage": "https://github.com/Piwqust/toggl-desktop",
+    "category": "productivity",
+    "description": "Unofficial Windows client for Toggl Track with a 24-hour day timeline and offline time entry; needs a Toggl Track account.",
+    "license": "MIT",
+    "publishOn": "2026-12-21"
+  },
+  {
+    "name": "Earnline",
+    "repo": "Piwqust/earnline",
+    "homepage": "https://github.com/Piwqust/earnline",
+    "category": "finance-business",
+    "description": "Local-first income ledger for independent workers on iPhone; it is not in the App Store, so you build it from source in Xcode.",
+    "license": "MIT",
+    "publishOn": "2026-12-21"
+  },
+  {
+    "name": "gmail-cli",
+    "repo": "nks-hub/gmail-cli",
+    "homepage": "https://github.com/nks-hub/gmail-cli",
+    "category": "communication-social",
+    "description": "Command-line client for Gmail and Google Calendar with JSON output, for use in scripts and by AI assistants; one standalone binary.",
+    "license": "MIT",
+    "publishOn": "2026-12-21"
+  },
+  {
+    "name": "NKS WebDev Console",
+    "repo": "nks-hub/webdev-console",
+    "homepage": "https://github.com/nks-hub/webdev-console",
+    "category": "developer-tools-cli",
+    "description": "Local web development environment for Windows, macOS and Linux that runs Apache, PHP, MySQL or MariaDB and SSL for each site.",
+    "license": "MIT",
+    "publishOn": "2026-12-21"
+  }
+]
