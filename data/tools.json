@@ -5243,5 +5243,14 @@
     "description": "Unofficial Windows client for Toggl Track with a 24-hour day timeline and offline time entry; needs a Toggl Track account.",
     "license": "MIT",
     "added": "2026-12-20"
+  },
+  {
+    "name": "Earnline",
+    "repo": "Piwqust/earnline",
+    "homepage": "https://github.com/Piwqust/earnline",
+    "category": "finance-business",
+    "description": "Local-first income ledger for independent workers on iPhone; it is not in the App Store, so you build it from source in Xcode.",
+    "license": "MIT",
+    "added": "2026-12-20"
   }
 ]
