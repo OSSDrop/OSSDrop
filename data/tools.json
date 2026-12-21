@@ -5198,5 +5198,14 @@
     "description": "VPN client for Windows and macOS, based on v2rayN, that connects to your own server or provider subscription via Xray, sing-box or mihomo.",
     "license": "GPL-3.0",
     "added": "2026-12-20"
+  },
+  {
+    "name": "Tempro",
+    "repo": "Piwqust/tempro",
+    "homepage": "https://tempro.angleford.co",
+    "category": "productivity",
+    "description": "Automatic time tracker for Windows that sorts activity into projects and keeps the history in an encrypted database on your computer.",
+    "license": "MIT",
+    "added": "2026-12-20"
   }
 ]
