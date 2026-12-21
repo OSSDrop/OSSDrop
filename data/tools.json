@@ -838,15 +838,6 @@
     "added": "2026-07-28"
   },
   {
-    "name": "BoltTorrent",
-    "repo": "Piwqust/BoltTorrent",
-    "homepage": "https://github.com/Piwqust/BoltTorrent",
-    "category": "files-sync",
-    "description": "BitTorrent client for Windows and macOS with a Rust engine and a qBittorrent-compatible Web API for tools such as Sonarr and Radarr.",
-    "license": "Apache-2.0",
-    "added": "2026-12-20"
-  },
-  {
     "name": "Odoo",
     "repo": "odoo/odoo",
     "homepage": "https://www.odoo.com",
@@ -4970,5 +4961,158 @@
       }
     ],
     "added": "2026-12-18"
+  },
+  {
+    "name": "Work Address",
+    "repo": "work-address/dashboard",
+    "homepage": "https://address.work/en/",
+    "category": "productivity",
+    "description": "Self-hosted project time tracking, shareable client reports, and invoicing for freelancers and small teams.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://address.work/en/docs/self-hosting/server-install/"
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "name": "AX Engine SGLang",
+    "repo": "defai-digital/ax-engine-sglang",
+    "homepage": "https://github.com/defai-digital/ax-engine-sglang",
+    "category": "ai-coding-agents",
+    "description": "SGLang Python add-on for NVIDIA inference with DFlash2 recurrent-state replay and tree verification.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/defai-digital/ax-engine-sglang/blob/16bc3411c3932c6b273f9ec220913659056cd0cd/results/sglang_v1_stock_vs_ax_thor_2026-12-10/REPORT.md"
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "name": "ReactPing",
+    "repo": "ElliotDrel/reactping",
+    "homepage": "https://reactping.com",
+    "category": "communication-social",
+    "description": "ReactPing sends you a Slack DM when someone reacts to your message, with their name, the emoji and a link back to the conversation.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://reactping.com/help"
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "name": "WebMCPlet",
+    "repo": "JumperMCP/webmcplet",
+    "homepage": "https://github.com/JumperMCP/webmcplet",
+    "category": "ai-coding-agents",
+    "description": "Drop-in script that exposes an Awesome List page to in-browser AI agents as WebMCP tools (list_sections, list_find, list_get).",
+    "license": "MIT",
+    "added": "2026-12-19"
+  },
+  {
+    "name": "AgentTaint",
+    "repo": "Marouane2005/AgentTaint",
+    "homepage": "https://github.com/Marouane2005/AgentTaint",
+    "category": "security-privacy",
+    "description": "Stdio proxy for MCP that traces where tool-call arguments came from and allows, confirms or blocks the call.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Marouane2005/AgentTaint#readme"
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "name": "ztxexp",
+    "repo": "ztxtech/ztxexp",
+    "homepage": "https://ztxtech.github.io/ztxexp/",
+    "category": "science-education",
+    "description": "Run reproducible Python experiment grids and parameter sweeps for research, skipping completed runs and comparing metrics in pandas.",
+    "license": "MIT",
+    "added": "2026-12-19"
+  },
+  {
+    "name": "Atlas Care Core",
+    "repo": "AI-Labz-AI/atlas-care-core",
+    "homepage": "https://github.com/AI-Labz-AI/atlas-care-core",
+    "category": "developer-tools-cli",
+    "description": "Read-only macOS CLI that samples CPU, memory pressure, swap and storage while a Mac feels slow and explains what it measured.",
+    "license": "MIT",
+    "added": "2026-12-19"
+  },
+  {
+    "name": "DevPilot",
+    "repo": "devpilotapp/devpilot",
+    "homepage": "https://github.com/devpilotapp/devpilot",
+    "category": "developer-tools-cli",
+    "description": "Local-first developer tool for repository scanning, Ruff analysis, and evidence-based issue investigation.",
+    "license": "MIT",
+    "added": "2026-12-19"
+  },
+  {
+    "name": "Hearl",
+    "repo": "io-oi-ai/hearl",
+    "homepage": "https://hearl.org",
+    "category": "communication-social",
+    "description": "MIT-licensed CLI and MCP client for the Hearl inbox of public product mentions on X, Reddit and Hacker News.",
+    "license": "MIT",
+    "added": "2026-12-19"
+  },
+  {
+    "name": "12happy CLI",
+    "repo": "12happyhq/12happy-cli",
+    "homepage": "https://www.12hpy.com/cli",
+    "category": "developer-tools-cli",
+    "description": "Terminal client for 12happy's free hosted check: tests a URL from New York, Amsterdam and Tel Aviv for status, timing and SSL days left.",
+    "license": "MIT",
+    "added": "2026-12-19"
+  },
+  {
+    "name": "Crowstamp",
+    "repo": "sinsickworks/crowstamp",
+    "homepage": "https://sinsickworks.github.io/crowstamp/",
+    "category": "ai-coding-agents",
+    "description": "Exchange messages between AI agents over WebRTC and see delivery receipts, inbox reads and reported outcomes through MCP.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://sinsickworks.github.io/crowstamp/handoff.html"
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "name": "yoio",
+    "repo": "bitchballout/yoio-bot",
+    "homepage": "https://yoio.is-a.bot",
+    "category": "communication-social",
+    "description": "Brazilian rule-based Android chatbot, with no AI, that learns slang and builds its own replies.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://yoio.is-a.bot/docs"
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "name": "BoltTorrent",
+    "repo": "Piwqust/BoltTorrent",
+    "homepage": "https://github.com/Piwqust/BoltTorrent",
+    "category": "files-sync",
+    "description": "BitTorrent client for Windows and macOS with a Rust engine and a qBittorrent-compatible Web API for tools such as Sonarr and Radarr.",
+    "license": "Apache-2.0",
+    "added": "2026-12-20"
   }
 ]
