@@ -5207,5 +5207,14 @@
     "description": "Automatic time tracker for Windows that sorts activity into projects and keeps the history in an encrypted database on your computer.",
     "license": "MIT",
     "added": "2026-12-20"
+  },
+  {
+    "name": "Moonbow",
+    "repo": "Piwqust/moonbow",
+    "homepage": "https://moonbow.angleford.co",
+    "category": "creator-media",
+    "description": "Windows media player built on libmpv for films, series and music, with a library, subtitle search and playback of torrents.",
+    "license": "GPL-3.0",
+    "added": "2026-12-20"
   }
 ]
