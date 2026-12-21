@@ -5252,5 +5252,14 @@
     "description": "Local-first income ledger for independent workers on iPhone; it is not in the App Store, so you build it from source in Xcode.",
     "license": "MIT",
     "added": "2026-12-20"
+  },
+  {
+    "name": "gmail-cli",
+    "repo": "nks-hub/gmail-cli",
+    "homepage": "https://github.com/nks-hub/gmail-cli",
+    "category": "communication-social",
+    "description": "Command-line client for Gmail and Google Calendar with JSON output, for use in scripts and by AI assistants; one standalone binary.",
+    "license": "MIT",
+    "added": "2026-12-18"
   }
 ]
