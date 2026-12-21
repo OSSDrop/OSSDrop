@@ -1,20 +1,5 @@
 [
   {
-    "name": "Crowstamp",
-    "repo": "sinsickworks/crowstamp",
-    "homepage": "https://sinsickworks.github.io/crowstamp/",
-    "category": "ai-coding-agents",
-    "description": "Exchange messages between AI agents over WebRTC and see delivery receipts, inbox reads and reported outcomes through MCP.",
-    "license": "MIT",
-    "links": [
-      {
-        "label": "docs",
-        "url": "https://sinsickworks.github.io/crowstamp/handoff.html"
-      }
-    ],
-    "publishOn": "2026-12-21"
-  },
-  {
     "name": "BoltTorrent",
     "repo": "Piwqust/BoltTorrent",
     "homepage": "https://github.com/Piwqust/BoltTorrent",
@@ -123,7 +108,7 @@
     "category": "creator-media",
     "description": "Windows media player built on libmpv for films, series and music, with a library, subtitle search and playback of torrents.",
     "license": "GPL-3.0",
-    "publishOn": "2026-12-21"
+    "publishOn": "2026-12-22"
   },
   {
     "name": "DeepL Rust",
@@ -132,7 +117,7 @@
     "category": "productivity",
     "description": "Unofficial DeepL desktop client, mainly for Windows, that translates selected text in a popup; needs a free or Pro DeepL account.",
     "license": "MIT",
-    "publishOn": "2026-12-21"
+    "publishOn": "2026-12-22"
   },
   {
     "name": "Blackboard Text",
@@ -141,7 +126,7 @@
     "category": "notes-knowledge",
     "description": "Local-first notes app for Chrome and Edge that lets you draw over your text and works offline without an account.",
     "license": "MIT",
-    "publishOn": "2026-12-21"
+    "publishOn": "2026-12-22"
   },
   {
     "name": "Toggl Desktop",
@@ -150,7 +135,7 @@
     "category": "productivity",
     "description": "Unofficial Windows client for Toggl Track with a 24-hour day timeline and offline time entry; needs a Toggl Track account.",
     "license": "MIT",
-    "publishOn": "2026-12-21"
+    "publishOn": "2026-12-22"
   },
   {
     "name": "Earnline",
@@ -159,7 +144,7 @@
     "category": "finance-business",
     "description": "Local-first income ledger for independent workers on iPhone; it is not in the App Store, so you build it from source in Xcode.",
     "license": "MIT",
-    "publishOn": "2026-12-21"
+    "publishOn": "2026-12-22"
   },
   {
     "name": "gmail-cli",
@@ -168,7 +153,7 @@
     "category": "communication-social",
     "description": "Command-line client for Gmail and Google Calendar with JSON output, for use in scripts and by AI assistants; one standalone binary.",
     "license": "MIT",
-    "publishOn": "2026-12-21"
+    "publishOn": "2026-12-22"
   },
   {
     "name": "NKS WebDev Console",
@@ -177,6 +162,6 @@
     "category": "developer-tools-cli",
     "description": "Local web development environment for Windows, macOS and Linux that runs Apache, PHP, MySQL or MariaDB and SSL for each site.",
     "license": "MIT",
-    "publishOn": "2026-12-21"
+    "publishOn": "2026-12-22"
   }
 ]

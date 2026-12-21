@@ -5077,6 +5077,21 @@
     "added": "2026-12-19"
   },
   {
+    "name": "Crowstamp",
+    "repo": "sinsickworks/crowstamp",
+    "homepage": "https://sinsickworks.github.io/crowstamp/",
+    "category": "ai-coding-agents",
+    "description": "Exchange messages between AI agents over WebRTC and see delivery receipts, inbox reads and reported outcomes through MCP.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://sinsickworks.github.io/crowstamp/handoff.html"
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
     "name": "yoio",
     "repo": "bitchballout/yoio-bot",
     "homepage": "https://yoio.is-a.bot",
