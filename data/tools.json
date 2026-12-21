@@ -5105,5 +5105,14 @@
       }
     ],
     "added": "2026-12-19"
+  },
+  {
+    "name": "QuantDinger",
+    "repo": "OpenByteInc/QuantDinger",
+    "homepage": "https://quantdinger.com",
+    "category": "finance-business",
+    "description": "Backtest Python strategies, compare saved runs and follow simulated trades on your own server.",
+    "license": "Apache-2.0",
+    "added": "2026-12-21"
   }
 ]
