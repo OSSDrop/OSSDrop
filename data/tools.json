@@ -5129,5 +5129,20 @@
       }
     ],
     "added": "2026-12-18"
+  },
+  {
+    "name": "DSTZ",
+    "repo": "ztxtech/dstz",
+    "homepage": "https://ztxtech.github.io/dstz/",
+    "category": "science-education",
+    "description": "Evidence theory and uncertainty-aware reasoning in Python: combine belief functions, fuse evidence, and audit uncertain predictions.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://ztxtech.github.io/dstz/docs/"
+      }
+    ],
+    "added": "2026-12-21"
   }
 ]
