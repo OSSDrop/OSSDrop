@@ -5207,5 +5207,14 @@
     "description": "Automatic time tracker for Windows that sorts activity into projects and keeps the history in an encrypted database on your computer.",
     "license": "MIT",
     "added": "2026-12-21"
+  },
+  {
+    "name": "OpenVoiceFlow",
+    "repo": "shimoverse/openvoiceflow",
+    "homepage": "https://openvoiceflow.com",
+    "category": "productivity",
+    "description": "Local-first voice dictation for macOS with on-device transcription and text insertion into your apps.",
+    "license": "AGPL-3.0",
+    "added": "2026-12-21"
   }
 ]
