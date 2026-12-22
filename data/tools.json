@@ -5207,5 +5207,14 @@
     "description": "Automatic time tracker for Windows that sorts activity into projects and keeps the history in an encrypted database on your computer.",
     "license": "MIT",
     "added": "2026-12-21"
+  },
+  {
+    "name": "Alook",
+    "repo": "alookai/alook",
+    "homepage": "https://alook.ai",
+    "category": "ai-coding-agents",
+    "description": "Open-source workspace where teams and local coding agents (Claude Code, Codex, Cursor, OpenCode) collaborate in shared rooms.",
+    "license": "Apache-2.0",
+    "added": "2026-12-22"
   }
 ]
