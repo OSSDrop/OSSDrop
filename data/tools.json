@@ -5207,5 +5207,14 @@
     "description": "Automatic time tracker for Windows that sorts activity into projects and keeps the history in an encrypted database on your computer.",
     "license": "MIT",
     "added": "2026-12-21"
+  },
+  {
+    "name": "orca-starter",
+    "repo": "Tains-Max/orca-starter",
+    "homepage": "https://tains-max.github.io/orca-starter/",
+    "category": "ai-coding-agents",
+    "description": "Plain-Markdown SKILL.md starter pack for AI coding agents and web chats with 6 safety red lines, quota rules, and persistent memory.",
+    "license": "MIT",
+    "added": "2026-12-22"
   }
 ]
