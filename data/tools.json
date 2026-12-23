@@ -5270,5 +5270,20 @@
     "description": "Local web development environment for Windows, macOS and Linux that runs Apache, PHP, MySQL or MariaDB and SSL for each site.",
     "license": "MIT",
     "added": "2026-12-22"
+  },
+  {
+    "name": "ReadAnyDoc",
+    "repo": "arpitpatel25/ReadAnyDoc",
+    "homepage": "https://readanydoc.com/",
+    "category": "ai-coding-agents",
+    "description": "Parses PDFs, scans and Office files into Markdown or typed fields with page positions, for developers building RAG and extraction.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://readanydoc.com/docs/"
+      }
+    ],
+    "added": "2026-12-23"
   }
 ]
