@@ -5378,5 +5378,20 @@
       }
     ],
     "added": "2026-12-23"
+  },
+  {
+    "name": "PDF Redaction Leak Checker",
+    "repo": "Sophon-LLC/office-pdf-local-fidelity-benchmark",
+    "homepage": "https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/",
+    "category": "security-privacy",
+    "description": "Zero-upload browser tool and CLI benchmark suite for security and legal teams to detect PDF redaction text leaks and metadata.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://office-pdf-local-fidelity-benchmark.readthedocs.io/en/latest/"
+      }
+    ],
+    "added": "2026-12-23"
   }
 ]
