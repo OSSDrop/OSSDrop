@@ -5279,5 +5279,14 @@
     "description": "A local Python mock that shows developers which model API path their client calls and diagnoses routing errors.",
     "license": "MIT",
     "added": "2026-12-23"
+  },
+  {
+    "name": "Agent Duel",
+    "repo": "bottomless/agent-duel",
+    "homepage": "https://agentduel.com",
+    "category": "ai-coding-agents",
+    "description": "Desktop app that runs two hidden coding models on the same task in your repo and lets you vote before showing their names.",
+    "license": "AGPL-3.0-or-later",
+    "added": "2026-12-23"
   }
 ]
