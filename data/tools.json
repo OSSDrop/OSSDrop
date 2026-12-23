@@ -5297,5 +5297,20 @@
     "description": "Desktop app that runs two hidden coding models on the same task in your repo; uses Agent Duel's hosted service for sign-in and models.",
     "license": "AGPL-3.0-or-later",
     "added": "2026-12-23"
+  },
+  {
+    "name": "ReadAnyDoc",
+    "repo": "arpitpatel25/ReadAnyDoc",
+    "homepage": "https://readanydoc.com/",
+    "category": "ai-coding-agents",
+    "description": "Parses PDFs, scans and Office files into Markdown or typed fields with page positions, for developers building RAG and extraction.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://readanydoc.com/docs/"
+      }
+    ],
+    "added": "2026-12-23"
   }
 ]
