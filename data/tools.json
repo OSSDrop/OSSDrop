@@ -5417,5 +5417,23 @@
     "description": "Open-source workspace where teams and local coding agents (Claude Code, Codex, Cursor, OpenCode) collaborate in shared rooms.",
     "license": "Apache-2.0",
     "added": "2026-12-22"
+  },
+  {
+    "name": "QuantDinger",
+    "repo": "OpenByteInc/QuantDinger",
+    "homepage": "https://quantdinger.com",
+    "category": "finance-business",
+    "description": "Backtest Python strategies, compare saved runs and follow simulated trades on your own server.",
+    "license": "Apache-2.0",
+    "added": "2026-12-21"
+  },
+  {
+    "name": "WebGPU storm clouds",
+    "repo": "anriku-ventures/webgpu-storm-clouds",
+    "homepage": "https://anriku-ventures.github.io/webgpu-storm-clouds/",
+    "category": "creator-media",
+    "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
+    "license": "MIT",
+    "added": "2026-12-22"
   }
 ]
