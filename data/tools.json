@@ -5354,5 +5354,14 @@
       }
     ],
     "added": "2026-12-21"
+  },
+  {
+    "name": "ChatGPT Cost Lens",
+    "repo": "shimoverse/codex-cost-lens",
+    "homepage": "https://getcostlens.vercel.app",
+    "category": "developer-tools-cli",
+    "description": "macOS menu bar app for tracking Codex usage allowance, reset times and API-equivalent cost estimates by project.",
+    "license": "MIT",
+    "added": "2026-12-21"
   }
 ]
