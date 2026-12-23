@@ -5339,5 +5339,20 @@
     "description": "Browser screen recorder and demo editor for Windows and web with auto-zoom and local MP4 export; Pro features are a paid upgrade.",
     "license": "MIT",
     "added": "2026-12-21"
+  },
+  {
+    "name": "Agent Roundtable",
+    "repo": "amirrezaardebili/agent-roundtable",
+    "homepage": "https://github.com/amirrezaardebili/agent-roundtable",
+    "category": "ai-coding-agents",
+    "description": "Local-first specialist review toolkit for software teams, with Codex skills, optional model panels, and offline reports.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/amirrezaardebili/agent-roundtable/blob/main/docs/quickstart.md"
+      }
+    ],
+    "added": "2026-12-21"
   }
 ]
