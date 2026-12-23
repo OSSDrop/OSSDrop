@@ -5270,5 +5270,20 @@
     "description": "Local web development environment for Windows, macOS and Linux that runs Apache, PHP, MySQL or MariaDB and SSL for each site.",
     "license": "MIT",
     "added": "2026-12-22"
+  },
+  {
+    "name": "Taskade CLI",
+    "repo": "taskade/cli",
+    "homepage": "https://github.com/taskade/cli",
+    "category": "developer-tools-cli",
+    "description": "CLI that connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted Taskade MCP server and needs a Taskade account.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://www.taskade.com/docs/mcp"
+      }
+    ],
+    "added": "2026-12-23"
   }
 ]
