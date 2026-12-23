@@ -5270,14 +5270,5 @@
     "description": "Local web development environment for Windows, macOS and Linux that runs Apache, PHP, MySQL or MariaDB and SSL for each site.",
     "license": "MIT",
     "added": "2026-12-22"
-  },
-  {
-    "name": "LLM Route Mock",
-    "repo": "cooldk/llm-route-mock",
-    "homepage": "https://github.com/cooldk/llm-route-mock",
-    "category": "developer-tools-cli",
-    "description": "A local Python mock that shows developers which model API path their client calls and diagnoses routing errors.",
-    "license": "MIT",
-    "added": "2026-12-18"
   }
 ]
