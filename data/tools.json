@@ -5330,5 +5330,14 @@
     "description": "Verify signed AI evidence archives locally from the command line without an account or service connection.",
     "license": "Apache-2.0",
     "added": "2026-12-21"
+  },
+  {
+    "name": "CineShot Studio",
+    "repo": "ylty1516/cineshot-studio",
+    "homepage": "https://jungal.live/studio/",
+    "category": "creator-media",
+    "description": "Browser screen recorder and demo editor for Windows and web with auto-zoom and local MP4 export; Pro features are a paid upgrade.",
+    "license": "MIT",
+    "added": "2026-12-21"
   }
 ]
