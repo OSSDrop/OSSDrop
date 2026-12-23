@@ -5272,6 +5272,33 @@
     "added": "2026-12-22"
   },
   {
+    "name": "LLM Route Mock",
+    "repo": "cooldk/llm-route-mock",
+    "homepage": "https://github.com/cooldk/llm-route-mock",
+    "category": "developer-tools-cli",
+    "description": "A local Python mock that shows developers which model API path their client calls and diagnoses routing errors.",
+    "license": "MIT",
+    "added": "2026-12-23"
+  },
+  {
+    "name": "Superagent",
+    "repo": "pungme/superagent-desktop",
+    "homepage": "https://superagent.computer",
+    "category": "ai-coding-agents",
+    "description": "Desktop app for macOS (Windows in beta) that runs Claude Code, Codex and Antigravity agents in parallel, each on its own git worktree.",
+    "license": "MIT",
+    "added": "2026-12-23"
+  },
+  {
+    "name": "Agent Duel",
+    "repo": "bottomless/agent-duel",
+    "homepage": "https://agentduel.com",
+    "category": "ai-coding-agents",
+    "description": "Desktop app that runs two hidden coding models on the same task in your repo; uses Agent Duel's hosted service for sign-in and models.",
+    "license": "AGPL-3.0-or-later",
+    "added": "2026-12-23"
+  },
+  {
     "name": "ReadAnyDoc",
     "repo": "arpitpatel25/ReadAnyDoc",
     "homepage": "https://readanydoc.com/",
