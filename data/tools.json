@@ -5209,6 +5209,207 @@
     "added": "2026-12-21"
   },
   {
+    "name": "Moonbow",
+    "repo": "Piwqust/moonbow",
+    "homepage": "https://moonbow.angleford.co",
+    "category": "creator-media",
+    "description": "Windows media player built on libmpv for films, series and music, with a library, subtitle search and playback of torrents.",
+    "license": "GPL-3.0",
+    "added": "2026-12-22"
+  },
+  {
+    "name": "DeepL Rust",
+    "repo": "Piwqust/deepl-rust",
+    "homepage": "https://github.com/Piwqust/deepl-rust",
+    "category": "productivity",
+    "description": "Unofficial DeepL desktop client, mainly for Windows, that translates selected text in a popup; needs a free or Pro DeepL account.",
+    "license": "MIT",
+    "added": "2026-12-22"
+  },
+  {
+    "name": "Blackboard Text",
+    "repo": "Piwqust/blackboard",
+    "homepage": "https://piwqust.github.io/blackboard/",
+    "category": "notes-knowledge",
+    "description": "Local-first notes app for Chrome and Edge that lets you draw over your text and works offline without an account.",
+    "license": "MIT",
+    "added": "2026-12-22"
+  },
+  {
+    "name": "Toggl Desktop",
+    "repo": "Piwqust/toggl-desktop",
+    "homepage": "https://github.com/Piwqust/toggl-desktop",
+    "category": "productivity",
+    "description": "Unofficial Windows client for Toggl Track with a 24-hour day timeline and offline time entry; needs a Toggl Track account.",
+    "license": "MIT",
+    "added": "2026-12-22"
+  },
+  {
+    "name": "Earnline",
+    "repo": "Piwqust/earnline",
+    "homepage": "https://github.com/Piwqust/earnline",
+    "category": "finance-business",
+    "description": "Local-first income ledger for independent workers on iPhone; it is not in the App Store, so you build it from source in Xcode.",
+    "license": "MIT",
+    "added": "2026-12-22"
+  },
+  {
+    "name": "gmail-cli",
+    "repo": "nks-hub/gmail-cli",
+    "homepage": "https://github.com/nks-hub/gmail-cli",
+    "category": "communication-social",
+    "description": "Command-line client for Gmail and Google Calendar with JSON output, for use in scripts and by AI assistants; one standalone binary.",
+    "license": "MIT",
+    "added": "2026-12-22"
+  },
+  {
+    "name": "NKS WebDev Console",
+    "repo": "nks-hub/webdev-console",
+    "homepage": "https://github.com/nks-hub/webdev-console",
+    "category": "developer-tools-cli",
+    "description": "Local web development environment for Windows, macOS and Linux that runs Apache, PHP, MySQL or MariaDB and SSL for each site.",
+    "license": "MIT",
+    "added": "2026-12-22"
+  },
+  {
+    "name": "LLM Route Mock",
+    "repo": "cooldk/llm-route-mock",
+    "homepage": "https://github.com/cooldk/llm-route-mock",
+    "category": "developer-tools-cli",
+    "description": "A local Python mock that shows developers which model API path their client calls and diagnoses routing errors.",
+    "license": "MIT",
+    "added": "2026-12-23"
+  },
+  {
+    "name": "Superagent",
+    "repo": "pungme/superagent-desktop",
+    "homepage": "https://superagent.computer",
+    "category": "ai-coding-agents",
+    "description": "Desktop app for macOS (Windows in beta) that runs Claude Code, Codex and Antigravity agents in parallel, each on its own git worktree.",
+    "license": "MIT",
+    "added": "2026-12-23"
+  },
+  {
+    "name": "Agent Duel",
+    "repo": "bottomless/agent-duel",
+    "homepage": "https://agentduel.com",
+    "category": "ai-coding-agents",
+    "description": "Desktop app that runs two hidden coding models on the same task in your repo; uses Agent Duel's hosted service for sign-in and models.",
+    "license": "AGPL-3.0-or-later",
+    "added": "2026-12-23"
+  },
+  {
+    "name": "ReadAnyDoc",
+    "repo": "arpitpatel25/ReadAnyDoc",
+    "homepage": "https://readanydoc.com/",
+    "category": "ai-coding-agents",
+    "description": "Parses PDFs, scans and Office files into Markdown or typed fields with page positions, for developers building RAG and extraction.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://readanydoc.com/docs/"
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "name": "OpenVoiceFlow",
+    "repo": "shimoverse/openvoiceflow",
+    "homepage": "https://openvoiceflow.com",
+    "category": "productivity",
+    "description": "Local-first voice dictation for macOS with on-device transcription and text insertion into your apps.",
+    "license": "AGPL-3.0",
+    "added": "2026-12-21"
+  },
+  {
+    "name": "NeoMundi Evidence Verify",
+    "repo": "neomundi-io/neomundi-evidence-gateway",
+    "homepage": "https://github.com/neomundi-io/neomundi-evidence-gateway",
+    "category": "developer-tools-cli",
+    "description": "Verify signed AI evidence archives locally from the command line without an account or service connection.",
+    "license": "Apache-2.0",
+    "added": "2026-12-21"
+  },
+  {
+    "name": "CineShot Studio",
+    "repo": "ylty1516/cineshot-studio",
+    "homepage": "https://jungal.live/studio/",
+    "category": "creator-media",
+    "description": "Browser screen recorder and demo editor for Windows and web with auto-zoom and local MP4 export; Pro features are a paid upgrade.",
+    "license": "MIT",
+    "added": "2026-12-21"
+  },
+  {
+    "name": "Agent Roundtable",
+    "repo": "amirrezaardebili/agent-roundtable",
+    "homepage": "https://github.com/amirrezaardebili/agent-roundtable",
+    "category": "ai-coding-agents",
+    "description": "Local-first specialist review toolkit for software teams, with Codex skills, optional model panels, and offline reports.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/amirrezaardebili/agent-roundtable/blob/main/docs/quickstart.md"
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "name": "ChatGPT Cost Lens",
+    "repo": "shimoverse/codex-cost-lens",
+    "homepage": "https://getcostlens.vercel.app",
+    "category": "developer-tools-cli",
+    "description": "macOS menu bar app for tracking Codex usage allowance, reset times and API-equivalent cost estimates by project.",
+    "license": "MIT",
+    "added": "2026-12-21"
+  },
+  {
+    "name": "Taskade CLI",
+    "repo": "taskade/cli",
+    "homepage": "https://github.com/taskade/cli",
+    "category": "developer-tools-cli",
+    "description": "CLI that connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted Taskade MCP server and needs a Taskade account.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://www.taskade.com/docs/mcp"
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "name": "PDF Redaction Leak Checker",
+    "repo": "Sophon-LLC/office-pdf-local-fidelity-benchmark",
+    "homepage": "https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/",
+    "category": "security-privacy",
+    "description": "Zero-upload browser tool and CLI benchmark suite for security and legal teams to detect PDF redaction text leaks and metadata.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://office-pdf-local-fidelity-benchmark.readthedocs.io/en/latest/"
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "name": "Voice Agent Benchmark Landscape",
+    "repo": "Sophon-LLC/voice-agent-benchmark-landscape",
+    "homepage": "https://sophon-llc.github.io/voice-agent-benchmark-landscape/",
+    "category": "science-education",
+    "description": "Source-audited catalog and CLI validator for researchers comparing 16 open voice-agent, ASR, and spoken tool-use benchmarks.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://voice-agent-benchmark-landscape.readthedocs.io/en/latest/"
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
     "name": "Alook",
     "repo": "alookai/alook",
     "homepage": "https://alook.ai",
