@@ -5107,18 +5107,237 @@
     "added": "2026-12-19"
   },
   {
+    "name": "BoltTorrent",
+    "repo": "Piwqust/BoltTorrent",
+    "homepage": "https://github.com/Piwqust/BoltTorrent",
+    "category": "files-sync",
+    "description": "BitTorrent client for Windows and macOS with a Rust engine and a qBittorrent-compatible Web API for tools such as Sonarr and Radarr.",
+    "license": "Apache-2.0",
+    "added": "2026-12-21"
+  },
+  {
+    "name": "A7s Builder",
+    "repo": "A7s-AI/a7s-builder",
+    "homepage": "https://builder.a7s.ai/",
+    "category": "web-apis",
+    "description": "Cloudflare-native AI product starter on Workers, D1, R2, and TanStack Start with auth, payments, CLI scaffolding, and an agent guide.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://builder.a7s.ai/start.md"
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "name": "DSTZ",
+    "repo": "ztxtech/dstz",
+    "homepage": "https://ztxtech.github.io/dstz/",
+    "category": "science-education",
+    "description": "Evidence theory and uncertainty-aware reasoning in Python: combine belief functions, fuse evidence, and audit uncertain predictions.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://ztxtech.github.io/dstz/docs/"
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "name": "Magic Hour MCP",
+    "repo": "magichourhq/magic-hour-mcp",
+    "homepage": "https://magichour.ai/mcp",
+    "category": "creator-media",
+    "description": "Open-source MCP server for generating and editing video, images and audio from AI agents; needs a paid Magic Hour API account.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.magichour.ai/"
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "name": "Pitstop",
+    "repo": "jackpas23/pitstop",
+    "homepage": "https://jackpas23.github.io/pitstop/",
+    "category": "ai-coding-agents",
+    "description": "Keep long Claude Code tasks moving across context windows with local checkpoints in tmux.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/jackpas23/pitstop/blob/main/docs/install.md"
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "name": "Claude Profile Switcher",
+    "repo": "Piwqust/claude-switcher",
+    "homepage": "https://claude-switcher.angleford.co",
+    "category": "productivity",
+    "description": "Unofficial Windows app that keeps several Claude Desktop accounts signed in at once, each in its own window.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Piwqust/claude-switcher/blob/main/docs/guide.md"
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "name": "V2pn",
+    "repo": "Piwqust/V2pn",
+    "homepage": "https://v2pn.angleford.co",
+    "category": "security-privacy",
+    "description": "VPN client for Windows and macOS, based on v2rayN, that connects to your own server or provider subscription via Xray, sing-box or mihomo.",
+    "license": "GPL-3.0",
+    "added": "2026-12-21"
+  },
+  {
+    "name": "Tempro",
+    "repo": "Piwqust/tempro",
+    "homepage": "https://tempro.angleford.co",
+    "category": "productivity",
+    "description": "Automatic time tracker for Windows that sorts activity into projects and keeps the history in an encrypted database on your computer.",
+    "license": "MIT",
+    "added": "2026-12-21"
+  },
+  {
+    "name": "Moonbow",
+    "repo": "Piwqust/moonbow",
+    "homepage": "https://moonbow.angleford.co",
+    "category": "creator-media",
+    "description": "Windows media player built on libmpv for films, series and music, with a library, subtitle search and playback of torrents.",
+    "license": "GPL-3.0",
+    "added": "2026-12-22"
+  },
+  {
+    "name": "DeepL Rust",
+    "repo": "Piwqust/deepl-rust",
+    "homepage": "https://github.com/Piwqust/deepl-rust",
+    "category": "productivity",
+    "description": "Unofficial DeepL desktop client, mainly for Windows, that translates selected text in a popup; needs a free or Pro DeepL account.",
+    "license": "MIT",
+    "added": "2026-12-22"
+  },
+  {
+    "name": "Blackboard Text",
+    "repo": "Piwqust/blackboard",
+    "homepage": "https://piwqust.github.io/blackboard/",
+    "category": "notes-knowledge",
+    "description": "Local-first notes app for Chrome and Edge that lets you draw over your text and works offline without an account.",
+    "license": "MIT",
+    "added": "2026-12-22"
+  },
+  {
+    "name": "Toggl Desktop",
+    "repo": "Piwqust/toggl-desktop",
+    "homepage": "https://github.com/Piwqust/toggl-desktop",
+    "category": "productivity",
+    "description": "Unofficial Windows client for Toggl Track with a 24-hour day timeline and offline time entry; needs a Toggl Track account.",
+    "license": "MIT",
+    "added": "2026-12-22"
+  },
+  {
+    "name": "Earnline",
+    "repo": "Piwqust/earnline",
+    "homepage": "https://github.com/Piwqust/earnline",
+    "category": "finance-business",
+    "description": "Local-first income ledger for independent workers on iPhone; it is not in the App Store, so you build it from source in Xcode.",
+    "license": "MIT",
+    "added": "2026-12-22"
+  },
+  {
+    "name": "gmail-cli",
+    "repo": "nks-hub/gmail-cli",
+    "homepage": "https://github.com/nks-hub/gmail-cli",
+    "category": "communication-social",
+    "description": "Command-line client for Gmail and Google Calendar with JSON output, for use in scripts and by AI assistants; one standalone binary.",
+    "license": "MIT",
+    "added": "2026-12-22"
+  },
+  {
+    "name": "NKS WebDev Console",
+    "repo": "nks-hub/webdev-console",
+    "homepage": "https://github.com/nks-hub/webdev-console",
+    "category": "developer-tools-cli",
+    "description": "Local web development environment for Windows, macOS and Linux that runs Apache, PHP, MySQL or MariaDB and SSL for each site.",
+    "license": "MIT",
+    "added": "2026-12-22"
+  },
+  {
+    "name": "LLM Route Mock",
+    "repo": "cooldk/llm-route-mock",
+    "homepage": "https://github.com/cooldk/llm-route-mock",
+    "category": "developer-tools-cli",
+    "description": "A local Python mock that shows developers which model API path their client calls and diagnoses routing errors.",
+    "license": "MIT",
+    "added": "2026-12-23"
+  },
+  {
+    "name": "Superagent",
+    "repo": "pungme/superagent-desktop",
+    "homepage": "https://superagent.computer",
+    "category": "ai-coding-agents",
+    "description": "Desktop app for macOS (Windows in beta) that runs Claude Code, Codex and Antigravity agents in parallel, each on its own git worktree.",
+    "license": "MIT",
+    "added": "2026-12-23"
+  },
+  {
+    "name": "Agent Duel",
+    "repo": "bottomless/agent-duel",
+    "homepage": "https://agentduel.com",
+    "category": "ai-coding-agents",
+    "description": "Desktop app that runs two hidden coding models on the same task in your repo; uses Agent Duel's hosted service for sign-in and models.",
+    "license": "AGPL-3.0-or-later",
+    "added": "2026-12-23"
+  },
+  {
+    "name": "ReadAnyDoc",
+    "repo": "arpitpatel25/ReadAnyDoc",
+    "homepage": "https://readanydoc.com/",
+    "category": "ai-coding-agents",
+    "description": "Parses PDFs, scans and Office files into Markdown or typed fields with page positions, for developers building RAG and extraction.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://readanydoc.com/docs/"
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "name": "OpenVoiceFlow",
+    "repo": "shimoverse/openvoiceflow",
+    "homepage": "https://openvoiceflow.com",
+    "category": "productivity",
+    "description": "Local-first voice dictation for macOS with on-device transcription and text insertion into your apps.",
+    "license": "AGPL-3.0",
+    "added": "2026-12-21"
+  },
+  {
+    "name": "NeoMundi Evidence Verify",
+    "repo": "neomundi-io/neomundi-evidence-gateway",
+    "homepage": "https://github.com/neomundi-io/neomundi-evidence-gateway",
+    "category": "developer-tools-cli",
+    "description": "Verify signed AI evidence archives locally from the command line without an account or service connection.",
+    "license": "Apache-2.0",
+    "added": "2026-12-21"
+  },
+  {
     "name": "CineShot Studio",
     "repo": "ylty1516/cineshot-studio",
     "homepage": "https://jungal.live/studio/",
     "category": "creator-media",
-    "description": "Local-first browser screen recorder and demo video editor for Windows and web with damped spring auto-zoom, OBS MP4 motion-hotspot scanning, audio waveforms, and zero-upload WebCodecs H.264 MP4 export.",
+    "description": "Browser screen recorder and demo editor for Windows and web with auto-zoom and local MP4 export; Pro features are a paid upgrade.",
     "license": "MIT",
-    "links": [
-      {
-        "label": "live studio",
-        "url": "https://jungal.live/studio/"
-      }
-    ],
     "added": "2026-12-21"
   }
 ]
