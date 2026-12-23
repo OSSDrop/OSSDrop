@@ -5285,16 +5285,12 @@
     "repo": "Sophon-LLC/voice-agent-benchmark-landscape",
     "homepage": "https://sophon-llc.github.io/voice-agent-benchmark-landscape/",
     "category": "science-education",
-    "description": "Source-audited open catalog, interactive explorer, and zero-dependency CLI validator covering 16 public voice-agent, ASR, diarization, and spoken tool-use benchmarks.",
+    "description": "Source-audited catalog and CLI validator for researchers comparing 16 open voice-agent, ASR, and spoken tool-use benchmarks.",
     "license": "MIT",
     "links": [
       {
         "label": "docs",
         "url": "https://voice-agent-benchmark-landscape.readthedocs.io/en/latest/"
-      },
-      {
-        "label": "zenodo",
-        "url": "https://doi.org/10.5281/zenodo.25570051"
       }
     ],
     "added": "2026-12-23"
