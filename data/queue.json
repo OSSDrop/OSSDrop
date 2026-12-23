@@ -6,7 +6,7 @@
     "category": "ai-coding-agents",
     "description": "Desktop app for macOS (Windows in beta) that runs Claude Code, Codex and Antigravity agents in parallel, each on its own git worktree.",
     "license": "MIT",
-    "publishOn": "2026-12-24"
+    "publishOn": "2026-12-23"
   },
   {
     "name": "Agent Duel",
@@ -15,7 +15,7 @@
     "category": "ai-coding-agents",
     "description": "Desktop app that runs two hidden coding models on the same task in your repo; uses Agent Duel's hosted service for sign-in and models.",
     "license": "AGPL-3.0-or-later",
-    "publishOn": "2026-12-24"
+    "publishOn": "2026-12-23"
   },
   {
     "name": "ReadAnyDoc",
@@ -30,7 +30,7 @@
         "url": "https://readanydoc.com/docs/"
       }
     ],
-    "publishOn": "2026-12-24"
+    "publishOn": "2026-12-23"
   },
   {
     "name": "OpenVoiceFlow",
@@ -39,7 +39,7 @@
     "category": "productivity",
     "description": "Local-first voice dictation for macOS with on-device transcription and text insertion into your apps.",
     "license": "AGPL-3.0",
-    "publishOn": "2026-12-24"
+    "publishOn": "2026-12-23"
   },
   {
     "name": "NeoMundi Evidence Verify",
@@ -144,7 +144,7 @@
     "category": "finance-business",
     "description": "Backtest Python strategies, compare saved runs and follow simulated trades on your own server.",
     "license": "Apache-2.0",
-    "publishOn": "2026-12-24"
+    "publishOn": "2026-12-23"
   },
   {
     "name": "WebGPU storm clouds",
