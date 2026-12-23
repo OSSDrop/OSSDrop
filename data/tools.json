@@ -5279,5 +5279,56 @@
     "description": "A local Python mock that shows developers which model API path their client calls and diagnoses routing errors.",
     "license": "MIT",
     "added": "2026-12-23"
+  },
+  {
+    "name": "Superagent",
+    "repo": "pungme/superagent-desktop",
+    "homepage": "https://superagent.computer",
+    "category": "ai-coding-agents",
+    "description": "Desktop app for macOS (Windows in beta) that runs Claude Code, Codex and Antigravity agents in parallel, each on its own git worktree.",
+    "license": "MIT",
+    "added": "2026-12-23"
+  },
+  {
+    "name": "Agent Duel",
+    "repo": "bottomless/agent-duel",
+    "homepage": "https://agentduel.com",
+    "category": "ai-coding-agents",
+    "description": "Desktop app that runs two hidden coding models on the same task in your repo; uses Agent Duel's hosted service for sign-in and models.",
+    "license": "AGPL-3.0-or-later",
+    "added": "2026-12-23"
+  },
+  {
+    "name": "ReadAnyDoc",
+    "repo": "arpitpatel25/ReadAnyDoc",
+    "homepage": "https://readanydoc.com/",
+    "category": "ai-coding-agents",
+    "description": "Parses PDFs, scans and Office files into Markdown or typed fields with page positions, for developers building RAG and extraction.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://readanydoc.com/docs/"
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "name": "OpenVoiceFlow",
+    "repo": "shimoverse/openvoiceflow",
+    "homepage": "https://openvoiceflow.com",
+    "category": "productivity",
+    "description": "Local-first voice dictation for macOS with on-device transcription and text insertion into your apps.",
+    "license": "AGPL-3.0",
+    "added": "2026-12-23"
+  },
+  {
+    "name": "QuantDinger",
+    "repo": "OpenByteInc/QuantDinger",
+    "homepage": "https://quantdinger.com",
+    "category": "finance-business",
+    "description": "Backtest Python strategies, compare saved runs and follow simulated trades on your own server.",
+    "license": "Apache-2.0",
+    "added": "2026-12-23"
   }
 ]
