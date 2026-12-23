@@ -5279,5 +5279,24 @@
     "description": "A local Python mock that shows developers which model API path their client calls and diagnoses routing errors.",
     "license": "MIT",
     "added": "2026-12-23"
+  },
+  {
+    "name": "PDF Redaction Leak Checker",
+    "repo": "Sophon-LLC/office-pdf-local-fidelity-benchmark",
+    "homepage": "https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/",
+    "category": "security-privacy",
+    "description": "Zero-upload browser verifier and CLI benchmark suite for detecting incomplete PDF redaction text leaks, hidden layers, incremental updates, and Info/XMP metadata remnants.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://office-pdf-local-fidelity-benchmark.readthedocs.io/en/latest/"
+      },
+      {
+        "label": "dataset",
+        "url": "https://huggingface.co/datasets/Sophon-LLC/office-pdf-local-fidelity-benchmark"
+      }
+    ],
+    "added": "2026-12-23"
   }
 ]
