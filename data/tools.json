@@ -5321,5 +5321,14 @@
     "description": "Local-first voice dictation for macOS with on-device transcription and text insertion into your apps.",
     "license": "AGPL-3.0",
     "added": "2026-12-21"
+  },
+  {
+    "name": "NeoMundi Evidence Verify",
+    "repo": "neomundi-io/neomundi-evidence-gateway",
+    "homepage": "https://github.com/neomundi-io/neomundi-evidence-gateway",
+    "category": "developer-tools-cli",
+    "description": "Verify signed AI evidence archives locally from the command line without an account or service connection.",
+    "license": "Apache-2.0",
+    "added": "2026-12-21"
   }
 ]
