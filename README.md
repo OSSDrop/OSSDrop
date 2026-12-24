@@ -11,7 +11,7 @@
 Discover, share, and discuss open-source software — a curated home for the
 tools developers actually use.
 
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-22C55E?style=flat-square)](CONTRIBUTING.md) ![list](https://img.shields.io/badge/list-543_tools-2563EB?style=flat-square) [![license](https://img.shields.io/badge/list_license-CC0--1.0-6E7681?style=flat-square)](LICENSE) [![reddit](https://img.shields.io/badge/reddit-r%2FOSSDrop-0E4CB0?style=flat-square)](https://www.reddit.com/r/OSSDrop/) [![web](https://img.shields.io/badge/ossdrop.com-Live-22C55E?style=flat-square)](https://ossdrop.com)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-22C55E?style=flat-square)](CONTRIBUTING.md) ![list](https://img.shields.io/badge/list-543_tools-2563EB?style=flat-square) [![license](https://img.shields.io/badge/list_license-CC0--1.0-6E7681?style=flat-square)](LICENSE) [![reddit](https://img.shields.io/badge/reddit-r%2FOSSDrop-0E4CB0?style=flat-square)](https://www.reddit.com/r/OSSDrop/) [![web](https://img.shields.io/badge/ossdrop.com-Live-22C55E?style=flat-square)](https://ossdrop.com) [![llms.txt](https://img.shields.io/badge/llms.txt-for_AI_assistants-6E7681?style=flat-square)](llms.txt)
 
 <sub>[AI & Coding Agents](#-ai--coding-agents) · [Developer Tools & CLI](#-developer-tools--cli) · [Web & APIs](#-web--apis) · [Data & Databases](#-data--databases) · [DevOps & Self-Hosted](#-devops--self-hosted) · [Files & Sync](#-files--sync) · [Security & Privacy](#-security--privacy) · [Productivity](#-productivity) · [Notes & Knowledge](#-notes--knowledge) · [Communication & Social](#-communication--social) · [Automation & IoT](#-automation--iot) · [Finance & Business](#-finance--business) · [Science & Education](#-science--education) · [Creator / Media](#-creator--media)</sub>
 
@@ -21,29 +21,29 @@ tools developers actually use.
 
 **OSSDrop is a curated home for open-source tools** — a community-maintained
 place to discover, share, and discuss developer tools, self-hosted apps, and
-libraries. Makers drop their own project with a single pull request. Every entry
+libraries. Makers drop their own project with one pull request or the website form. Every entry
 is a real open-source project: public repository, OSI license, honest one-line
 description. Star counts, icons, and trending update automatically, and no
 placement on this list is paid.
 
 Browse by category below, explore the same tools ranked at
 [ossdrop.com](https://ossdrop.com), discuss on
-[r/OSSDrop](https://www.reddit.com/r/OSSDrop/), or [drop your tool](CONTRIBUTING.md)
-— it takes one PR and it's free.
+[r/OSSDrop](https://www.reddit.com/r/OSSDrop/), or [drop your tool](#drop-yours)
+— by pull request or on the website, and it's free.
 
-<div align="center"><a href="https://ossdrop.com/blog/write"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/write-for-ossdrop-dark.svg"><img src="assets/write-for-ossdrop-light.svg" width="840" alt="Write for the OSSDrop blog: a permanent backlink, SEO, GEO and AEO done for you, credited to your profile. Submit an article."></picture></a></div>
+<div align="center"><a href="https://ossdrop.com/blog/write"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-write-dark.svg"><img src="assets/card-write-light.svg" width="412" alt="Write for the OSSDrop blog: publish a guide to your tool with a permanent backlink, SEO, GEO and AEO done for you. Submit an article."></picture></a>&nbsp;<a href="https://ossdrop.com/how-it-works#ranking"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-vote-dark.svg"><img src="assets/card-vote-light.svg" width="412" alt="Rank your tool on ossdrop.com: share your tool page; anyone can upvote with no sign-up, and votes are 70 percent of the ranking. How voting works."></picture></a></div>
 
 ## Trending this week
 
 <sub>The biggest star gains among listed tools in the last 7 days — measured, not editorialized.</sub>
 
-<div align="center"><a href="https://github.com/riponcm/projectmem"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/riponcm-projectmem-dark.svg"><img src="assets/cards/riponcm-projectmem-light.svg" width="265" alt="projectmem"></picture></a>&nbsp;<a href="https://github.com/immich-app/immich"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/immich-app-immich-dark.svg"><img src="assets/cards/immich-app-immich-light.svg" width="265" alt="Immich"></picture></a>&nbsp;<a href="https://github.com/microsoft/markitdown"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/microsoft-markitdown-dark.svg"><img src="assets/cards/microsoft-markitdown-light.svg" width="265" alt="MarkItDown"></picture></a></div>
+<div align="center"><a href="https://github.com/riponcm/projectmem"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/riponcm-projectmem-dark.svg"><img src="assets/cards/riponcm-projectmem-light.svg" width="265" alt="projectmem"></picture></a>&nbsp;<a href="https://github.com/immich-app/immich"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/immich-app-immich-dark.svg"><img src="assets/cards/immich-app-immich-light.svg" width="265" alt="Immich"></picture></a>&nbsp;<a href="https://github.com/yt-dlp/yt-dlp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/yt-dlp-yt-dlp-dark.svg"><img src="assets/cards/yt-dlp-yt-dlp-light.svg" width="265" alt="yt-dlp"></picture></a></div>
 
 ## Most starred
 
 <sub>The heaviest hitters on the list — recomputed nightly.</sub>
 
-<div align="center"><a href="https://github.com/facebook/react"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/facebook-react-dark.svg"><img src="assets/cards/facebook-react-light.svg" width="265" alt="React"></picture></a>&nbsp;<a href="https://github.com/yt-dlp/yt-dlp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/yt-dlp-yt-dlp-dark.svg"><img src="assets/cards/yt-dlp-yt-dlp-light.svg" width="265" alt="yt-dlp"></picture></a>&nbsp;<a href="https://github.com/tensorflow/tensorflow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tensorflow-tensorflow-dark.svg"><img src="assets/cards/tensorflow-tensorflow-light.svg" width="265" alt="TensorFlow"></picture></a></div>
+<div align="center"><a href="https://github.com/facebook/react"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/facebook-react-dark.svg"><img src="assets/cards/facebook-react-light.svg" width="265" alt="React"></picture></a>&nbsp;<a href="https://github.com/microsoft/markitdown"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/microsoft-markitdown-dark.svg"><img src="assets/cards/microsoft-markitdown-light.svg" width="265" alt="MarkItDown"></picture></a>&nbsp;<a href="https://github.com/tensorflow/tensorflow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tensorflow-tensorflow-dark.svg"><img src="assets/cards/tensorflow-tensorflow-light.svg" width="265" alt="TensorFlow"></picture></a></div>
 
 ## <img src="assets/icons/ai.svg" width="18" alt=""> AI & Coding Agents
 
@@ -662,9 +662,25 @@ Browse by category below, explore the same tools ranked at
 
 ## Drop yours
 
-Built something open source? Add one entry to [`data/tools.json`](data/tools.json)
-and open a PR — see **[CONTRIBUTING.md](CONTRIBUTING.md)**. One tool per PR.
-Stars, icons, and trending are computed automatically; descriptions stay honest.
+Built something open source? There are two ways to submit it, both free:
+
+1. **Pull request:** add one entry to [`data/tools.json`](data/tools.json) and open a PR.
+   See **[CONTRIBUTING.md](CONTRIBUTING.md)**. One tool per PR.
+2. **Website:** sign in at [ossdrop.com/submit](https://ossdrop.com/submit) and paste your repository link.
+
+Requirements: a public repository, an OSI-approved license and an honest one-line description.
+
+**What every listed tool gets**
+
+- A row in this README, sorted by live GitHub stars.
+- A line in [`llms.txt`](llms.txt), the file AI assistants read to find and cite tools.
+- Its own page on [ossdrop.com](https://ossdrop.com) with a permanent link to your project,
+  launched in a daily drop at 7:00 am Mountain Time.
+
+**After launch, share your page so people can vote.** Post your ossdrop.com tool page on
+X, LinkedIn, Reddit or Discord. Anyone can upvote it with no sign-up needed, once per device.
+Rankings on ossdrop.com blend 70% votes and comments, 20% repository stars and 10% visits
+([how ranking works](https://ossdrop.com/how-it-works#ranking)).
 
 **Already listed? Write about it.** Publish a guide to your tool on the [OSSDrop blog](https://ossdrop.com/blog/write):
 a permanent link back to your project, search and AI-answer optimisation done for you,
@@ -693,15 +709,25 @@ request. Requirements: a public repository and an OSI-approved license. See
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
 **Is listing free? Can rankings be bought?**
-Listing is free and rankings cannot be bought. Tables are sorted by live GitHub
-star count and “Trending this week” is computed from daily star snapshots.
+Listing is free and rankings cannot be bought. This README sorts tools by live GitHub
+star count, and “Trending this week” is computed from daily star snapshots. On
+ossdrop.com, rankings blend votes and comments (70%), stars (20%) and visits (10%).
 The one pinned showcase card is always labeled as pinned.
+
+**Do people need an account to vote?**
+No. Anyone can upvote a tool on [ossdrop.com](https://ossdrop.com) without signing up,
+once per device. Commenting needs an account.
 
 **Where else does OSSDrop live?**
 On the web at [ossdrop.com](https://ossdrop.com) — now live — where the same tools
 are ranked and open for discussion, and on Reddit at
 [r/OSSDrop](https://www.reddit.com/r/OSSDrop/). The GitHub organization is
 [github.com/OSSDrop](https://github.com/OSSDrop).
+
+**Is there a version for AI assistants?**
+Yes. [`llms.txt`](llms.txt) lists every tool by category with its license, language,
+stars, source and ossdrop.com page, and [`data/tools.json`](data/tools.json) has the same
+data as JSON. Both update automatically when a tool is added.
 
 **Can I reuse this list's data?**
 Yes — the list content is public domain ([CC0-1.0](LICENSE)), and
