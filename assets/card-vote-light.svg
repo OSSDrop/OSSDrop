@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="228" viewBox="0 0 412 228" role="img" aria-label="Rank your tool on ossdrop.com: share your tool page; anyone can upvote with no sign-up, and votes are 70 percent of the ranking. How voting works.">
+<rect x="1" y="1" width="410" height="226" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<defs><clipPath id="c"><rect x="1" y="1" width="410" height="226" rx="14"/></clipPath></defs><rect x="0" y="0" width="6" height="228" fill="#2563eb" clip-path="url(#c)"/>
+<rect x="350" y="24" width="9" height="9" rx="2" fill="#2563eb"/><rect x="362" y="24" width="9" height="9" rx="2" fill="#2563eb"/><rect x="350" y="36" width="9" height="9" rx="2" fill="#2563eb"/><rect x="362" y="36" width="9" height="9" rx="2" fill="#2563eb"/><rect x="374" y="36" width="9" height="9" rx="2" fill="#2563eb"/><rect x="350" y="48" width="9" height="9" rx="2" fill="#2563eb"/><rect x="362" y="48" width="9" height="9" rx="2" fill="#2563eb"/><rect x="374" y="48" width="9" height="9" rx="2" fill="#2563eb"/><rect x="375" y="21" width="9" height="9" rx="2" fill="#22c55e" transform="rotate(10 379.5 25.5)"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="28" y="40" font-size="11" font-weight="700" letter-spacing="1.4" fill="#0969da">RANK YOUR TOOL · NO SIGN-UP</text>
+<text x="28" y="72" font-size="21" font-weight="700" fill="#1f2328">Share it. Anyone can vote.</text>
+<text x="28" y="98" font-size="13.5" fill="#59636e">Post your ossdrop.com page on X, LinkedIn,</text>
+<text x="28" y="117" font-size="13.5" fill="#59636e">Reddit or Discord. Upvoting needs no account.</text>
+<rect x="28" y="134" width="356" height="34" rx="8" fill="#f6f8fa"/>
+<path d="M42 151 l4 4 l8 -9" fill="none" stroke="#0969da" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="60" y="156" font-size="13" fill="#1f2328">No account to vote</text>
+<path d="M214 151 l4 4 l8 -9" fill="none" stroke="#0969da" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="232" y="156" font-size="13" fill="#1f2328">Votes are 70% of rank</text>
+<rect x="28" y="182" width="165" height="30" rx="8" fill="#2563eb"/><text x="110" y="202" font-size="13" font-weight="700" text-anchor="middle" fill="#ffffff">How voting works →</text>
+</g></svg>

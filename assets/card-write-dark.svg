@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="228" viewBox="0 0 412 228" role="img" aria-label="Write for the OSSDrop blog: publish a guide to your tool on ossdrop.com with a permanent backlink, SEO, GEO and AEO done for you. Submit an article.">
+<rect x="1" y="1" width="410" height="226" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<defs><clipPath id="c"><rect x="1" y="1" width="410" height="226" rx="14"/></clipPath></defs><rect x="0" y="0" width="6" height="228" fill="#22c55e" clip-path="url(#c)"/>
+<rect x="350" y="24" width="9" height="9" rx="2" fill="#2f6feb"/><rect x="362" y="24" width="9" height="9" rx="2" fill="#2f6feb"/><rect x="350" y="36" width="9" height="9" rx="2" fill="#2f6feb"/><rect x="362" y="36" width="9" height="9" rx="2" fill="#2f6feb"/><rect x="374" y="36" width="9" height="9" rx="2" fill="#2f6feb"/><rect x="350" y="48" width="9" height="9" rx="2" fill="#2f6feb"/><rect x="362" y="48" width="9" height="9" rx="2" fill="#2f6feb"/><rect x="374" y="48" width="9" height="9" rx="2" fill="#2f6feb"/><rect x="375" y="21" width="9" height="9" rx="2" fill="#22c55e" transform="rotate(10 379.5 25.5)"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="28" y="40" font-size="11" font-weight="700" letter-spacing="1.4" fill="#3fb950">OSSDROP BLOG · WRITE FOR US</text>
+<text x="28" y="72" font-size="21" font-weight="700" fill="#e6edf3">Write about your tool</text>
+<text x="28" y="98" font-size="13.5" fill="#9198a1">Publish a guide on ossdrop.com. We edit it</text>
+<text x="28" y="117" font-size="13.5" fill="#9198a1">with you and credit you as the writer.</text>
+<rect x="28" y="134" width="356" height="34" rx="8" fill="#151b23"/>
+<path d="M42 151 l4 4 l8 -9" fill="none" stroke="#3fb950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="60" y="156" font-size="13" fill="#e6edf3">Permanent backlink</text>
+<path d="M214 151 l4 4 l8 -9" fill="none" stroke="#3fb950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="232" y="156" font-size="13" fill="#e6edf3">SEO, GEO, AEO done</text>
+<rect x="28" y="182" width="172" height="30" rx="8" fill="#22c55e"/><text x="114" y="202" font-size="13" font-weight="700" text-anchor="middle" fill="#04101f">Submit an article →</text>
+</g></svg>

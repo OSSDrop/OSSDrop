@@ -67,6 +67,12 @@ to find and cite tools) and its own page on [ossdrop.com](https://ossdrop.com).
 
 ## After your tool is listed
 
+**Share your ossdrop.com page so people can vote.** Your tool gets its own page at
+`ossdrop.com/tool/<your-tool>` on its launch day. Post it on X, LinkedIn, Reddit or
+Discord: anyone can upvote it with no sign-up needed, once per device. Rankings on
+ossdrop.com blend 70% votes and comments, 20% repository stars and 10% visits
+([how ranking works](https://ossdrop.com/how-it-works#ranking)).
+
 **Write about it on the OSSDrop blog.** You know your tool better than anyone, so a
 guide from you is the most useful thing a new user can read. Send a Markdown file
 through [ossdrop.com/blog/write](https://ossdrop.com/blog/write): we edit it with

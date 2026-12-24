@@ -318,17 +318,30 @@ def pin_card(tool, info, caption):
 # the submission guide on the site. Shown once, under the intro, and pointed to
 # again from "Drop yours". Plain link, no tracking.
 WRITE_URL = "https://ossdrop.com/blog/write"
+VOTE_URL = "https://ossdrop.com/how-it-works#ranking"
+
+
+def card_pic(url, name, alt):
+    return (
+        f'<a href="{url}"><picture>'
+        f'<source media="(prefers-color-scheme: dark)" srcset="assets/{name}-dark.svg">'
+        f'<img src="assets/{name}-light.svg" width="412" alt="{alt}">'
+        "</picture></a>"
+    )
 
 
 def write_card():
+    """Two cards side by side: write a guide, and share your page for votes."""
     return (
-        f'<div align="center"><a href="{WRITE_URL}">'
-        "<picture>"
-        '<source media="(prefers-color-scheme: dark)" srcset="assets/write-for-ossdrop-dark.svg">'
-        '<img src="assets/write-for-ossdrop-light.svg" width="840" '
-        'alt="Write for the OSSDrop blog: a permanent backlink, SEO, GEO and AEO done for you, '
-        'credited to your profile. Submit an article.">'
-        "</picture></a></div>"
+        '<div align="center">'
+        + card_pic(WRITE_URL, "card-write",
+                   "Write for the OSSDrop blog: publish a guide to your tool with a permanent backlink, "
+                   "SEO, GEO and AEO done for you. Submit an article.")
+        + "&nbsp;"
+        + card_pic(VOTE_URL, "card-vote",
+                   "Rank your tool on ossdrop.com: share your tool page; anyone can upvote with no sign-up, "
+                   "and votes are 70 percent of the ranking. How voting works.")
+        + "</div>"
     )
 
 
@@ -510,6 +523,7 @@ def main():
         f'[![license]({badge("list license", "CC0-1.0", "6E7681")})](LICENSE)',
         f'[![reddit]({badge("reddit", "r/OSSDrop", "0E4CB0")})](https://www.reddit.com/r/OSSDrop/)',
         f'[![web]({badge("ossdrop.com", "Live", "22C55E")})](https://ossdrop.com)',
+        f'[![llms.txt]({badge("llms.txt", "for AI assistants", "6E7681")})](llms.txt)',
     ]))
     out.append("")
     out.append(f"<sub>{nav}</sub>")
@@ -520,15 +534,15 @@ def main():
     out.append("")
     out.append("**OSSDrop is a curated home for open-source tools** — a community-maintained")
     out.append("place to discover, share, and discuss developer tools, self-hosted apps, and")
-    out.append("libraries. Makers drop their own project with a single pull request. Every entry")
+    out.append("libraries. Makers drop their own project with one pull request or the website form. Every entry")
     out.append("is a real open-source project: public repository, OSI license, honest one-line")
     out.append("description. Star counts, icons, and trending update automatically, and no")
     out.append("placement on this list is paid.")
     out.append("")
     out.append("Browse by category below, explore the same tools ranked at")
     out.append("[ossdrop.com](https://ossdrop.com), discuss on")
-    out.append("[r/OSSDrop](https://www.reddit.com/r/OSSDrop/), or [drop your tool](CONTRIBUTING.md)")
-    out.append("— it takes one PR and it's free.")
+    out.append("[r/OSSDrop](https://www.reddit.com/r/OSSDrop/), or [drop your tool](#drop-yours)")
+    out.append("— by pull request or on the website, and it's free.")
     out.append("")
     out.append(write_card())
     out.append("")
@@ -582,9 +596,25 @@ def main():
     out.append("")
     out.append("## Drop yours")
     out.append("")
-    out.append("Built something open source? Add one entry to [`data/tools.json`](data/tools.json)")
-    out.append("and open a PR — see **[CONTRIBUTING.md](CONTRIBUTING.md)**. One tool per PR.")
-    out.append("Stars, icons, and trending are computed automatically; descriptions stay honest.")
+    out.append("Built something open source? There are two ways to submit it, both free:")
+    out.append("")
+    out.append("1. **Pull request:** add one entry to [`data/tools.json`](data/tools.json) and open a PR.")
+    out.append("   See **[CONTRIBUTING.md](CONTRIBUTING.md)**. One tool per PR.")
+    out.append("2. **Website:** sign in at [ossdrop.com/submit](https://ossdrop.com/submit) and paste your repository link.")
+    out.append("")
+    out.append("Requirements: a public repository, an OSI-approved license and an honest one-line description.")
+    out.append("")
+    out.append("**What every listed tool gets**")
+    out.append("")
+    out.append("- A row in this README, sorted by live GitHub stars.")
+    out.append("- A line in [`llms.txt`](llms.txt), the file AI assistants read to find and cite tools.")
+    out.append("- Its own page on [ossdrop.com](https://ossdrop.com) with a permanent link to your project,")
+    out.append("  launched in a daily drop at 7:00 am Mountain Time.")
+    out.append("")
+    out.append("**After launch, share your page so people can vote.** Post your ossdrop.com tool page on")
+    out.append("X, LinkedIn, Reddit or Discord. Anyone can upvote it with no sign-up needed, once per device.")
+    out.append("Rankings on ossdrop.com blend 70% votes and comments, 20% repository stars and 10% visits")
+    out.append(f"([how ranking works]({VOTE_URL})).")
     out.append("")
     out.append(f"**Already listed? Write about it.** Publish a guide to your tool on the [OSSDrop blog]({WRITE_URL}):")
     out.append("a permanent link back to your project, search and AI-answer optimisation done for you,")
@@ -613,15 +643,25 @@ def main():
     out.append("[CONTRIBUTING.md](CONTRIBUTING.md).")
     out.append("")
     out.append("**Is listing free? Can rankings be bought?**")
-    out.append("Listing is free and rankings cannot be bought. Tables are sorted by live GitHub")
-    out.append("star count and “Trending this week” is computed from daily star snapshots.")
+    out.append("Listing is free and rankings cannot be bought. This README sorts tools by live GitHub")
+    out.append("star count, and “Trending this week” is computed from daily star snapshots. On")
+    out.append("ossdrop.com, rankings blend votes and comments (70%), stars (20%) and visits (10%).")
     out.append("The one pinned showcase card is always labeled as pinned.")
+    out.append("")
+    out.append("**Do people need an account to vote?**")
+    out.append("No. Anyone can upvote a tool on [ossdrop.com](https://ossdrop.com) without signing up,")
+    out.append("once per device. Commenting needs an account.")
     out.append("")
     out.append("**Where else does OSSDrop live?**")
     out.append("On the web at [ossdrop.com](https://ossdrop.com) — now live — where the same tools")
     out.append("are ranked and open for discussion, and on Reddit at")
     out.append("[r/OSSDrop](https://www.reddit.com/r/OSSDrop/). The GitHub organization is")
     out.append("[github.com/OSSDrop](https://github.com/OSSDrop).")
+    out.append("")
+    out.append("**Is there a version for AI assistants?**")
+    out.append("Yes. [`llms.txt`](llms.txt) lists every tool by category with its license, language,")
+    out.append("stars, source and ossdrop.com page, and [`data/tools.json`](data/tools.json) has the same")
+    out.append("data as JSON. Both update automatically when a tool is added.")
     out.append("")
     out.append("**Can I reuse this list's data?**")
     out.append("Yes — the list content is public domain ([CC0-1.0](LICENSE)), and")
