@@ -1,8 +1,10 @@
 # Drop your tool
 
-The README is **generated** — don't edit it directly. Your tool lives as one
-JSON object in [`data/tools.json`](data/tools.json); CI rebuilds the page
-nightly with live stars, icons, and trending.
+The README and [`llms.txt`](llms.txt) are **generated** — don't edit them
+directly. Your tool lives as one JSON object in [`data/tools.json`](data/tools.json);
+CI rebuilds both nightly with live stars, icons, and trending. Once your tool
+is listed it also gets its own line in `llms.txt` (the file AI assistants read
+to find and cite tools) and its own page on [ossdrop.com](https://ossdrop.com).
 
 ## How
 

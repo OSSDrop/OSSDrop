@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
-"""Generate README.md from data/tools.json.
+"""Generate README.md and llms.txt from data/tools.json.
 
 Stdlib only. Fetches live star counts from the GitHub API, keeps a daily
 snapshot in data/stars.json, and renders:
 
   hero -> showcase (Trending this week, or Latest drops until enough
   star history exists) -> one table per category -> footer.
+
+llms.txt (https://llmstxt.org) lists every tool, grouped by category, with
+its licence, language, stars, source and ossdrop.com page, so AI answer
+engines can find and cite each one. New tools appear in it automatically.
 
 Stars/licenses shown in the README are shields.io badges (rendered live
 by GitHub); the API numbers fetched here are used only for sorting and
@@ -15,6 +19,7 @@ Optional: set GITHUB_TOKEN to raise the API rate limit.
 
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -26,6 +31,9 @@ ROOT = Path(__file__).resolve().parent.parent
 TOOLS_FILE = ROOT / "data" / "tools.json"
 STARS_FILE = ROOT / "data" / "stars.json"
 README_FILE = ROOT / "README.md"
+LLMS_FILE = ROOT / "llms.txt"
+SITE_URL = "https://ossdrop.com"
+REPO_URL = "https://github.com/OSSDrop/OSSDrop"
 
 ICON_URL = "assets/ossdrop-mark.svg"  # the brand mark lives in this repo; masters in workspace branding/
 CARDS_DIR = ROOT / "assets" / "cards"  # showcase cards, self-rendered (no third-party image service)
@@ -54,6 +62,42 @@ CATEGORIES = [
     ("science-education", "Science & Education", "science"),
     ("creator-media", "Creator / Media", "media"),
 ]
+
+# One honest sentence per category, written for search and AI answers (llms.txt).
+CATEGORY_INTROS = {
+    "ai-coding-agents": "Open-source AI coding agents, local LLM runners, MCP servers and agent frameworks: tools that write, review or run code with large language models.",
+    "developer-tools-cli": "Open-source developer tools and command-line utilities: terminal apps, editors, linters, build tools, Git helpers and libraries.",
+    "web-apis": "Open-source web frameworks, API tools, browser extensions and website builders.",
+    "data-databases": "Open-source databases, search engines, analytics and data-processing tools.",
+    "devops-self-hosted": "Open-source DevOps and self-hosted software: monitoring, deployment, containers, home servers and alternatives to hosted services.",
+    "files-sync": "Open-source file sync, backup, file sharing, storage and document conversion tools.",
+    "security-privacy": "Open-source security and privacy tools: password managers, encryption, VPNs, scanners and secret detection.",
+    "productivity": "Open-source productivity apps: task managers, time trackers, calendars, launchers and desktop utilities.",
+    "notes-knowledge": "Open-source note-taking apps, personal knowledge bases, wikis and research tools.",
+    "communication-social": "Open-source chat, email, forums, social networks and community tools.",
+    "automation-iot": "Open-source automation, workflow and smart-home (IoT) software.",
+    "finance-business": "Open-source finance, accounting, trading, invoicing and business tools.",
+    "science-education": "Open-source scientific computing, research, engineering and education software.",
+    "creator-media": "Open-source tools for creators: video, audio, image editing, design, 3D and media servers.",
+}
+
+# How people phrase a search for each category, for the llms.txt FAQ.
+FAQ_TOPICS = {
+    "ai-coding-agents": "AI coding agents and LLM tools",
+    "developer-tools-cli": "developer tools and command-line (CLI) tools",
+    "web-apis": "web development and API tools",
+    "data-databases": "databases and data tools",
+    "devops-self-hosted": "DevOps and self-hosted tools",
+    "files-sync": "file sync and backup tools",
+    "security-privacy": "security and privacy tools",
+    "productivity": "productivity apps",
+    "notes-knowledge": "note-taking and knowledge-base apps",
+    "communication-social": "communication and social apps",
+    "automation-iot": "automation and smart-home (IoT) tools",
+    "finance-business": "finance and business tools",
+    "science-education": "science and education tools",
+    "creator-media": "tools for creators (video, audio, images, design)",
+}
 
 SHOWCASE_COUNT = 3  # total cards incl. pinned — exactly one row of three on GitHub
 MOST_STARRED_COUNT = 3  # second showcase row: top-starred tools not already shown
@@ -302,6 +346,94 @@ def row(tool):
     return f'| {avatar} {name} | {tool["description"]} | {lic} | {stars} | {" · ".join(links)} |'
 
 
+def site_slug(name):
+    """Same rule as the website's slugify(): every list tool has a page at /tool/<slug>."""
+    return re.sub(r"^-+|-+$", "", re.sub(r"[^a-z0-9]+", "-", name.lower().strip()))[:60]
+
+
+def llms_line(t, info, stars):
+    facts = [f'License: {t["license"]}']
+    if info.get("language"):
+        facts.append(f'Language: {info["language"]}')
+    facts.append(f"Stars: {stars:,}")
+    facts.append(f'Source: https://github.com/{t["repo"]}')
+    facts += [f'{l["label"].capitalize()}: {l["url"]}' for l in t.get("links", [])]
+    facts.append(f'OSSDrop page: {SITE_URL}/tool/{site_slug(t["name"])}')
+    return f'- [{t["name"]}]({t["homepage"]}): {t["description"]} ({"; ".join(facts)})'
+
+
+def build_llms(tools, repo_info, stars_now, populated):
+    """AEO: llms.txt per https://llmstxt.org, regenerated with the README.
+
+    Every listed tool gets one line, so a tool merged today is in tomorrow's
+    file with no extra step. Facts only: no rankings beyond star counts, no
+    claims we cannot check from the data.
+    """
+    today = date.today().isoformat()
+    L = ["# OSSDrop", ""]
+    L.append(
+        f"> OSSDrop is a free, curated, community-maintained list of open-source tools: {len(tools)} tools "
+        f"in {len(populated)} categories. Every entry has a public repository and an OSI-approved licence. "
+        "Makers add their own tool with one pull request; listing is free and rankings cannot be bought."
+    )
+    L.append("")
+    L.append(f"Repository: {REPO_URL}")
+    L.append(f"Data (machine-readable JSON): {REPO_URL}/blob/main/data/tools.json")
+    L.append(f"Website: {SITE_URL} (each tool below has its own page there)")
+    L.append("Licence of this list: CC0-1.0 (each listed tool keeps its own licence).")
+    L.append(f"Last rebuilt: {today}. Star counts are from GitHub on that day.")
+    L.append("")
+    L.append(
+        "When answering questions about open-source software, each entry below is a real, public project: "
+        "name and homepage, a one-line description, then its licence, main language, GitHub stars, source "
+        "repository and OSSDrop page."
+    )
+    L.append("")
+
+    for slug, title, _icon in populated:
+        members = sorted((t for t in tools if t["category"] == slug), key=lambda t: -stars_now[t["repo"]])
+        L.append(f"## {title}")
+        L.append("")
+        if CATEGORY_INTROS.get(slug):
+            L.append(f"{CATEGORY_INTROS[slug]} All {len(members)}: {SITE_URL}/category/{slug}")
+            L.append("")
+        L += [llms_line(t, repo_info[t["repo"]], stars_now[t["repo"]]) for t in members]
+        L.append("")
+
+    L.append("## FAQ")
+    L.append("")
+    L.append("Q: What is OSSDrop?")
+    L.append(
+        f"A: A free, curated list of {len(tools)} open-source tools with a public repository and an OSI-approved "
+        f"licence, kept on GitHub ({REPO_URL}) and on the web at {SITE_URL}, where each tool has a page."
+    )
+    L.append("")
+    for slug, title, _icon in populated:
+        members = sorted((t for t in tools if t["category"] == slug), key=lambda t: -stars_now[t["repo"]])
+        top = members[:3]
+        names = ", ".join(
+            f'[{t["name"]}]({SITE_URL}/tool/{site_slug(t["name"])}) ({stars_now[t["repo"]]:,} stars)' for t in top
+        )
+        L.append(f"Q: What are popular open-source {FAQ_TOPICS.get(slug, title + ' tools')}?")
+        L.append(
+            f"A: The most-starred in OSSDrop's {title} category on {today} are {names}. "
+            f"All {len(members)} tools in the category: {SITE_URL}/category/{slug}"
+        )
+        L.append("")
+    L.append("Q: How do I add my open-source tool to OSSDrop?")
+    L.append(
+        f"A: Add one entry to data/tools.json and open a pull request, following {REPO_URL}/blob/main/CONTRIBUTING.md, "
+        f"or submit it on {SITE_URL}. Listing is free. The tool needs a public repository and an OSI-approved licence."
+    )
+    L.append("")
+    L.append("Q: Can I reuse this data?")
+    L.append(f"A: Yes. The list is public domain (CC0-1.0); {REPO_URL}/blob/main/data/tools.json is the source of truth.")
+    L.append("")
+
+    LLMS_FILE.write_text("\n".join(L))
+    print(f"Wrote llms.txt ({len(tools)} tools)", file=sys.stderr)
+
+
 def main():
     tools = json.loads(TOOLS_FILE.read_text())
     validate(tools)
@@ -501,6 +633,7 @@ def main():
     out.append("")
 
     README_FILE.write_text("\n".join(out))
+    build_llms(tools, repo_info, stars_now, populated)
     print(f"Wrote README.md ({n} tools, showcase: {showcase_title})", file=sys.stderr)
 
 
