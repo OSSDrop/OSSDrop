@@ -8,7 +8,7 @@
 <text x="28" y="98" font-size="13.5" fill="#59636e">Publish a guide on ossdrop.com. We edit it</text>
 <text x="28" y="117" font-size="13.5" fill="#59636e">with you and credit you as the writer.</text>
 <rect x="28" y="134" width="356" height="34" rx="8" fill="#f6f8fa"/>
-<path d="M42 151 l4 4 l8 -9" fill="none" stroke="#1a7f37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="60" y="156" font-size="13" fill="#1f2328">Permanent backlink</text>
-<path d="M214 151 l4 4 l8 -9" fill="none" stroke="#1a7f37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="232" y="156" font-size="13" fill="#1f2328">SEO, GEO, AEO done</text>
+<path d="M40 151 l4 4 l8 -9" fill="none" stroke="#1a7f37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="58" y="156" font-size="13" fill="#1f2328">Permanent backlink</text>
+<path d="M200 151 l4 4 l8 -9" fill="none" stroke="#1a7f37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="218" y="156" font-size="13" fill="#1f2328">SEO, GEO, AEO done</text>
 <rect x="28" y="182" width="172" height="30" rx="8" fill="#22c55e"/><text x="114" y="202" font-size="13" font-weight="700" text-anchor="middle" fill="#04101f">Submit an article →</text>
 </g></svg>
