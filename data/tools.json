@@ -5330,5 +5330,20 @@
     "description": "Backtest Python strategies, compare saved runs and follow simulated trades on your own server.",
     "license": "Apache-2.0",
     "added": "2026-12-23"
+  },
+  {
+    "name": "Sophon MCP",
+    "repo": "Sophon-LLC/sophon-mcp",
+    "homepage": "https://github.com/Sophon-LLC/sophon-mcp",
+    "category": "ai-coding-agents",
+    "description": "Zero-dependency MCP server (stdio and Streamable HTTP) for local PDF redaction leak auditing and querying 16 voice-agent benchmarks.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://sophon-llc.github.io/"
+      }
+    ],
+    "added": "2026-12-23"
   }
 ]
