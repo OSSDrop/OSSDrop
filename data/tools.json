@@ -5435,5 +5435,20 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "MartLLM",
+    "repo": "AL-Global-Org/martllm",
+    "homepage": "https://martllm.com/?ref=agent:ossdrop",
+    "category": "creator-media",
+    "description": "MIT SDKs, MCP setup and agent plugins for MartLLM, one hosted API for picture, video, music and speech models; needs a MartLLM account.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://martllm.com/docs/mcp?ref=agent:ossdrop"
+      }
+    ],
+    "added": "2026-12-25"
   }
 ]
