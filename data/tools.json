@@ -5435,5 +5435,14 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "GIN TONIC AMERICA",
+    "repo": "ardu01/gin-tonic-america",
+    "homepage": "https://ardu01.github.io/gin-tonic-america/",
+    "category": "creator-media",
+    "description": "Open-source Windows launcher and runtime for playing your own copy of an Xbox Series title, tuned for 12 GB graphics cards.",
+    "license": "GPL-3.0-or-later",
+    "added": "2026-12-25"
   }
 ]
