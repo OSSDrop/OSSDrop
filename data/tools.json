@@ -5435,5 +5435,14 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "Matlack Claude Code plugin",
+    "repo": "ankurmans/matlack-claude-plugin",
+    "homepage": "https://matlack.io/mcp",
+    "category": "productivity",
+    "description": "Draft proposals and PDF signature requests from Claude Code and track their status in Matlack.",
+    "license": "MIT",
+    "added": "2026-12-25"
   }
 ]
