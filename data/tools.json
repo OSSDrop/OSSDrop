@@ -5435,5 +5435,20 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "OffMedian MCP",
+    "repo": "offmedian/offmedian-mcp",
+    "homepage": "https://offmedian.com/",
+    "category": "data-databases",
+    "description": "An MCP server for researchers to compare rising topics across English and Chinese posts on X using a free OffMedian API key.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://offmedian.com/agent"
+      }
+    ],
+    "added": "2026-12-25"
   }
 ]
