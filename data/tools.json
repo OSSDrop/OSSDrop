@@ -5441,7 +5441,7 @@
     "repo": "Evilpeach1/Blind-Fate",
     "homepage": "https://github.com/Evilpeach1/Blind-Fate",
     "category": "developer-tools-cli",
-    "description": "Python developers can replay saved SQLite history to check whether a rule change alters earlier state transitions or events.",
+    "description": "Blind Fate helps people maintain Python apps they built with AI by letting a new agent add plugins and check past results.",
     "license": "MIT",
     "links": [
       {
