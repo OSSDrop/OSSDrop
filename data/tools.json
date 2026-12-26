@@ -5435,5 +5435,20 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "SVOI",
+    "repo": "1atex/svoi",
+    "homepage": "https://svoi.space/en/",
+    "category": "security-privacy",
+    "description": "VPN client for Windows users who want to switch between Xray, sing-box and Mihomo profiles from one subscription.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/1atex/svoi/blob/main/README.en.md"
+      }
+    ],
+    "added": "2026-12-26"
   }
 ]
