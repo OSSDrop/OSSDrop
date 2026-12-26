@@ -5435,5 +5435,20 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "Recap",
+    "repo": "hnaymyh123-henry/claude-recap-skill",
+    "homepage": "https://github.com/hnaymyh123-henry/claude-recap-skill",
+    "category": "ai-coding-agents",
+    "description": "Helps developers resume a coding project by matching chat decisions to code changes and identifying the next step.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/hnaymyh123-henry/claude-recap-skill/blob/main/docs/deepseek-harness.md"
+      }
+    ],
+    "added": "2026-12-26"
   }
 ]
