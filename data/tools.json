@@ -5435,5 +5435,14 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "nocthost-go",
+    "repo": "DanielChernov7/nocthost-go",
+    "homepage": "https://nocthost.com/docs/api",
+    "category": "developer-tools-cli",
+    "description": "Go client for developers managing NoctHost Cloud servers through its REST API.",
+    "license": "MIT",
+    "added": "2026-12-26"
   }
 ]
