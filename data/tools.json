@@ -5435,5 +5435,14 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "Chroma Audio MCP",
+    "repo": "haidood/chroma-audio-mcp",
+    "homepage": "https://haidood.github.io/chroma-release/",
+    "category": "creator-media",
+    "description": "MIT MCP server (v1.1.0, Glama Grade A) giving AI agents access to 38 Win64/macOS audio plugins, 5 free tools, and SHA-256 proofs.",
+    "license": "MIT",
+    "added": "2026-12-26"
   }
 ]
