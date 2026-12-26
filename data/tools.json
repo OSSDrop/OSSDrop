@@ -5435,5 +5435,14 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+    },
+  {
+    "name": "VPN Leak Guard",
+    "repo": "ricco020/vpn-leak-guard",
+    "homepage": "https://chromewebstore.google.com/detail/dlpikagegmmcphbaalmcedldgpnononn",
+    "category": "security-privacy",
+    "description": "Chrome extension for VPN users that tests WebRTC, DNS and IP leaks and blocks WebRTC leaks in one click.",
+    "license": "MIT",
+    "added": "2026-12-26"
   }
 ]
