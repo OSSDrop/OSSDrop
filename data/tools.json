@@ -5435,5 +5435,20 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "Prism",
+    "repo": "ThamaraiselvanS2005/prism",
+    "homepage": "https://thamaraiselvans2005.github.io/prism/",
+    "category": "developer-tools-cli",
+    "description": "A local checker for developers who need to catch missing translation keys and dropped placeholders before release.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/ThamaraiselvanS2005/prism/blob/main/docs/TRANSLATION-CI.md"
+      }
+    ],
+    "added": "2026-12-26"
   }
 ]
