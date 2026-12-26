@@ -5435,5 +5435,14 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "DotsHarbor",
+    "repo": "molimao/DotsHarbor",
+    "homepage": "https://github.com/molimao/DotsHarbor",
+    "category": "productivity",
+    "description": "A local workbench prototype inspired by ChatGPT Dots, for separate AI-agent task chats and schedules using synthetic demo data.",
+    "license": "MIT",
+    "added": "2026-12-27"
   }
 ]
