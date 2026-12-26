@@ -5435,5 +5435,14 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "Football Outcome Explorer",
+    "repo": "https://huggingface.co/spaces/gimlak/football-outcome-explorer",
+    "homepage": "https://betbase.site/en/tools/football-outcome-explorer",
+    "category": "science-education",
+    "description": "Students can compare home wins, draws and away wins across five European football leagues and export the selected seasons as CSV.",
+    "license": "MIT",
+    "added": "2026-12-26"
   }
 ]
