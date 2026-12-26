@@ -5435,5 +5435,20 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "RugSnare",
+    "repo": "Paraphern/rugsnare",
+    "homepage": "https://rugsnare.com/",
+    "category": "developer-tools-cli",
+    "description": "CLI that helps developers review changes to MCP tool names, descriptions and input schemas before upgrading a server.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Paraphern/rugsnare/blob/main/product/README.md"
+      }
+    ],
+    "added": "2026-12-26"
   }
 ]
