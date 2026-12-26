@@ -5435,5 +5435,14 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "Superstorm Subtitle",
+    "repo": "huanghe0932-rgb/superstorm-subtitle",
+    "homepage": "https://huanghe0932-rgb.github.io/superstorm-subtitle/",
+    "category": "creator-media",
+    "description": "Merge LRC and SRT tracks with matching start times into bilingual subtitles in the browser for video editors.",
+    "license": "MIT",
+    "added": "2026-12-26"
   }
 ]
