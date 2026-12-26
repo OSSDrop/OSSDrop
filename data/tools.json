@@ -5428,6 +5428,15 @@
     "added": "2026-12-24"
   },
   {
+    "name": "Superstorm PSD",
+    "repo": "huanghe0932-rgb/superstorm-psd",
+    "homepage": "https://huanghe0932-rgb.github.io/superstorm-psd/",
+    "category": "creator-media",
+    "description": "Generate layered PSDs with editable text from one JSON template for designers making multiple versions of a poster.",
+    "license": "MIT",
+    "added": "2026-12-26"
+  },
+  {
     "name": "WebGPU storm clouds",
     "repo": "anriku-ventures/webgpu-storm-clouds",
     "homepage": "https://anriku-ventures.github.io/webgpu-storm-clouds/",
