@@ -5428,6 +5428,21 @@
     "added": "2026-12-24"
   },
   {
+    "name": "QuoteRowCheck",
+    "repo": "haoxuantang500-boop/QuoteRowCheck",
+    "homepage": "https://haoxuantang500-boop.github.io/QuoteRowCheck/",
+    "category": "finance-business",
+    "description": "A local tool for buyers to catch errors on individual lines of supplier quotes even when the subtotal is correct.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/haoxuantang500-boop/QuoteRowCheck/blob/main/START_HERE.md"
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
     "name": "WebGPU storm clouds",
     "repo": "anriku-ventures/webgpu-storm-clouds",
     "homepage": "https://anriku-ventures.github.io/webgpu-storm-clouds/",
