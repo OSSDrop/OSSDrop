@@ -5435,5 +5435,20 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "Blind Fate",
+    "repo": "Evilpeach1/Blind-Fate",
+    "homepage": "https://github.com/Evilpeach1/Blind-Fate",
+    "category": "developer-tools-cli",
+    "description": "Python developers can replay saved SQLite history to check whether a rule change alters earlier state transitions or events.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Evilpeach1/Blind-Fate/blob/main/README.md"
+      }
+    ],
+    "added": "2026-12-26"
   }
 ]
