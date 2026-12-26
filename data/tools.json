@@ -5435,5 +5435,20 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "Agent Teams AI",
+    "repo": "777genius/agent-teams-ai",
+    "homepage": "https://agentteams.live/",
+    "category": "ai-coding-agents",
+    "description": "Organize AI agents into teams that split up work and complete tasks autonomously (300+ models, 200+ LLM providers).",
+    "license": "AGPL-3.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.agentteams.live/"
+      }
+    ],
+    "added": "2026-12-26"
   }
 ]
