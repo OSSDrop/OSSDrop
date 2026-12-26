@@ -5435,5 +5435,14 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "FormCourier Form Submissions for Telegram",
+    "repo": "Denslav/Formcourier-submissions-for-telegram",
+    "homepage": "https://formcourier.site/formcourier-form-submissions-for-telegram/",
+    "category": "automation-iot",
+    "description": "Free WordPress plugin that automatically sends submissions from six supported form builders directly to Telegram.",
+    "license": "GPL-2.0-or-later",
+    "added": "2026-12-25"
   }
 ]
