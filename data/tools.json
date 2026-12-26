@@ -5435,5 +5435,20 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "AI Slopsquat & MCP Guard",
+    "repo": "xiaomo945/ai-slopsquat-mcp-guard",
+    "homepage": "https://tryouraitools.com/tools/vibecheck-rls-claude-audit/",
+    "category": "security-privacy",
+    "description": "IDE extension and GitHub Action for developers to detect AI-hallucinated packages, unpinned MCP servers, and hardcoded secrets.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://xiaomo945.github.io/ai-slopsquat-mcp-guard/"
+      }
+    ],
+    "added": "2026-12-26"
   }
 ]
