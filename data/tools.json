@@ -5444,4 +5444,5 @@
     "description": "Payees can check the net USDC received in one Base transaction against an expected address and amount.",
     "license": "MIT",
     "added": "2026-12-26"
-  }]
+  }
+]
