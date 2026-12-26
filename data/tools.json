@@ -5435,5 +5435,20 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "Meat Map",
+    "repo": "insearcher/meatmap",
+    "homepage": "https://insearcher.github.io/meatmap-history/",
+    "category": "notes-knowledge",
+    "description": "Developers can turn linked Markdown into an offline HTML map and trace a decision back to the reports behind it.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/insearcher/meatmap/blob/main/docs/agent-guide.md"
+      }
+    ],
+    "added": "2026-12-26"
   }
 ]
