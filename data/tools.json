@@ -5498,5 +5498,14 @@
       }
     ],
     "added": "2026-12-26"
+  },
+  {
+    "name": "Net Labs Home",
+    "repo": "limburatorul/netlabs-home",
+    "homepage": "https://protagonistlabs.app/netlabs-home/?utm_source=ossdrop&utm_medium=listing&utm_campaign=growth-2026-12",
+    "category": "devops-self-hosted",
+    "description": "Self-hosted DNS filter for a home network: blocks ads, trackers and chosen services, with profiles and hours for each device.",
+    "license": "GPL-3.0",
+    "added": "2026-12-27"
   }
 ]
