@@ -4538,5 +4538,1051 @@
     "description": "Gives coding agents engineering decision guides and verification checks for building and auditing software.",
     "license": "MIT",
     "added": "2026-11-28"
+  },
+  {
+    "name": "KuCoin JavaScript SDK (Siebly)",
+    "repo": "sieblyio/kucoin-api",
+    "homepage": "https://siebly.io/sdk/kucoin/javascript",
+    "category": "developer-tools-cli",
+    "description": "Typed Node.js and TypeScript SDK for KuCoin REST and WebSocket APIs, with examples and docs.",
+    "license": "MIT",
+    "added": "2026-12-02"
+  },
+  {
+    "name": "SonicRoute",
+    "repo": "kunkunkunQoQ/SonicRoute",
+    "homepage": "https://github.com/kunkunkunQoQ/SonicRoute",
+    "category": "creator-media",
+    "description": "Per-app audio routing for Windows: visual canvas, audio groups with linked volume, multi-output sync, plus Windows Link for two PCs.",
+    "license": "GPL-3.0-only",
+    "added": "2026-12-02"
+  },
+  {
+    "name": "Coinbase JavaScript SDK (Siebly)",
+    "repo": "sieblyio/coinbase-api",
+    "homepage": "https://siebly.io/sdk/coinbase/javascript",
+    "category": "developer-tools-cli",
+    "description": "Typed Node.js and TypeScript SDK for Coinbase REST and WebSocket APIs, with examples and docs.",
+    "license": "MIT",
+    "added": "2026-12-02"
+  },
+  {
+    "name": "SuiteLedger",
+    "repo": "winzysss/suiteledger",
+    "homepage": "https://github.com/winzysss/suiteledger",
+    "category": "devops-self-hosted",
+    "description": "A GitHub Action and CLI that detect missing or newly skipped tests in JUnit reports across CI environments.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/winzysss/suiteledger/blob/main/docs/ci.md"
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "name": "ChatTable",
+    "repo": "Garyxie-ing/chattable",
+    "homepage": "https://garyxie-ing.github.io/chattable/",
+    "category": "communication-social",
+    "description": "Multi-AI group chat: GPT, Claude, DeepSeek and more discuss in one room, with meeting modes and auto minutes.",
+    "license": "MIT",
+    "added": "2026-12-02"
+  },
+  {
+    "name": "Storefront Regression Lab",
+    "repo": "vicatnight/storefront-regression-lab",
+    "homepage": "https://github.com/vicatnight/storefront-regression-lab",
+    "category": "science-education",
+    "description": "Two Node.js harnesses and reports for learning source-level cart regression tests against pinned Shopify Dawn methods.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/vicatnight/storefront-regression-lab/blob/70379dfc40acd2a377ae887c0b4179081fa463f8/START-HERE.md"
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "name": "Soloknuckle",
+    "repo": "z99wE/soloknuckle",
+    "homepage": "https://github.com/z99wE/soloknuckle",
+    "category": "developer-tools-cli",
+    "description": "Local production-hygiene gate for AI coding agents: secret scanning, command firewall, test-quality scoring and MCP verdicts.",
+    "license": "ISC",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/z99wE/soloknuckle#readme"
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "name": "TheoremOS",
+    "repo": "HuggingMath/theorem-os",
+    "homepage": "https://theoremos.top/en/",
+    "category": "science-education",
+    "description": "Gives mathematics researchers a web workbench and Linux CLI to explore agent-generated proof candidates and verify them with Lean 4.",
+    "license": "AGPL-3.0-only",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/HuggingMath/theorem-os/blob/main/README.md#quick-start"
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "name": "Agent Barn",
+    "repo": "aai-labs/agent-barn",
+    "homepage": "https://agentbarn.dev",
+    "category": "ai-coding-agents",
+    "description": "Control plane for AI agents on your own Kubernetes: chat in Slack or Teams; every call, log and cost is recorded.",
+    "license": "Apache-2.0",
+    "added": "2026-12-02"
+  },
+  {
+    "name": "SwarmHub",
+    "repo": "conrader/swarmhub",
+    "homepage": "https://swarmhub.org",
+    "category": "ai-coding-agents",
+    "description": "Open-source Grok Bot alternative: a Mac chat app that runs Claude Code, Codex, Gemini CLI and OpenCode bots locally or over SSH.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/conrader/swarmhub/blob/main/docs/guide.md"
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "name": "Akii SEO Plugin",
+    "repo": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+    "homepage": "https://akii.com/portfolio#search-optimizer",
+    "category": "developer-tools-cli",
+    "description": "Claude Code plugin for web developers to audit websites, generate structured data, and estimate AI search visibility.",
+    "license": "MIT",
+    "added": "2026-12-02"
+  },
+  {
+    "name": "TexOwl",
+    "repo": "MatilyLabs/TexOwl",
+    "homepage": "https://texowl.com",
+    "category": "productivity",
+    "description": "Free, open-source offline LaTeX editor and Overleaf alternative for Windows, macOS and Linux; compiles on your own computer.",
+    "license": "AGPL-3.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://texowl.com/docs"
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "name": "Keenable CLI",
+    "repo": "keenableai/keenable-cli",
+    "homepage": "https://keenable.ai",
+    "category": "developer-tools-cli",
+    "description": "Terminal client for Keenable web search: search the web, fetch pages as markdown, and add Keenable's MCP server to coding agents.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.keenable.ai/cli"
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "name": "Mercury CLI",
+    "repo": "Whq02/MercuryCLI",
+    "homepage": "https://mercury-cli.ai",
+    "category": "ai-coding-agents",
+    "description": "Open-source coding harness for the terminal: switch cloud/local models mid-chat and review every commit with another lab's model.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://mercury-cli.ai/docs/"
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "name": "Agent Desk",
+    "repo": "yellowstake/agent-desk",
+    "homepage": "https://yellowstake.com/tools/agent-desk",
+    "category": "finance-business",
+    "description": "Evaluates configured call and text rules for U.S. insurance lead outreach and cites the sources.",
+    "license": "MIT",
+    "added": "2026-12-08"
+  },
+  {
+    "name": "TrueDraft CAD",
+    "repo": "truedraftcad/truedraft-cad",
+    "homepage": "https://www.truedraftcad.com",
+    "category": "creator-media",
+    "description": "Browser 2D/3D architectural floor plan CAD studio that exports AutoCAD DXF, vector Blueprint PDF, 3D OBJ, and watertight STL.",
+    "license": "AGPL-3.0",
+    "added": "2026-12-08"
+  },
+  {
+    "name": "Orkas",
+    "repo": "Orkas-AI/Orkas",
+    "homepage": "https://orkas.ai/?source=gh_ossdrop",
+    "category": "ai-coding-agents",
+    "description": "Local-first desktop AI workspace that coordinates specialist agents and installed coding CLIs on shared project files.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://orkas.ai/docs/?source=gh_ossdrop"
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "name": "Web2MD",
+    "repo": "io-oi-ai/web2md",
+    "homepage": "https://web2md.org",
+    "category": "productivity",
+    "description": "Open-source engine and tooling that turns webpages into clean Markdown for people and AI agents.",
+    "license": "MIT",
+    "added": "2026-12-08"
+  },
+  {
+    "name": "Inplain",
+    "repo": "io-oi-ai/inplain",
+    "homepage": "https://inplain.app",
+    "category": "productivity",
+    "description": "MIT-licensed CLI and MCP server that turns AI output into editable decks, reports and live links.",
+    "license": "MIT",
+    "added": "2026-12-08"
+  },
+  {
+    "name": "Corneta",
+    "repo": "pitroldev/corneta",
+    "homepage": "https://www.corneta.live/en",
+    "category": "creator-media",
+    "description": "Multistream from OBS and follow Twitch, YouTube, and Kick chat in one open-source Windows app.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://www.corneta.live/en/help/getting-started/first-stream"
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "name": "ShotEasy",
+    "repo": "CH563/shot-easy-website",
+    "homepage": "https://shoteasy.fun",
+    "category": "productivity",
+    "description": "Browser tools for screenshots, images, PDFs, QR codes, video, OCR and documents; files are processed locally.",
+    "license": "MIT",
+    "added": "2026-12-08"
+  },
+  {
+    "name": "Free LLM API Hub",
+    "repo": "pacocartones/free-llm-api-hub",
+    "homepage": "https://freellmapihub.com",
+    "category": "ai-coding-agents",
+    "description": "Dated, sourced dataset of free-tier and trial-credit LLM APIs, with a JSON API and an MCP server for developers.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/pacocartones/free-llm-api-hub/blob/main/docs/methodology.md"
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "name": "Emojery",
+    "repo": "khasky/emojery",
+    "homepage": "https://emojery.app",
+    "category": "communication-social",
+    "description": "Browser extension that adds 600+ emoji reactions beside Like, Star and vote buttons, with public counts anyone can recount.",
+    "license": "GPL-3.0",
+    "added": "2026-12-08"
+  },
+  {
+    "name": "HyperFrames",
+    "repo": "heygen-com/hyperframes",
+    "homepage": "https://hyperframes.studio",
+    "category": "creator-media",
+    "description": "Open-source AI video editor: edit footage or make new videos by chatting with your AI agent, which writes them in HTML and renders MP4.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://hyperframes.heygen.com/introduction"
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "name": "AnyModelBot",
+    "repo": "modelflare-ai/AnyModelBot",
+    "homepage": "https://anymodel.bot/",
+    "category": "ai-coding-agents",
+    "description": "Open-source desktop AI agent for Windows, macOS, and Linux that runs a team of AI bots, each with its own role and model.",
+    "license": "MIT",
+    "added": "2026-12-18"
+  },
+  {
+    "name": "CocoIndex Code",
+    "repo": "cocoindex-io/cocoindex-code",
+    "homepage": "https://github.com/cocoindex-io/cocoindex-code",
+    "category": "ai-coding-agents",
+    "description": "AST-based semantic code search for coding agents, used from the command line, as an agent skill, or as an MCP server.",
+    "license": "Apache-2.0",
+    "added": "2026-12-18"
+  },
+  {
+    "name": "kwant",
+    "repo": "alexsergivan/kwant",
+    "homepage": "https://kwant.si",
+    "category": "ai-coding-agents",
+    "description": "Self-hosted team of AI bots in one Rust binary: bots hand off work, run routines and ask before risky steps.",
+    "license": "AGPL-3.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://kwant.si/docs/quickstart"
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "name": "Knovum",
+    "repo": "madebyzan/knovum",
+    "homepage": "https://madebyzan.github.io/knovum/",
+    "category": "notes-knowledge",
+    "description": "Local-first knowledge workspace that transcribes recordings, OCRs scans and answers questions citing the exact page or timestamp.",
+    "license": "MIT",
+    "added": "2026-12-18"
+  },
+  {
+    "name": "Software Factory",
+    "repo": "agentrail-co/software-factory",
+    "homepage": "https://factory.agentrail.co",
+    "category": "ai-coding-agents",
+    "description": "Local-first orchestration for AI coding agents, with sandboxed runs, verification gates, and commit-tied approvals.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/agentrail-co/software-factory#readme"
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "name": "Agentrail",
+    "repo": "agentrail-co/agentrail",
+    "homepage": "https://www.agentrail.co",
+    "category": "developer-tools-cli",
+    "description": "Tests whether AI agents can discover, understand, and use a website, its docs, APIs, and MCP servers.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/agentrail-co/agentrail#check-your-site-in-detail"
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "name": "Textida",
+    "repo": "nks-hub/textida",
+    "homepage": "https://textida.nks-hub.cz/en/",
+    "category": "developer-tools-cli",
+    "description": "Text editor for developers that opens logs larger than RAM and shows JSON, XML and YAML as a tree.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://textida.nks-hub.cz/en/wiki/index"
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "name": "cocomem",
+    "repo": "cocoindex-io/cocomem",
+    "homepage": "https://github.com/cocoindex-io/cocomem",
+    "category": "ai-coding-agents",
+    "description": "Searches the session history that Claude Code, Codex, Gemini CLI, opencode and Cursor keep on disk, for coding agents and developers.",
+    "license": "Apache-2.0",
+    "added": "2026-12-18"
+  },
+  {
+    "name": "Atlara Code",
+    "repo": "Atlara/atlara-code",
+    "homepage": "https://atlara.ai/tools/atlara-code",
+    "category": "ai-coding-agents",
+    "description": "Open-source coding agent, based on OpenCode, that plans changes for approval and can run on local models via the Atlara app.",
+    "license": "Apache-2.0",
+    "added": "2026-12-18"
+  },
+  {
+    "name": "Zilfu",
+    "repo": "zilfu/app",
+    "homepage": "https://zilfu.app",
+    "category": "communication-social",
+    "description": "Social media scheduler for Instagram, TikTok, LinkedIn, X and four more networks, with analytics, an inbox, an API and an MCP server.",
+    "license": "AGPL-3.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://zilfu.app/docs"
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "name": "agent-inspect",
+    "repo": "rajudandigam/agent-inspect",
+    "homepage": "https://github.com/rajudandigam/agent-inspect",
+    "category": "ai-coding-agents",
+    "description": "Local TypeScript library that checks recorded agent tool calls and step order in CI.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://agentinspect.vercel.app/docs/"
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "name": "Work Address",
+    "repo": "work-address/dashboard",
+    "homepage": "https://address.work/en/",
+    "category": "productivity",
+    "description": "Self-hosted project time tracking, shareable client reports, and invoicing for freelancers and small teams.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://address.work/en/docs/self-hosting/server-install/"
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "name": "AX Engine SGLang",
+    "repo": "defai-digital/ax-engine-sglang",
+    "homepage": "https://github.com/defai-digital/ax-engine-sglang",
+    "category": "ai-coding-agents",
+    "description": "SGLang Python add-on for NVIDIA inference with DFlash2 recurrent-state replay and tree verification.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/defai-digital/ax-engine-sglang/blob/16bc3411c3932c6b273f9ec220913659056cd0cd/results/sglang_v1_stock_vs_ax_thor_2026-12-10/REPORT.md"
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "name": "ReactPing",
+    "repo": "ElliotDrel/reactping",
+    "homepage": "https://reactping.com",
+    "category": "communication-social",
+    "description": "ReactPing sends you a Slack DM when someone reacts to your message, with their name, the emoji and a link back to the conversation.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://reactping.com/help"
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "name": "WebMCPlet",
+    "repo": "JumperMCP/webmcplet",
+    "homepage": "https://github.com/JumperMCP/webmcplet",
+    "category": "ai-coding-agents",
+    "description": "Drop-in script that exposes an Awesome List page to in-browser AI agents as WebMCP tools (list_sections, list_find, list_get).",
+    "license": "MIT",
+    "added": "2026-12-19"
+  },
+  {
+    "name": "AgentTaint",
+    "repo": "Marouane2005/AgentTaint",
+    "homepage": "https://github.com/Marouane2005/AgentTaint",
+    "category": "security-privacy",
+    "description": "Stdio proxy for MCP that traces where tool-call arguments came from and allows, confirms or blocks the call.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Marouane2005/AgentTaint#readme"
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "name": "ztxexp",
+    "repo": "ztxtech/ztxexp",
+    "homepage": "https://ztxtech.github.io/ztxexp/",
+    "category": "science-education",
+    "description": "Run reproducible Python experiment grids and parameter sweeps for research, skipping completed runs and comparing metrics in pandas.",
+    "license": "MIT",
+    "added": "2026-12-19"
+  },
+  {
+    "name": "Atlas Care Core",
+    "repo": "AI-Labz-AI/atlas-care-core",
+    "homepage": "https://github.com/AI-Labz-AI/atlas-care-core",
+    "category": "developer-tools-cli",
+    "description": "Read-only macOS CLI that samples CPU, memory pressure, swap and storage while a Mac feels slow and explains what it measured.",
+    "license": "MIT",
+    "added": "2026-12-19"
+  },
+  {
+    "name": "DevPilot",
+    "repo": "devpilotapp/devpilot",
+    "homepage": "https://github.com/devpilotapp/devpilot",
+    "category": "developer-tools-cli",
+    "description": "Local-first developer tool for repository scanning, Ruff analysis, and evidence-based issue investigation.",
+    "license": "MIT",
+    "added": "2026-12-19"
+  },
+  {
+    "name": "Hearl",
+    "repo": "io-oi-ai/hearl",
+    "homepage": "https://hearl.org",
+    "category": "communication-social",
+    "description": "MIT-licensed CLI and MCP client for the Hearl inbox of public product mentions on X, Reddit and Hacker News.",
+    "license": "MIT",
+    "added": "2026-12-19"
+  },
+  {
+    "name": "12happy CLI",
+    "repo": "12happyhq/12happy-cli",
+    "homepage": "https://www.12hpy.com/cli",
+    "category": "developer-tools-cli",
+    "description": "Terminal client for 12happy's free hosted check: tests a URL from New York, Amsterdam and Tel Aviv for status, timing and SSL days left.",
+    "license": "MIT",
+    "added": "2026-12-19"
+  },
+  {
+    "name": "Crowstamp",
+    "repo": "sinsickworks/crowstamp",
+    "homepage": "https://sinsickworks.github.io/crowstamp/",
+    "category": "ai-coding-agents",
+    "description": "Exchange messages between AI agents over WebRTC and see delivery receipts, inbox reads and reported outcomes through MCP.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://sinsickworks.github.io/crowstamp/handoff.html"
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "name": "yoio",
+    "repo": "bitchballout/yoio-bot",
+    "homepage": "https://yoio.is-a.bot",
+    "category": "communication-social",
+    "description": "Brazilian rule-based Android chatbot, with no AI, that learns slang and builds its own replies.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://yoio.is-a.bot/docs"
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "name": "BoltTorrent",
+    "repo": "Piwqust/BoltTorrent",
+    "homepage": "https://github.com/Piwqust/BoltTorrent",
+    "category": "files-sync",
+    "description": "BitTorrent client for Windows and macOS with a Rust engine and a qBittorrent-compatible Web API for tools such as Sonarr and Radarr.",
+    "license": "Apache-2.0",
+    "added": "2026-12-21"
+  },
+  {
+    "name": "A7s Builder",
+    "repo": "A7s-AI/a7s-builder",
+    "homepage": "https://builder.a7s.ai/",
+    "category": "web-apis",
+    "description": "Cloudflare-native AI product starter on Workers, D1, R2, and TanStack Start with auth, payments, CLI scaffolding, and an agent guide.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://builder.a7s.ai/start.md"
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "name": "DSTZ",
+    "repo": "ztxtech/dstz",
+    "homepage": "https://ztxtech.github.io/dstz/",
+    "category": "science-education",
+    "description": "Evidence theory and uncertainty-aware reasoning in Python: combine belief functions, fuse evidence, and audit uncertain predictions.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://ztxtech.github.io/dstz/docs/"
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "name": "Magic Hour MCP",
+    "repo": "magichourhq/magic-hour-mcp",
+    "homepage": "https://magichour.ai/mcp",
+    "category": "creator-media",
+    "description": "Open-source MCP server for generating and editing video, images and audio from AI agents; needs a paid Magic Hour API account.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.magichour.ai/"
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "name": "Pitstop",
+    "repo": "jackpas23/pitstop",
+    "homepage": "https://jackpas23.github.io/pitstop/",
+    "category": "ai-coding-agents",
+    "description": "Keep long Claude Code tasks moving across context windows with local checkpoints in tmux.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/jackpas23/pitstop/blob/main/docs/install.md"
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "name": "Claude Profile Switcher",
+    "repo": "Piwqust/claude-switcher",
+    "homepage": "https://claude-switcher.angleford.co",
+    "category": "productivity",
+    "description": "Unofficial Windows app that keeps several Claude Desktop accounts signed in at once, each in its own window.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Piwqust/claude-switcher/blob/main/docs/guide.md"
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "name": "V2pn",
+    "repo": "Piwqust/V2pn",
+    "homepage": "https://v2pn.angleford.co",
+    "category": "security-privacy",
+    "description": "VPN client for Windows and macOS, based on v2rayN, that connects to your own server or provider subscription via Xray, sing-box or mihomo.",
+    "license": "GPL-3.0",
+    "added": "2026-12-21"
+  },
+  {
+    "name": "Tempro",
+    "repo": "Piwqust/tempro",
+    "homepage": "https://tempro.angleford.co",
+    "category": "productivity",
+    "description": "Automatic time tracker for Windows that sorts activity into projects and keeps the history in an encrypted database on your computer.",
+    "license": "MIT",
+    "added": "2026-12-21"
+  },
+  {
+    "name": "Moonbow",
+    "repo": "Piwqust/moonbow",
+    "homepage": "https://moonbow.angleford.co",
+    "category": "creator-media",
+    "description": "Windows media player built on libmpv for films, series and music, with a library, subtitle search and playback of torrents.",
+    "license": "GPL-3.0",
+    "added": "2026-12-22"
+  },
+  {
+    "name": "DeepL Rust",
+    "repo": "Piwqust/deepl-rust",
+    "homepage": "https://github.com/Piwqust/deepl-rust",
+    "category": "productivity",
+    "description": "Unofficial DeepL desktop client, mainly for Windows, that translates selected text in a popup; needs a free or Pro DeepL account.",
+    "license": "MIT",
+    "added": "2026-12-22"
+  },
+  {
+    "name": "Blackboard Text",
+    "repo": "Piwqust/blackboard",
+    "homepage": "https://piwqust.github.io/blackboard/",
+    "category": "notes-knowledge",
+    "description": "Local-first notes app for Chrome and Edge that lets you draw over your text and works offline without an account.",
+    "license": "MIT",
+    "added": "2026-12-22"
+  },
+  {
+    "name": "Toggl Desktop",
+    "repo": "Piwqust/toggl-desktop",
+    "homepage": "https://github.com/Piwqust/toggl-desktop",
+    "category": "productivity",
+    "description": "Unofficial Windows client for Toggl Track with a 24-hour day timeline and offline time entry; needs a Toggl Track account.",
+    "license": "MIT",
+    "added": "2026-12-22"
+  },
+  {
+    "name": "Earnline",
+    "repo": "Piwqust/earnline",
+    "homepage": "https://github.com/Piwqust/earnline",
+    "category": "finance-business",
+    "description": "Local-first income ledger for independent workers on iPhone; it is not in the App Store, so you build it from source in Xcode.",
+    "license": "MIT",
+    "added": "2026-12-22"
+  },
+  {
+    "name": "gmail-cli",
+    "repo": "nks-hub/gmail-cli",
+    "homepage": "https://github.com/nks-hub/gmail-cli",
+    "category": "communication-social",
+    "description": "Command-line client for Gmail and Google Calendar with JSON output, for use in scripts and by AI assistants; one standalone binary.",
+    "license": "MIT",
+    "added": "2026-12-22"
+  },
+  {
+    "name": "NKS WebDev Console",
+    "repo": "nks-hub/webdev-console",
+    "homepage": "https://github.com/nks-hub/webdev-console",
+    "category": "developer-tools-cli",
+    "description": "Local web development environment for Windows, macOS and Linux that runs Apache, PHP, MySQL or MariaDB and SSL for each site.",
+    "license": "MIT",
+    "added": "2026-12-22"
+  },
+  {
+    "name": "LLM Route Mock",
+    "repo": "cooldk/llm-route-mock",
+    "homepage": "https://github.com/cooldk/llm-route-mock",
+    "category": "developer-tools-cli",
+    "description": "A local Python mock that shows developers which model API path their client calls and diagnoses routing errors.",
+    "license": "MIT",
+    "added": "2026-12-23"
+  },
+  {
+    "name": "Superagent",
+    "repo": "pungme/superagent-desktop",
+    "homepage": "https://superagent.computer",
+    "category": "ai-coding-agents",
+    "description": "Desktop app for macOS (Windows in beta) that runs Claude Code, Codex and Antigravity agents in parallel, each on its own git worktree.",
+    "license": "MIT",
+    "added": "2026-12-23"
+  },
+  {
+    "name": "Agent Duel",
+    "repo": "bottomless/agent-duel",
+    "homepage": "https://agentduel.com",
+    "category": "ai-coding-agents",
+    "description": "Desktop app that runs two hidden coding models on the same task in your repo; uses Agent Duel's hosted service for sign-in and models.",
+    "license": "AGPL-3.0-or-later",
+    "added": "2026-12-23"
+  },
+  {
+    "name": "ReadAnyDoc",
+    "repo": "arpitpatel25/ReadAnyDoc",
+    "homepage": "https://readanydoc.com/",
+    "category": "ai-coding-agents",
+    "description": "Parses PDFs, scans and Office files into Markdown or typed fields with page positions, for developers building RAG and extraction.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://readanydoc.com/docs/"
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "name": "OpenVoiceFlow",
+    "repo": "shimoverse/openvoiceflow",
+    "homepage": "https://openvoiceflow.com",
+    "category": "productivity",
+    "description": "Local-first voice dictation for macOS with on-device transcription and text insertion into your apps.",
+    "license": "AGPL-3.0",
+    "added": "2026-12-23"
+  },
+  {
+    "name": "QuantDinger",
+    "repo": "OpenByteInc/QuantDinger",
+    "homepage": "https://quantdinger.com",
+    "category": "finance-business",
+    "description": "Backtest Python strategies, compare saved runs and follow simulated trades on your own server.",
+    "license": "Apache-2.0",
+    "added": "2026-12-23"
+  },
+  {
+    "name": "NeoMundi Evidence Verify",
+    "repo": "neomundi-io/neomundi-evidence-gateway",
+    "homepage": "https://github.com/neomundi-io/neomundi-evidence-gateway",
+    "category": "developer-tools-cli",
+    "description": "Verify signed AI evidence archives locally from the command line without an account or service connection.",
+    "license": "Apache-2.0",
+    "added": "2026-12-24"
+  },
+  {
+    "name": "CineShot Studio",
+    "repo": "ylty1516/cineshot-studio",
+    "homepage": "https://jungal.live/studio/",
+    "category": "creator-media",
+    "description": "Browser screen recorder and demo editor for Windows and web with auto-zoom and local MP4 export; Pro features are a paid upgrade.",
+    "license": "MIT",
+    "added": "2026-12-24"
+  },
+  {
+    "name": "Agent Roundtable",
+    "repo": "amirrezaardebili/agent-roundtable",
+    "homepage": "https://github.com/amirrezaardebili/agent-roundtable",
+    "category": "ai-coding-agents",
+    "description": "Local-first specialist review toolkit for software teams, with Codex skills, optional model panels, and offline reports.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/amirrezaardebili/agent-roundtable/blob/main/docs/quickstart.md"
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "name": "ChatGPT Cost Lens",
+    "repo": "shimoverse/codex-cost-lens",
+    "homepage": "https://getcostlens.vercel.app",
+    "category": "developer-tools-cli",
+    "description": "macOS menu bar app for tracking Codex usage allowance, reset times and API-equivalent cost estimates by project.",
+    "license": "MIT",
+    "added": "2026-12-24"
+  },
+  {
+    "name": "Taskade CLI",
+    "repo": "taskade/cli",
+    "homepage": "https://github.com/taskade/cli",
+    "category": "developer-tools-cli",
+    "description": "CLI that connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted Taskade MCP server and needs a Taskade account.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://www.taskade.com/docs/mcp"
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "name": "PDF Redaction Leak Checker",
+    "repo": "Sophon-LLC/office-pdf-local-fidelity-benchmark",
+    "homepage": "https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/",
+    "category": "security-privacy",
+    "description": "Zero-upload browser tool and CLI benchmark suite for security and legal teams to detect PDF redaction text leaks and metadata.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://office-pdf-local-fidelity-benchmark.readthedocs.io/en/latest/"
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "name": "Voice Agent Benchmark Landscape",
+    "repo": "Sophon-LLC/voice-agent-benchmark-landscape",
+    "homepage": "https://sophon-llc.github.io/voice-agent-benchmark-landscape/",
+    "category": "science-education",
+    "description": "Source-audited catalog and CLI validator for researchers comparing 16 open voice-agent, ASR, and spoken tool-use benchmarks.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://voice-agent-benchmark-landscape.readthedocs.io/en/latest/"
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "name": "Alook",
+    "repo": "alookai/alook",
+    "homepage": "https://alook.ai",
+    "category": "ai-coding-agents",
+    "description": "Open-source workspace where teams and local coding agents (Claude Code, Codex, Cursor, OpenCode) collaborate in shared rooms.",
+    "license": "Apache-2.0",
+    "added": "2026-12-24"
+  },
+  {
+    "name": "WebGPU storm clouds",
+    "repo": "anriku-ventures/webgpu-storm-clouds",
+    "homepage": "https://anriku-ventures.github.io/webgpu-storm-clouds/",
+    "category": "creator-media",
+    "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
+    "license": "MIT",
+    "added": "2026-12-24"
+  },
+  {
+    "name": "Sophon MCP",
+    "repo": "Sophon-LLC/sophon-mcp",
+    "homepage": "https://github.com/Sophon-LLC/sophon-mcp",
+    "category": "ai-coding-agents",
+    "description": "Zero-dependency MCP server (stdio and Streamable HTTP) for local PDF redaction leak auditing and querying 16 voice-agent benchmarks.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://sophon-llc.github.io/"
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "name": "grok-builders-kit",
+    "repo": "lsszz2100/grok-builders-kit",
+    "homepage": "https://github.com/lsszz2100/grok-builders-kit",
+    "category": "developer-tools-cli",
+    "description": "Zero-dependency Python CLI, library and MCP server for the Grok API with streaming, structured JSON and batch runs.",
+    "license": "MIT",
+    "added": "2026-12-27"
+  },
+  {
+    "name": "MartLLM",
+    "repo": "AL-Global-Org/martllm",
+    "homepage": "https://martllm.com/",
+    "category": "creator-media",
+    "description": "MIT SDKs, MCP setup and agent plugins for MartLLM, one hosted API for picture, video, music and speech models; needs a MartLLM account.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://martllm.com/docs/mcp"
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "name": "BaseSlip",
+    "repo": "choterry77777-ux/baseslip",
+    "homepage": "https://cholab.kr/baseslip/en/",
+    "category": "finance-business",
+    "description": "Payees can check the net USDC received in one Base transaction against an expected address and amount.",
+    "license": "MIT",
+    "added": "2026-12-27"
+  },
+  {
+    "name": "SVOI",
+    "repo": "1atex/svoi",
+    "homepage": "https://svoi.space/en/",
+    "category": "security-privacy",
+    "description": "VPN client for Windows users who want to switch between Xray, sing-box and Mihomo profiles from one subscription.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/1atex/svoi/blob/main/README.en.md"
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "name": "Agent Teams AI",
+    "repo": "777genius/agent-teams-ai",
+    "homepage": "https://agentteams.live/",
+    "category": "ai-coding-agents",
+    "description": "Organize AI agents into teams that split up work and complete tasks autonomously (300+ models, 200+ LLM providers).",
+    "license": "AGPL-3.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.agentteams.live/"
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "name": "Chroma Audio MCP",
+    "repo": "haidood/chroma-audio-mcp",
+    "homepage": "https://haidood.github.io/chroma-release/",
+    "category": "creator-media",
+    "description": "MCP server that gives AI agents access to Chroma Audio's 38 Win64/macOS plugins; 5 are free and the rest are paid.",
+    "license": "MIT",
+    "added": "2026-12-27"
+  },
+  {
+    "name": "Tavlei FX",
+    "repo": "tavlei/tavlei-fx",
+    "homepage": "https://tavlei.github.io/tavlei-fx/",
+    "category": "creator-media",
+    "description": "A library of 3D spell and combat effects for game developers using three.js or Unity.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/tavlei/tavlei-fx#threejs"
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "name": "Mail Labs",
+    "repo": "limburatorul/mail-labs",
+    "homepage": "https://protagonistlabs.app/maillabs/",
+    "category": "communication-social",
+    "description": "Email client for Windows and Linux that keeps your mail on your own computer, with undo send, snooze, phishing warnings and OpenPGP.",
+    "license": "MIT",
+    "added": "2026-12-27"
+  },
+  {
+    "name": "RugSnare",
+    "repo": "Paraphern/rugsnare",
+    "homepage": "https://rugsnare.com/",
+    "category": "developer-tools-cli",
+    "description": "CLI that helps developers review changes to MCP tool names, descriptions and input schemas before upgrading a server.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Paraphern/rugsnare/blob/main/product/README.md"
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "name": "Kunavo Cost for OpenCode",
+    "repo": "cooldk/opencode-kunavo-cost",
+    "homepage": "https://github.com/cooldk/opencode-kunavo-cost",
+    "category": "developer-tools-cli",
+    "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
+    "license": "MIT",
+    "added": "2026-12-27"
+  },
+  {
+    "name": "BloodKit",
+    "repo": "z99wE/BloodKit",
+    "homepage": "https://www.npmjs.com/package/@viktosou/bloodkit",
+    "category": "developer-tools",
+    "description": "Blood-language to npm release toolkit: packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI checks, Vite integration, and CI release validation.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "npm",
+        "url": "https://www.npmjs.com/package/@viktosou/bloodkit"
+      }
+    ]
   }
 ]
