@@ -1,5 +1,20 @@
 [
-  {
+    {
+    "name": "AIGov Core",
+    "repo": "AIGovDev/aigov-core",
+    "homepage": "https://govbase.dev",
+    "category": "ai-coding-agents",
+    "description": "Open-source runtime authorization and verifiable evidence for AI agent actions at cooperating execution boundaries.",
+    "license": "AGPL-3.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/AIGovDev/aigov-core/tree/main/docs"
+      }
+    ],
+    "added": "2026-12-27"
+  },
+{
     "name": "Aider",
     "repo": "Aider-AI/aider",
     "homepage": "https://aider.chat",
