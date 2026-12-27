@@ -5579,5 +5579,14 @@
     "description": "Generate layered PSDs with editable text from one JSON template for designers making multiple versions of a poster.",
     "license": "MIT",
     "added": "2026-12-26"
+  },
+  {
+    "name": "AI Study Companion",
+    "repo": "ebrahim-ch1334/ai-study-companion",
+    "homepage": "https://github.com/ebrahim-ch1334/ai-study-companion",
+    "category": "science-education",
+    "description": "Offline-first AI study companion for summaries, flashcards, quizzes, and study plans.",
+    "license": "MIT",
+    "added": "2026-12-27"
   }
 ]
