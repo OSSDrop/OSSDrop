@@ -5522,5 +5522,20 @@
     "description": "MCP server that gives AI agents access to Chroma Audio's 38 Win64/macOS plugins; 5 are free and the rest are paid.",
     "license": "MIT",
     "added": "2026-12-26"
+  },
+  {
+    "name": "Tavlei FX",
+    "repo": "tavlei/tavlei-fx",
+    "homepage": "https://tavlei.github.io/tavlei-fx/",
+    "category": "creator-media",
+    "description": "A library of 3D spell and combat effects for game developers using three.js or Unity.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/tavlei/tavlei-fx#threejs"
+      }
+    ],
+    "added": "2026-12-27"
   }
 ]
