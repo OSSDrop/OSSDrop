@@ -5435,5 +5435,14 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "Network Watch",
+    "repo": "benriappcom-spec/network-watch",
+    "homepage": "https://benriapp.com/en/#network-watch",
+    "category": "security-privacy",
+    "description": "Windows utility for users to see which applications connect to addresses on public threat lists.",
+    "license": "MIT",
+    "added": "2026-12-27"
   }
 ]
