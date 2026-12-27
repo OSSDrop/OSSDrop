@@ -5570,5 +5570,20 @@
     "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "LynxDB",
+    "repo": "lynxbase/lynxdb",
+    "homepage": "https://lynxdb.org/",
+    "category": "data-databases",
+    "description": "Log analytics database for SQL and PPL queries on local files and existing Parquet or Iceberg data on S3.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.lynxdb.org/"
+      }
+    ],
+    "added": "2026-12-27"
   }
 ]
