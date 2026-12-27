@@ -5435,5 +5435,20 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "Tavlei FX",
+    "repo": "tavlei/tavlei-fx",
+    "homepage": "https://tavlei.github.io/tavlei-fx/",
+    "category": "creator-media",
+    "description": "A library of 3D spell and combat effects for game developers using three.js or Unity.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/tavlei/tavlei-fx#threejs"
+      }
+    ],
+    "added": "2026-12-27"
   }
 ]
