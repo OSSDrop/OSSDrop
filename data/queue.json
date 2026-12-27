@@ -343,5 +343,14 @@
       }
     ],
     "publishOn": "2026-12-29"
+  },
+  {
+    "name": "Network Tools",
+    "repo": "benriappcom-spec/network-tools",
+    "homepage": "https://benriapp.com/en/#network-tools",
+    "category": "devops-self-hosted",
+    "description": "Windows utility for administrators to inventory devices on a local network they manage.",
+    "license": "MIT",
+    "publishOn": "2026-12-28"
   }
 ]
