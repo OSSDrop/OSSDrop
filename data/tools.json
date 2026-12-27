@@ -5435,5 +5435,14 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "BloodGit",
+    "repo": "Michalogene/bloodgit",
+    "homepage": "https://github.com/Michalogene/bloodgit",
+    "category": "developer-tools-cli",
+    "description": "Lightweight native Git client for Windows with a GUI, CLI and local MCP server.",
+    "license": "MIT",
+    "added": "2026-12-27"
   }
 ]
