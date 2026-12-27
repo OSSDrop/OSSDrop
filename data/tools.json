@@ -5435,5 +5435,14 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "Checkrift",
+    "repo": "AeroCrafter/Checkrift",
+    "homepage": "https://aerocrafter.github.io/Checkrift/",
+    "category": "devops-self-hosted",
+    "description": "Compare two GitHub Actions runs locally to see which failures are new and which jobs skipped a test step.",
+    "license": "MIT",
+    "added": "2026-12-27"
   }
 ]
