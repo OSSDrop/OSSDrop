@@ -5570,5 +5570,20 @@
     "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "Runbend",
+    "repo": "chidori31/runbend",
+    "homepage": "https://chidori31.github.io/runbend/",
+    "category": "devops-self-hosted",
+    "description": "Replay GitHub Actions runs to see which faster jobs would shorten CI and plan the smallest total time cut for a deadline.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/chidori31/runbend/blob/main/docs/cli.md"
+      }
+    ],
+    "added": "2026-12-27"
   }
 ]
