@@ -352,5 +352,14 @@
     "description": "Windows utility for administrators to inventory devices on a local network they manage.",
     "license": "MIT",
     "publishOn": "2026-12-28"
+  },
+  {
+    "name": "Network Watch",
+    "repo": "benriappcom-spec/network-watch",
+    "homepage": "https://benriapp.com/en/#network-watch",
+    "category": "security-privacy",
+    "description": "Windows utility for users to see which applications connect to addresses on public threat lists.",
+    "license": "MIT",
+    "publishOn": "2026-12-29"
   }
 ]
