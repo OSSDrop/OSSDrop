@@ -5636,5 +5636,14 @@
     "description": "Chrome extension for VPN users that tests WebRTC, DNS and IP leaks and blocks WebRTC leaks in one click.",
     "license": "MIT",
     "added": "2026-12-26"
+  },
+  {
+    "name": "DotsHarbor",
+    "repo": "molimao/DotsHarbor",
+    "homepage": "https://github.com/molimao/DotsHarbor",
+    "category": "productivity",
+    "description": "A local workbench prototype inspired by ChatGPT Dots, for separate AI-agent task chats and schedules using synthetic demo data.",
+    "license": "MIT",
+    "added": "2026-12-27"
   }
 ]
