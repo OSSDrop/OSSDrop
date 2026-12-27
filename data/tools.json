@@ -5588,5 +5588,20 @@
     "description": "Offline-first AI study companion for summaries, flashcards, quizzes, and study plans.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "StreamKit",
+    "repo": "saftman/streamkit",
+    "homepage": "https://saftman.github.io/streamkit/",
+    "category": "creator-media",
+    "description": "Local dashboard and setup helper for OBS and MediaMTX relays, with RTMP/SRT ingest and offline HTML overlays.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/saftman/streamkit/blob/main/docs/guides/first-stream.md"
+      }
+    ],
+    "added": "2026-12-27"
   }
 ]
