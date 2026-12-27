@@ -5570,5 +5570,14 @@
     "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "WorkflowXRay",
+    "repo": "jaimecab/WorkflowXRay",
+    "homepage": "https://jaimecab.github.io/WorkflowXRay/",
+    "category": "devops-self-hosted",
+    "description": "Inspect GitHub Actions job dependencies and matrix combinations to estimate runner costs before a push.",
+    "license": "Apache-2.0",
+    "added": "2026-12-27"
   }
 ]
