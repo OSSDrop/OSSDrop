@@ -5537,5 +5537,14 @@
       }
     ],
     "added": "2026-12-27"
+  },
+  {
+    "name": "barohae",
+    "repo": "lsszz2100/barohae",
+    "homepage": "https://github.com/lsszz2100/barohae",
+    "category": "automation-iot",
+    "description": "Windows desktop widget that clicks, types and fills forms by voice or chat, using your own Claude, GPT or Gemini account.",
+    "license": "MIT",
+    "added": "2026-12-25"
   }
 ]
