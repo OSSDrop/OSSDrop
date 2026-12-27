@@ -5437,6 +5437,108 @@
     "added": "2026-12-24"
   },
   {
+    "name": "Sophon MCP",
+    "repo": "Sophon-LLC/sophon-mcp",
+    "homepage": "https://github.com/Sophon-LLC/sophon-mcp",
+    "category": "ai-coding-agents",
+    "description": "Zero-dependency MCP server (stdio and Streamable HTTP) for local PDF redaction leak auditing and querying 16 voice-agent benchmarks.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://sophon-llc.github.io/"
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "name": "grok-builders-kit",
+    "repo": "lsszz2100/grok-builders-kit",
+    "homepage": "https://github.com/lsszz2100/grok-builders-kit",
+    "category": "developer-tools-cli",
+    "description": "Zero-dependency Python CLI, library and MCP server for the Grok API with streaming, structured JSON and batch runs.",
+    "license": "MIT",
+    "added": "2026-12-25"
+  },
+  {
+    "name": "MartLLM",
+    "repo": "AL-Global-Org/martllm",
+    "homepage": "https://martllm.com/",
+    "category": "creator-media",
+    "description": "MIT SDKs, MCP setup and agent plugins for MartLLM, one hosted API for picture, video, music and speech models; needs a MartLLM account.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://martllm.com/docs/mcp"
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "name": "BaseSlip",
+    "repo": "choterry77777-ux/baseslip",
+    "homepage": "https://cholab.kr/baseslip/en/",
+    "category": "finance-business",
+    "description": "Payees can check the net USDC received in one Base transaction against an expected address and amount.",
+    "license": "MIT",
+    "added": "2026-12-26"
+  },
+  {
+    "name": "SVOI",
+    "repo": "1atex/svoi",
+    "homepage": "https://svoi.space/en/",
+    "category": "security-privacy",
+    "description": "VPN client for Windows users who want to switch between Xray, sing-box and Mihomo profiles from one subscription.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/1atex/svoi/blob/main/README.en.md"
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "name": "Agent Teams AI",
+    "repo": "777genius/agent-teams-ai",
+    "homepage": "https://agentteams.live/",
+    "category": "ai-coding-agents",
+    "description": "Organize AI agents into teams that split up work and complete tasks autonomously (300+ models, 200+ LLM providers).",
+    "license": "AGPL-3.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.agentteams.live/"
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "name": "Chroma Audio MCP",
+    "repo": "haidood/chroma-audio-mcp",
+    "homepage": "https://haidood.github.io/chroma-release/",
+    "category": "creator-media",
+    "description": "MCP server that gives AI agents access to Chroma Audio's 38 Win64/macOS plugins; 5 are free and the rest are paid.",
+    "license": "MIT",
+    "added": "2026-12-26"
+  },
+  {
+    "name": "Tavlei FX",
+    "repo": "tavlei/tavlei-fx",
+    "homepage": "https://tavlei.github.io/tavlei-fx/",
+    "category": "creator-media",
+    "description": "A library of 3D spell and combat effects for game developers using three.js or Unity.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/tavlei/tavlei-fx#threejs"
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
     "name": "barohae",
     "repo": "lsszz2100/barohae",
     "homepage": "https://github.com/lsszz2100/barohae",
