@@ -5435,5 +5435,20 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "PathMatrix",
+    "repo": "deshbylight/PathMatrix",
+    "homepage": "https://github.com/deshbylight/PathMatrix",
+    "category": "developer-tools-cli",
+    "description": "PathMatrix helps Windows CLI maintainers catch filename and content regressions when comparing two builds in CI.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/deshbylight/PathMatrix/blob/main/docs/action.md"
+      }
+    ],
+    "added": "2026-12-27"
   }
 ]
