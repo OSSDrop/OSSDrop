@@ -5437,6 +5437,45 @@
     "added": "2026-12-24"
   },
   {
+    "name": "Sophon MCP",
+    "repo": "Sophon-LLC/sophon-mcp",
+    "homepage": "https://github.com/Sophon-LLC/sophon-mcp",
+    "category": "ai-coding-agents",
+    "description": "Zero-dependency MCP server (stdio and Streamable HTTP) for local PDF redaction leak auditing and querying 16 voice-agent benchmarks.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://sophon-llc.github.io/"
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "name": "grok-builders-kit",
+    "repo": "lsszz2100/grok-builders-kit",
+    "homepage": "https://github.com/lsszz2100/grok-builders-kit",
+    "category": "developer-tools-cli",
+    "description": "Zero-dependency Python CLI, library and MCP server for the Grok API with streaming, structured JSON and batch runs.",
+    "license": "MIT",
+    "added": "2026-12-25"
+  },
+  {
+    "name": "MartLLM",
+    "repo": "AL-Global-Org/martllm",
+    "homepage": "https://martllm.com/",
+    "category": "creator-media",
+    "description": "MIT SDKs, MCP setup and agent plugins for MartLLM, one hosted API for picture, video, music and speech models; needs a MartLLM account.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://martllm.com/docs/mcp"
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
     "name": "BaseSlip",
     "repo": "choterry77777-ux/baseslip",
     "homepage": "https://cholab.kr/baseslip/en/",
