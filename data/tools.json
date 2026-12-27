@@ -5570,5 +5570,14 @@
     "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "Mary4Beauty Agent Skill",
+    "repo": "Mary4Beauty/mary4beauty-skills",
+    "homepage": "https://mary4.beauty/",
+    "category": "productivity",
+    "description": "Skill for finding current treatments, prices, first-visit details, and booking links for a studio in Fellbach.",
+    "license": "MIT",
+    "added": "2026-12-27"
   }
 ]
