@@ -5645,5 +5645,20 @@
     "description": "A local workbench prototype inspired by ChatGPT Dots, for separate AI-agent task chats and schedules using synthetic demo data.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "Blind Fate",
+    "repo": "Evilpeach1/Blind-Fate",
+    "homepage": "https://github.com/Evilpeach1/Blind-Fate",
+    "category": "developer-tools-cli",
+    "description": "Blind Fate helps people maintain Python apps they built with AI by letting a new agent add plugins and check past results.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Evilpeach1/Blind-Fate/blob/main/README.md"
+      }
+    ],
+    "added": "2026-12-26"
   }
 ]
