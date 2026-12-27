@@ -5687,5 +5687,14 @@
     "description": "Email client for Windows and Linux that keeps your mail on your own computer, with undo send, snooze, phishing warnings and OpenPGP.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "Net Labs Home",
+    "repo": "limburatorul/netlabs-home",
+    "homepage": "https://protagonistlabs.app/netlabs-home/",
+    "category": "devops-self-hosted",
+    "description": "Self-hosted DNS filter for a home network: blocks ads, trackers and chosen services, with profiles and hours for each device.",
+    "license": "GPL-3.0",
+    "added": "2026-12-27"
   }
 ]
