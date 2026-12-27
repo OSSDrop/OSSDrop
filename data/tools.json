@@ -5435,5 +5435,14 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "Riffle",
+    "repo": "dorukyksl/riffle",
+    "homepage": "https://appriffle.com",
+    "category": "productivity",
+    "description": "Window switcher for Mac users with many windows: live previews of every desktop and search that tolerates typos.",
+    "license": "GPL-3.0",
+    "added": "2026-12-27"
   }
 ]
