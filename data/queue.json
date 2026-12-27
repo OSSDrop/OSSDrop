@@ -1,107 +1,5 @@
 [
   {
-    "name": "Sophon MCP",
-    "repo": "Sophon-LLC/sophon-mcp",
-    "homepage": "https://github.com/Sophon-LLC/sophon-mcp",
-    "category": "ai-coding-agents",
-    "description": "Zero-dependency MCP server (stdio and Streamable HTTP) for local PDF redaction leak auditing and querying 16 voice-agent benchmarks.",
-    "license": "MIT",
-    "links": [
-      {
-        "label": "docs",
-        "url": "https://sophon-llc.github.io/"
-      }
-    ],
-    "publishOn": "2026-12-27"
-  },
-  {
-    "name": "grok-builders-kit",
-    "repo": "lsszz2100/grok-builders-kit",
-    "homepage": "https://github.com/lsszz2100/grok-builders-kit",
-    "category": "developer-tools-cli",
-    "description": "Zero-dependency Python CLI, library and MCP server for the Grok API with streaming, structured JSON and batch runs.",
-    "license": "MIT",
-    "publishOn": "2026-12-27"
-  },
-  {
-    "name": "MartLLM",
-    "repo": "AL-Global-Org/martllm",
-    "homepage": "https://martllm.com/",
-    "category": "creator-media",
-    "description": "MIT SDKs, MCP setup and agent plugins for MartLLM, one hosted API for picture, video, music and speech models; needs a MartLLM account.",
-    "license": "MIT",
-    "links": [
-      {
-        "label": "docs",
-        "url": "https://martllm.com/docs/mcp"
-      }
-    ],
-    "publishOn": "2026-12-27"
-  },
-  {
-    "name": "BaseSlip",
-    "repo": "choterry77777-ux/baseslip",
-    "homepage": "https://cholab.kr/baseslip/en/",
-    "category": "finance-business",
-    "description": "Payees can check the net USDC received in one Base transaction against an expected address and amount.",
-    "license": "MIT",
-    "publishOn": "2026-12-27"
-  },
-  {
-    "name": "SVOI",
-    "repo": "1atex/svoi",
-    "homepage": "https://svoi.space/en/",
-    "category": "security-privacy",
-    "description": "VPN client for Windows users who want to switch between Xray, sing-box and Mihomo profiles from one subscription.",
-    "license": "MIT",
-    "links": [
-      {
-        "label": "docs",
-        "url": "https://github.com/1atex/svoi/blob/main/README.en.md"
-      }
-    ],
-    "publishOn": "2026-12-27"
-  },
-  {
-    "name": "Agent Teams AI",
-    "repo": "777genius/agent-teams-ai",
-    "homepage": "https://agentteams.live/",
-    "category": "ai-coding-agents",
-    "description": "Organize AI agents into teams that split up work and complete tasks autonomously (300+ models, 200+ LLM providers).",
-    "license": "AGPL-3.0",
-    "links": [
-      {
-        "label": "docs",
-        "url": "https://docs.agentteams.live/"
-      }
-    ],
-    "publishOn": "2026-12-27"
-  },
-  {
-    "name": "Chroma Audio MCP",
-    "repo": "haidood/chroma-audio-mcp",
-    "homepage": "https://haidood.github.io/chroma-release/",
-    "category": "creator-media",
-    "description": "MCP server that gives AI agents access to Chroma Audio's 38 Win64/macOS plugins; 5 are free and the rest are paid.",
-    "license": "MIT",
-    "publishOn": "2026-12-27"
-  },
-  {
-    "name": "Tavlei FX",
-    "repo": "tavlei/tavlei-fx",
-    "homepage": "https://tavlei.github.io/tavlei-fx/",
-    "category": "creator-media",
-    "description": "A library of 3D spell and combat effects for game developers using three.js or Unity.",
-    "license": "MIT",
-    "links": [
-      {
-        "label": "docs",
-        "url": "https://github.com/tavlei/tavlei-fx#threejs"
-      }
-    ],
-    "publishOn": "2026-12-27"
-  },
-  {
     "name": "barohae",
     "repo": "lsszz2100/barohae",
     "homepage": "https://github.com/lsszz2100/barohae",
@@ -243,15 +141,6 @@
     "publishOn": "2026-12-29"
   },
   {
-    "name": "Mail Labs",
-    "repo": "limburatorul/mail-labs",
-    "homepage": "https://protagonistlabs.app/maillabs/",
-    "category": "communication-social",
-    "description": "Email client for Windows and Linux that keeps your mail on your own computer, with undo send, snooze, phishing warnings and OpenPGP.",
-    "license": "MIT",
-    "publishOn": "2026-12-27"
-  },
-  {
     "name": "Net Labs Home",
     "repo": "limburatorul/netlabs-home",
     "homepage": "https://protagonistlabs.app/netlabs-home/",
@@ -259,21 +148,6 @@
     "description": "Self-hosted DNS filter for a home network: blocks ads, trackers and chosen services, with profiles and hours for each device.",
     "license": "GPL-3.0",
     "publishOn": "2026-12-28"
-  },
-  {
-    "name": "RugSnare",
-    "repo": "Paraphern/rugsnare",
-    "homepage": "https://rugsnare.com/",
-    "category": "developer-tools-cli",
-    "description": "CLI that helps developers review changes to MCP tool names, descriptions and input schemas before upgrading a server.",
-    "license": "Apache-2.0",
-    "links": [
-      {
-        "label": "docs",
-        "url": "https://github.com/Paraphern/rugsnare/blob/main/product/README.md"
-      }
-    ],
-    "publishOn": "2026-12-27"
   },
   {
     "name": "FormCourier Form Submissions for Telegram",
@@ -361,14 +235,5 @@
     "description": "Windows utility for users to see which applications connect to addresses on public threat lists.",
     "license": "MIT",
     "publishOn": "2026-12-29"
-  },
-  {
-    "name": "Kunavo Cost for OpenCode",
-    "repo": "cooldk/opencode-kunavo-cost",
-    "homepage": "https://github.com/cooldk/opencode-kunavo-cost",
-    "category": "developer-tools-cli",
-    "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
-    "license": "MIT",
-    "publishOn": "2026-12-27"
   }
 ]
