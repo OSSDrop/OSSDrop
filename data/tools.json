@@ -5570,5 +5570,14 @@
     "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "Circularity",
+    "repo": "kunal12krishna/Circularity",
+    "homepage": "https://circularity.pages.dev/",
+    "category": "creator-media",
+    "description": "Mac app for anyone who shares files: drop a file on a wheel that opens mid-drag to convert it or fit it under an email limit.",
+    "license": "MIT",
+    "added": "2026-12-28"
   }
 ]
