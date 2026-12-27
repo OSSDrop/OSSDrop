@@ -5435,5 +5435,20 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "MijaScope",
+    "repo": "XJOC/mijhar",
+    "homepage": "https://mijascope.pages.dev/",
+    "category": "data-databases",
+    "description": "Teams can run SQL dashboards on their own server with one Rust binary and drill into the rows behind a chart.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/XJOC/mijhar/blob/main/docs/deploy/install.md"
+      }
+    ],
+    "added": "2026-12-27"
   }
 ]
