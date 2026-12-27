@@ -5474,5 +5474,14 @@
       }
     ],
     "added": "2026-12-25"
+  },
+  {
+    "name": "BaseSlip",
+    "repo": "choterry77777-ux/baseslip",
+    "homepage": "https://cholab.kr/baseslip/en/",
+    "category": "finance-business",
+    "description": "Payees can check the net USDC received in one Base transaction against an expected address and amount.",
+    "license": "MIT",
+    "added": "2026-12-26"
   }
 ]
