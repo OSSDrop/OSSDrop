@@ -5498,5 +5498,14 @@
       }
     ],
     "added": "2026-12-26"
+  },
+  {
+    "name": "Mail Labs",
+    "repo": "limburatorul/mail-labs",
+    "homepage": "https://protagonistlabs.app/maillabs/?utm_source=ossdrop&utm_medium=listing&utm_campaign=growth-2026-12",
+    "category": "communication-social",
+    "description": "Email client for Windows and Linux that keeps your mail on your own computer, with undo send, snooze, phishing warnings and OpenPGP.",
+    "license": "MIT",
+    "added": "2026-12-27"
   }
 ]
