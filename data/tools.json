@@ -5678,5 +5678,14 @@
     "description": "Compare two GitHub Actions runs locally to see which failures are new and which jobs skipped a test step.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "Mail Labs",
+    "repo": "limburatorul/mail-labs",
+    "homepage": "https://protagonistlabs.app/maillabs/",
+    "category": "communication-social",
+    "description": "Email client for Windows and Linux that keeps your mail on your own computer, with undo send, snooze, phishing warnings and OpenPGP.",
+    "license": "MIT",
+    "added": "2026-12-27"
   }
 ]
