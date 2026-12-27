@@ -5435,5 +5435,14 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "Network Tools",
+    "repo": "benriappcom-spec/network-tools",
+    "homepage": "https://benriapp.com/en/#network-tools",
+    "category": "devops-self-hosted",
+    "description": "Windows utility for administrators to inventory devices on a local network they manage.",
+    "license": "MIT",
+    "added": "2026-12-27"
   }
 ]
