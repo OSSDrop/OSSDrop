@@ -5720,5 +5720,20 @@
     "description": "Free WordPress plugin that automatically sends submissions from six supported form builders directly to Telegram.",
     "license": "GPL-2.0-or-later",
     "added": "2026-12-25"
+  },
+  {
+    "name": "QuoteRowCheck",
+    "repo": "haoxuantang500-boop/QuoteRowCheck",
+    "homepage": "https://haoxuantang500-boop.github.io/QuoteRowCheck/",
+    "category": "finance-business",
+    "description": "A local tool for buyers to catch errors on individual lines of supplier quotes even when the subtotal is correct.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/haoxuantang500-boop/QuoteRowCheck/blob/main/START_HERE.md"
+      }
+    ],
+    "added": "2026-12-26"
   }
 ]
