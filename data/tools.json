@@ -5450,5 +5450,14 @@
       }
     ],
     "added": "2026-12-23"
+  },
+  {
+    "name": "grok-builders-kit",
+    "repo": "lsszz2100/grok-builders-kit",
+    "homepage": "https://github.com/lsszz2100/grok-builders-kit",
+    "category": "developer-tools-cli",
+    "description": "Zero-dependency Python CLI, library and MCP server for the Grok API with streaming, structured JSON and batch runs.",
+    "license": "MIT",
+    "added": "2026-12-25"
   }
 ]
