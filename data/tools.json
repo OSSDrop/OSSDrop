@@ -5570,5 +5570,20 @@
     "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "Plex AI",
+    "repo": "pnetcloud/plex-ai",
+    "homepage": "https://pnet.cloud/projects/plex-ai",
+    "category": "ai-coding-agents",
+    "description": "Coordinate coding subagents in Codex, Claude Code and Antigravity with a model profile for each role.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/pnetcloud/plex-ai/blob/main/docs/README.md"
+      }
+    ],
+    "added": "2026-12-27"
   }
 ]
