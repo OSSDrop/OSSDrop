@@ -5435,5 +5435,14 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "Transferrin",
+    "repo": "Michalogene/transferrin",
+    "homepage": "https://github.com/Michalogene/transferrin",
+    "category": "developer-tools-cli",
+    "description": "Generate typed Blood bindings and Rust shims for supported Rust crate APIs.",
+    "license": "MIT OR Apache-2.0",
+    "added": "2026-12-27"
   }
 ]
