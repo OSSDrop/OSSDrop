@@ -5570,5 +5570,20 @@
     "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "PactLock",
+    "repo": "Sloan-Yang/PactLock",
+    "homepage": "https://sloan-yang.com/application/PactLock-EN",
+    "category": "productivity",
+    "description": "Block games or distracting apps on Windows, macOS or Android and ask a trusted friend to approve unlocking them.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Sloan-Yang/PactLock/blob/main/README.en.md"
+      }
+    ],
+    "added": "2026-12-28"
   }
 ]
