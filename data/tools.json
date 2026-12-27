@@ -5669,5 +5669,14 @@
     "description": "Student study planner and spaced-repetition flashcard app with AWS deployment architecture.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "Checkrift",
+    "repo": "AeroCrafter/Checkrift",
+    "homepage": "https://aerocrafter.github.io/Checkrift/",
+    "category": "devops-self-hosted",
+    "description": "Compare two GitHub Actions runs locally to see which failures are new and which jobs skipped a test step.",
+    "license": "MIT",
+    "added": "2026-12-27"
   }
 ]
