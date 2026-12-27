@@ -5435,5 +5435,6 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
-  }
+  },
+{"name": "StudyCloud Assistant", "repo": "ebrahim-ch1334/studycloud-assistant", "homepage": "https://github.com/ebrahim-ch1334/studycloud-assistant", "category": "science-education", "description": "Student study planner and spaced-repetition flashcard app with AWS deployment architecture.", "license": "MIT", "added": "2026-12-27"}
 ]
