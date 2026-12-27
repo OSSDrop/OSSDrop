@@ -5570,5 +5570,14 @@
     "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "FileCat",
+    "repo": "benny-cz/FileCat",
+    "homepage": "https://www.filecat.eu/",
+    "category": "files-sync",
+    "description": "Open-source multi-panel file manager with tabs and built-in file previews for Windows, Linux and macOS.",
+    "license": "MIT",
+    "added": "2026-12-27"
   }
 ]
