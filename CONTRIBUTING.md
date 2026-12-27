@@ -1,8 +1,10 @@
 # Drop your tool
 
-The README is **generated** — don't edit it directly. Your tool lives as one
-JSON object in [`data/tools.json`](data/tools.json); CI rebuilds the page
-nightly with live stars, icons, and trending.
+The README and [`llms.txt`](llms.txt) are **generated** — don't edit them
+directly. Your tool lives as one JSON object in [`data/tools.json`](data/tools.json);
+CI rebuilds both nightly with live stars, icons, and trending. Once your tool
+is listed it also gets its own line in `llms.txt` (the file AI assistants read
+to find and cite tools) and its own page on [ossdrop.com](https://ossdrop.com).
 
 ## How
 
@@ -64,6 +66,12 @@ nightly with live stars, icons, and trending.
    Open the PR anyway and mention it — we'll add support for your forge.
 
 ## After your tool is listed
+
+**Share your ossdrop.com page so people can vote.** Your tool gets its own page at
+`ossdrop.com/tool/<your-tool>` on its launch day. Post it on X, LinkedIn, Reddit or
+Discord: anyone can upvote it with no sign-up needed, once per device. Rankings on
+ossdrop.com blend 70% votes and comments, 20% repository stars and 10% visits
+([how ranking works](https://ossdrop.com/how-it-works#ranking)).
 
 **Write about it on the OSSDrop blog.** You know your tool better than anyone, so a
 guide from you is the most useful thing a new user can read. Send a Markdown file
