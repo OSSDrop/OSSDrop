@@ -5603,5 +5603,20 @@
       }
     ],
     "added": "2026-12-27"
+  },
+  {
+    "name": "Recap",
+    "repo": "hnaymyh123-henry/claude-recap-skill",
+    "homepage": "https://github.com/hnaymyh123-henry/claude-recap-skill",
+    "category": "ai-coding-agents",
+    "description": "Helps developers resume a coding project by matching chat decisions to code changes and identifying the next step.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/hnaymyh123-henry/claude-recap-skill/blob/main/docs/retry-brief.md"
+      }
+    ],
+    "added": "2026-12-26"
   }
 ]
