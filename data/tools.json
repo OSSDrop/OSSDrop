@@ -5627,5 +5627,14 @@
     "description": "Merge LRC and SRT tracks with matching start times into bilingual subtitles in the browser for video editors.",
     "license": "MIT",
     "added": "2026-12-26"
+  },
+  {
+    "name": "VPN Leak Guard",
+    "repo": "ricco020/vpn-leak-guard",
+    "homepage": "https://chromewebstore.google.com/detail/dlpikagegmmcphbaalmcedldgpnononn",
+    "category": "security-privacy",
+    "description": "Chrome extension for VPN users that tests WebRTC, DNS and IP leaks and blocks WebRTC leaks in one click.",
+    "license": "MIT",
+    "added": "2026-12-26"
   }
 ]
