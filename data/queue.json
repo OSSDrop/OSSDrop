@@ -361,5 +361,14 @@
     "description": "Windows utility for users to see which applications connect to addresses on public threat lists.",
     "license": "MIT",
     "publishOn": "2026-12-29"
+  },
+  {
+    "name": "Kunavo Cost for OpenCode",
+    "repo": "cooldk/opencode-kunavo-cost",
+    "homepage": "https://github.com/cooldk/opencode-kunavo-cost",
+    "category": "developer-tools-cli",
+    "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
+    "license": "MIT",
+    "publishOn": "2026-12-27"
   }
 ]
