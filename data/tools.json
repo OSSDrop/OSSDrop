@@ -5116,6 +5116,21 @@
     "added": "2026-12-21"
   },
   {
+    "name": "TidyStage",
+    "repo": "scweos/TidyStage",
+    "homepage": "https://scweos.github.io/TidyStage/",
+    "category": "files-sync",
+    "description": "A local file manager that lets you choose which duplicate files to keep and undo a whole batch of moves.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/scweos/TidyStage/blob/main/docs/engineering.md"
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
     "name": "A7s Builder",
     "repo": "A7s-AI/a7s-builder",
     "homepage": "https://builder.a7s.ai/",
