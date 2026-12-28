@@ -5570,5 +5570,14 @@
     "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "cats&dogs",
+    "repo": "hulutu1987/cats-and-dogs",
+    "homepage": "https://github.com/hulutu1987/cats-and-dogs",
+    "category": "communication-social",
+    "description": "A fully open-source public social platform inspired by X and Weibo that supports AI tools but prohibits AI-generated content.",
+    "license": "MIT",
+    "added": "2026-12-28"
   }
 ]
