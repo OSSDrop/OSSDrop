@@ -5570,5 +5570,14 @@
     "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "Archive Labs",
+    "repo": "limburatorul/archive-labs",
+    "homepage": "https://protagonistlabs.app/archivelabs/?utm_source=ossdrop&utm_medium=listing&utm_campaign=growth-2026-12",
+    "category": "files-sync",
+    "description": "Archive manager for Windows, built on 7-Zip: opens 7z, ZIP, RAR, TAR and ISO, makes 7z, ZIP and TAR, and adds a menu to Explorer.",
+    "license": "MIT",
+    "added": "2026-12-28"
   }
 ]
