@@ -5570,5 +5570,14 @@
     "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "Agent Check Lite",
+    "repo": "Alvin59567/agent-check-lite",
+    "homepage": "https://aivin-agent-check.curvedhydrangea8.chatgpt.site/duplicate-receipt.html",
+    "category": "developer-tools-cli",
+    "description": "Python CLI for AI developers to catch repeated, missing or reordered tool calls in recorded agent runs before merging.",
+    "license": "MIT",
+    "added": "2026-12-28"
   }
 ]
