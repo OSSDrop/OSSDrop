@@ -5570,5 +5570,20 @@
     "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "SyncGuard",
+    "repo": "chidori31/SyncGuard",
+    "homepage": "https://github.com/chidori31/SyncGuard",
+    "category": "finance-business",
+    "description": "Helps integration teams match won Bitrix24 deals to orders in 1C and flag missing orders or mismatched amounts.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/chidori31/SyncGuard/blob/main/docs/INTEGRATION_CONTRACTS.md"
+      }
+    ],
+    "added": "2026-12-28"
   }
 ]
