@@ -5570,5 +5570,14 @@
     "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "skillmd-lint",
+    "repo": "Mine-FNL/skillmd-lint",
+    "homepage": "https://github.com/Mine-FNL/skillmd-lint",
+    "category": "developer-tools-cli",
+    "description": "Lints SKILL.md files against the open spec so agent-skill authors catch errors before they ship.",
+    "license": "MIT",
+    "added": "2026-12-28"
   }
 ]
