@@ -5954,5 +5954,20 @@
       }
     ],
     "added": "2026-12-28"
+  },
+  {
+    "name": "Shipkeep",
+    "repo": "shipkeepdev/shipkeep",
+    "homepage": "https://shipkeep.dev",
+    "category": "devops-self-hosted",
+    "description": "Deploy Docker apps from GitHub to your own servers with automatic HTTPS and outbound agents.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.shipkeep.dev"
+      }
+    ],
+    "added": "2026-12-29"
   }
 ]
