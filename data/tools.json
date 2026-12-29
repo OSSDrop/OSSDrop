@@ -5831,5 +5831,20 @@
     "description": "Open-source multi-panel file manager with tabs and built-in file previews for Windows, Linux and macOS.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "Runbend",
+    "repo": "chidori31/runbend",
+    "homepage": "https://chidori31.github.io/runbend/",
+    "category": "devops-self-hosted",
+    "description": "Replay GitHub Actions runs to see which faster jobs would shorten CI and plan the smallest total time cut for a deadline.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/chidori31/runbend/blob/main/docs/cli.md"
+      }
+    ],
+    "added": "2026-12-27"
   }
 ]
