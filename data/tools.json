@@ -5570,5 +5570,14 @@
     "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "Amazon Media agent skill",
+    "repo": "ecom-crawl/amzdownloader-agent-skills",
+    "homepage": "https://github.com/ecom-crawl/amzdownloader-agent-skills",
+    "category": "ai-coding-agents",
+    "description": "Agent skill with a Python fallback for retrieving Amazon product images and videos via the AMZ Downloader API.",
+    "license": "MIT",
+    "added": "2026-12-28"
   }
 ]
