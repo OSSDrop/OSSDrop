@@ -6035,5 +6035,14 @@
     "description": "A Garmin Connect IQ watch face that draws a time-driven Lissajous curve above a seven-segment clock.",
     "license": "MIT",
     "added": "2026-12-29"
+  },
+  {
+    "name": "GSX",
+    "repo": "meritt/gsx.rs",
+    "homepage": "https://github.com/meritt/gsx.rs",
+    "category": "developer-tools-cli",
+    "description": "Formats Markdown-style content for Telegram Bot API HTML, Discord and other publishing targets, with transformation diagnostics.",
+    "license": "MIT",
+    "added": "2026-12-29"
   }
 ]
