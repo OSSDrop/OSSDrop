@@ -5900,5 +5900,14 @@
       }
     ],
     "added": "2026-12-27"
+  },
+  {
+    "name": "neckrez-cli",
+    "repo": "Sauberr/neckrez-cli",
+    "homepage": "https://neckrez.tech",
+    "category": "developer-tools-cli",
+    "description": "Terminal client to rent, reboot and delete cloud servers on Neckrez, a paid host. One Python file, no dependencies.",
+    "license": "MIT",
+    "added": "2026-12-27"
   }
 ]
