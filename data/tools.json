@@ -6083,5 +6083,20 @@
       }
     ],
     "added": "2026-12-27"
+  },
+  {
+    "name": "UseAITools LLMs.txt & GEO Auditor",
+    "repo": "xiaomo945/ai-seo-llms-txt-geo-auditor",
+    "homepage": "https://useaitools.me/audit/",
+    "category": "web-apis",
+    "description": "Open-source CLI auditor checking /llms.txt structure, Markdown content negotiation, JSON-LD @graph, and AI crawler robots.txt rules.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://xiaomo945.github.io/ai-seo-llms-txt-geo-auditor/"
+      }
+    ],
+    "added": "2026-12-29"
   }
 ]
