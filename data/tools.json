@@ -5909,5 +5909,20 @@
     "description": "Terminal client to rent, reboot and delete cloud servers on Neckrez, a paid host. One Python file, no dependencies.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "MicDrop",
+    "repo": "maskarauder/MicDrop",
+    "homepage": "https://maskarauder.com/micdrop/",
+    "category": "creator-media",
+    "description": "Share Windows 11 audio with up to four iPhones or Android phones over Wi-Fi, each with its own volume control.",
+    "license": "MPL-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/maskarauder/MicDrop/blob/main/docs/SHARE_PC_AUDIO.md"
+      }
+    ],
+    "added": "2026-12-27"
   }
 ]
