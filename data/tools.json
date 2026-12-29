@@ -5570,5 +5570,20 @@
     "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "TabRetake",
+    "repo": "gnawbit/tabretake",
+    "homepage": "https://gnawbit.github.io/tabretake/",
+    "category": "developer-tools-cli",
+    "description": "A local CLI for web developers to replay saved browser steps and update README GIFs and demo videos after UI changes.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/gnawbit/tabretake/blob/main/docs/guide.md"
+      }
+    ],
+    "added": "2026-12-30"
   }
 ]
