@@ -5870,5 +5870,20 @@
     "description": "An e-paper watch face for Watchy with C++ source, build instructions and offline time setting on Watchy V3.",
     "license": "GPL-3.0",
     "added": "2026-12-29"
+  },
+  {
+    "name": "AISIX",
+    "repo": "api7/aisix",
+    "homepage": "https://api7.ai/ai-gateway",
+    "category": "ai-coding-agents",
+    "description": "Self-hosted Rust gateway that routes model calls from AI applications and agents with token limits and failover.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.api7.ai/ai-gateway/getting-started/aisix-oss"
+      }
+    ],
+    "added": "2026-12-29"
   }
 ]
