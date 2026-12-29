@@ -5570,5 +5570,20 @@
     "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "Biribi Contracts",
+    "repo": "BiribiNet/contracts",
+    "homepage": "https://biribi.net",
+    "category": "creator-media",
+    "description": "Solidity contracts for real-money roulette on Arbitrum One with USDC, DAI and BRB markets, for developers studying onchain draws.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://biribi.net/infrastructure"
+      }
+    ],
+    "added": "2026-12-28"
   }
 ]
