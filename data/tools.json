@@ -5939,5 +5939,20 @@
       }
     ],
     "added": "2026-12-28"
+  },
+  {
+    "name": "News on Air",
+    "repo": "hulutu1987/News-on-Air",
+    "homepage": "https://github.com/hulutu1987/News-on-Air",
+    "category": "creator-media",
+    "description": "An iOS and Android app for readers who want to compare how news outlets cover the same story across languages.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/hulutu1987/News-on-Air/blob/main/Service/SELF_HOSTING.md"
+      }
+    ],
+    "added": "2026-12-28"
   }
 ]
