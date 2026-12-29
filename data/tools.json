@@ -6026,5 +6026,14 @@
     "description": "Python CLI for AI developers to catch repeated, missing or reordered tool calls in recorded agent runs before merging.",
     "license": "MIT",
     "added": "2026-12-28"
+  },
+  {
+    "name": "Phosphore for Garmin",
+    "repo": "Norulab/phosphore-connect-iq",
+    "homepage": "https://norulab.com/garmin-watch-faces/phosphore/",
+    "category": "automation-iot",
+    "description": "A Garmin Connect IQ watch face that draws a time-driven Lissajous curve above a seven-segment clock.",
+    "license": "MIT",
+    "added": "2026-12-29"
   }
 ]
