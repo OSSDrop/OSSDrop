@@ -5885,5 +5885,20 @@
       }
     ],
     "added": "2026-12-29"
+  },
+  {
+    "name": "Proven",
+    "repo": "proven-api/Proven",
+    "homepage": "https://provenapi.org",
+    "category": "web-apis",
+    "description": "Experimental Rattle API framework where coding agents write handlers and prove they meet the contracts you review.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.provenapi.org/examples/voting#last-vote"
+      }
+    ],
+    "added": "2026-12-27"
   }
 ]
