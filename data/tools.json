@@ -5572,6 +5572,519 @@
     "added": "2026-12-27"
   },
   {
+    "name": "barohae",
+    "repo": "lsszz2100/barohae",
+    "homepage": "https://github.com/lsszz2100/barohae",
+    "category": "automation-iot",
+    "description": "Windows desktop widget that clicks, types and fills forms by voice or chat, using your own Claude, GPT or Gemini account.",
+    "license": "MIT",
+    "added": "2026-12-28"
+  },
+  {
+    "name": "nocthost-go",
+    "repo": "DanielChernov7/nocthost-go",
+    "homepage": "https://nocthost.com/docs/api",
+    "category": "developer-tools-cli",
+    "description": "Go client for developers managing NoctHost Cloud servers through its REST API.",
+    "license": "MIT",
+    "added": "2026-12-28"
+  },
+  {
+    "name": "AI Slopsquat & MCP Guard",
+    "repo": "xiaomo945/ai-slopsquat-mcp-guard",
+    "homepage": "https://tryouraitools.com/tools/vibecheck-rls-claude-audit/",
+    "category": "security-privacy",
+    "description": "IDE extension and GitHub Action for developers to detect AI-hallucinated packages, unpinned MCP servers, and hardcoded secrets.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://xiaomo945.github.io/ai-slopsquat-mcp-guard/"
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "name": "Superstorm PSD",
+    "repo": "huanghe0932-rgb/superstorm-psd",
+    "homepage": "https://huanghe0932-rgb.github.io/superstorm-psd/",
+    "category": "creator-media",
+    "description": "Generate layered PSDs with editable text from one JSON template for designers making multiple versions of a poster.",
+    "license": "MIT",
+    "added": "2026-12-28"
+  },
+  {
+    "name": "StreamKit",
+    "repo": "saftman/streamkit",
+    "homepage": "https://saftman.github.io/streamkit/",
+    "category": "creator-media",
+    "description": "Local dashboard and setup helper for OBS and MediaMTX relays, with RTMP/SRT ingest and offline HTML overlays.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/saftman/streamkit/blob/main/docs/guides/first-stream.md"
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "name": "Recap",
+    "repo": "hnaymyh123-henry/claude-recap-skill",
+    "homepage": "https://github.com/hnaymyh123-henry/claude-recap-skill",
+    "category": "ai-coding-agents",
+    "description": "Helps developers resume a coding project by matching chat decisions to code changes and identifying the next step.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/hnaymyh123-henry/claude-recap-skill/blob/main/docs/retry-brief.md"
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "name": "Superstorm Subtitle",
+    "repo": "huanghe0932-rgb/superstorm-subtitle",
+    "homepage": "https://huanghe0932-rgb.github.io/superstorm-subtitle/",
+    "category": "creator-media",
+    "description": "Merge LRC and SRT tracks with matching start times into bilingual subtitles in the browser for video editors.",
+    "license": "MIT",
+    "added": "2026-12-29"
+  },
+  {
+    "name": "VPN Leak Guard",
+    "repo": "ricco020/vpn-leak-guard",
+    "homepage": "https://chromewebstore.google.com/detail/dlpikagegmmcphbaalmcedldgpnononn",
+    "category": "security-privacy",
+    "description": "Chrome extension for VPN users that tests WebRTC, DNS and IP leaks and blocks WebRTC leaks in one click.",
+    "license": "MIT",
+    "added": "2026-12-29"
+  },
+  {
+    "name": "DotsHarbor",
+    "repo": "molimao/DotsHarbor",
+    "homepage": "https://github.com/molimao/DotsHarbor",
+    "category": "productivity",
+    "description": "A local workbench prototype inspired by ChatGPT Dots, for separate AI-agent task chats and schedules using synthetic demo data.",
+    "license": "MIT",
+    "added": "2026-12-29"
+  },
+  {
+    "name": "Blind Fate",
+    "repo": "Evilpeach1/Blind-Fate",
+    "homepage": "https://github.com/Evilpeach1/Blind-Fate",
+    "category": "developer-tools-cli",
+    "description": "Blind Fate helps people maintain Python apps they built with AI by letting a new agent add plugins and check past results.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Evilpeach1/Blind-Fate/blob/main/README.md"
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "name": "Checkrift",
+    "repo": "AeroCrafter/Checkrift",
+    "homepage": "https://aerocrafter.github.io/Checkrift/",
+    "category": "devops-self-hosted",
+    "description": "Compare two GitHub Actions runs locally to see which failures are new and which jobs skipped a test step.",
+    "license": "MIT",
+    "added": "2026-12-29"
+  },
+  {
+    "name": "Net Labs Home",
+    "repo": "limburatorul/netlabs-home",
+    "homepage": "https://protagonistlabs.app/netlabs-home/",
+    "category": "devops-self-hosted",
+    "description": "Self-hosted DNS filter for a home network: blocks ads, trackers and chosen services, with profiles and hours for each device.",
+    "license": "GPL-3.0",
+    "added": "2026-12-28"
+  },
+  {
+    "name": "FormCourier Form Submissions for Telegram",
+    "repo": "Denslav/Formcourier-submissions-for-telegram",
+    "homepage": "https://formcourier.site/formcourier-form-submissions-for-telegram/",
+    "category": "automation-iot",
+    "description": "Free WordPress plugin that automatically sends submissions from six supported form builders directly to Telegram.",
+    "license": "GPL-2.0-or-later",
+    "added": "2026-12-28"
+  },
+  {
+    "name": "QuoteRowCheck",
+    "repo": "haoxuantang500-boop/QuoteRowCheck",
+    "homepage": "https://haoxuantang500-boop.github.io/QuoteRowCheck/",
+    "category": "finance-business",
+    "description": "A local tool for buyers to catch errors on individual lines of supplier quotes even when the subtotal is correct.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/haoxuantang500-boop/QuoteRowCheck/blob/main/START_HERE.md"
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "name": "Meat Map",
+    "repo": "insearcher/meatmap",
+    "homepage": "https://insearcher.github.io/meatmap-history/",
+    "category": "notes-knowledge",
+    "description": "Developers can turn linked Markdown into an offline HTML map and trace a decision back to the reports behind it.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/insearcher/meatmap/blob/main/docs/agent-guide.md"
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "name": "MijaScope",
+    "repo": "XJOC/mijhar",
+    "homepage": "https://mijascope.pages.dev/",
+    "category": "data-databases",
+    "description": "Teams can run SQL dashboards on their own server with one Rust binary and drill into the rows behind a chart.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/XJOC/mijhar/blob/main/docs/deploy/install.md"
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "name": "Prism",
+    "repo": "ThamaraiselvanS2005/prism",
+    "homepage": "https://thamaraiselvans2005.github.io/prism/",
+    "category": "developer-tools-cli",
+    "description": "A local checker for developers who need to catch missing translation keys and dropped placeholders before release.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/ThamaraiselvanS2005/prism/blob/main/docs/TRANSLATION-CI.md"
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "name": "Network Tools",
+    "repo": "benriappcom-spec/network-tools",
+    "homepage": "https://benriapp.com/en/#network-tools",
+    "category": "devops-self-hosted",
+    "description": "Windows utility for administrators to inventory devices on a local network they manage.",
+    "license": "MIT",
+    "added": "2026-12-28"
+  },
+  {
+    "name": "Network Watch",
+    "repo": "benriappcom-spec/network-watch",
+    "homepage": "https://benriapp.com/en/#network-watch",
+    "category": "security-privacy",
+    "description": "Windows utility for users to see which applications connect to addresses on public threat lists.",
+    "license": "MIT",
+    "added": "2026-12-29"
+  },
+  {
+    "name": "Riffle",
+    "repo": "dorukyksl/riffle",
+    "homepage": "https://appriffle.com",
+    "category": "productivity",
+    "description": "Window switcher for Mac users with many windows: live previews of every desktop and search that tolerates typos.",
+    "license": "GPL-3.0",
+    "added": "2026-12-27"
+  },
+  {
+    "name": "BloodGit",
+    "repo": "Michalogene/bloodgit",
+    "homepage": "https://github.com/Michalogene/bloodgit",
+    "category": "developer-tools-cli",
+    "description": "Lightweight native Git client for Windows with a GUI, CLI and local MCP server.",
+    "license": "MIT",
+    "added": "2026-12-27"
+  },
+  {
+    "name": "Plex AI",
+    "repo": "pnetcloud/plex-ai",
+    "homepage": "https://pnet.cloud/projects/plex-ai",
+    "category": "ai-coding-agents",
+    "description": "Coordinate coding subagents in Codex, Claude Code and Antigravity with a model profile for each role.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/pnetcloud/plex-ai/blob/main/docs/README.md"
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "name": "FileCat",
+    "repo": "benny-cz/FileCat",
+    "homepage": "https://www.filecat.eu/",
+    "category": "files-sync",
+    "description": "Open-source multi-panel file manager with tabs and built-in file previews for Windows, Linux and macOS.",
+    "license": "MIT",
+    "added": "2026-12-27"
+  },
+  {
+    "name": "Runbend",
+    "repo": "chidori31/runbend",
+    "homepage": "https://chidori31.github.io/runbend/",
+    "category": "devops-self-hosted",
+    "description": "Replay GitHub Actions runs to see which faster jobs would shorten CI and plan the smallest total time cut for a deadline.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/chidori31/runbend/blob/main/docs/cli.md"
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "name": "Agenterm",
+    "repo": "Heming9/agenterm",
+    "homepage": "https://agenterm.net",
+    "category": "ai-coding-agents",
+    "description": "MCP server that lets developers use their AI agent to check logs in a remote terminal after the other person approves access.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Heming9/agenterm/blob/main/docs/usage.md"
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "name": "Papier for Watchy",
+    "repo": "Norulab/watchy-papier",
+    "homepage": "https://norulab.com/en/watch-faces/#papier-watchy-v3",
+    "category": "automation-iot",
+    "description": "An e-paper watch face for Watchy with C++ source, build instructions and offline time setting on Watchy V3.",
+    "license": "GPL-3.0",
+    "added": "2026-12-29"
+  },
+  {
+    "name": "AISIX",
+    "repo": "api7/aisix",
+    "homepage": "https://api7.ai/ai-gateway",
+    "category": "ai-coding-agents",
+    "description": "Self-hosted Rust gateway that routes model calls from AI applications and agents with token limits and failover.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.api7.ai/ai-gateway/getting-started/aisix-oss"
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "name": "Proven",
+    "repo": "proven-api/Proven",
+    "homepage": "https://provenapi.org",
+    "category": "web-apis",
+    "description": "Experimental Rattle API framework where coding agents write handlers and prove they meet the contracts you review.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.provenapi.org/examples/voting#last-vote"
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "name": "neckrez-cli",
+    "repo": "Sauberr/neckrez-cli",
+    "homepage": "https://neckrez.tech",
+    "category": "developer-tools-cli",
+    "description": "Terminal client to rent, reboot and delete cloud servers on Neckrez, a paid host. One Python file, no dependencies.",
+    "license": "MIT",
+    "added": "2026-12-27"
+  },
+  {
+    "name": "MicDrop",
+    "repo": "maskarauder/MicDrop",
+    "homepage": "https://maskarauder.com/micdrop/",
+    "category": "creator-media",
+    "description": "Share Windows 11 audio with up to four iPhones or Android phones over Wi-Fi, each with its own volume control.",
+    "license": "MPL-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/maskarauder/MicDrop/blob/main/docs/SHARE_PC_AUDIO.md"
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "name": "WinHarbor",
+    "repo": "AtsukiMC/WinHarbor",
+    "homepage": "https://winharbor.hikariserver.com/en",
+    "category": "productivity",
+    "description": "Open Linux files in different Windows apps from a single desktop shortcut using Wine.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/AtsukiMC/WinHarbor/blob/main/docs/QUICKSTART.en.md"
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "name": "News on Air",
+    "repo": "hulutu1987/News-on-Air",
+    "homepage": "https://github.com/hulutu1987/News-on-Air",
+    "category": "creator-media",
+    "description": "An iOS and Android app for readers who want to compare how news outlets cover the same story across languages.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/hulutu1987/News-on-Air/blob/main/Service/SELF_HOSTING.md"
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "name": "Shipkeep",
+    "repo": "shipkeepdev/shipkeep",
+    "homepage": "https://shipkeep.dev",
+    "category": "devops-self-hosted",
+    "description": "Deploy Docker apps from GitHub to your own servers with automatic HTTPS and outbound agents.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.shipkeep.dev"
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "name": "Transferrin",
+    "repo": "Michalogene/transferrin",
+    "homepage": "https://github.com/Michalogene/transferrin",
+    "category": "developer-tools-cli",
+    "description": "Generate typed Blood bindings and Rust shims for supported Rust crate APIs.",
+    "license": "MIT OR Apache-2.0",
+    "added": "2026-12-27"
+  },
+  {
+    "name": "PactLock",
+    "repo": "Sloan-Yang/PactLock",
+    "homepage": "https://sloan-yang.com/application/PactLock-EN",
+    "category": "productivity",
+    "description": "Block games or distracting apps on Windows, macOS or Android and ask a trusted friend to approve unlocking them.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Sloan-Yang/PactLock/blob/main/README.en.md"
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "name": "SyncGuard",
+    "repo": "chidori31/SyncGuard",
+    "homepage": "https://github.com/chidori31/SyncGuard",
+    "category": "finance-business",
+    "description": "Helps integration teams match won Bitrix24 deals to orders in 1C and flag missing orders or mismatched amounts.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/chidori31/SyncGuard/blob/main/docs/INTEGRATION_CONTRACTS.md"
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "name": "Archive Labs",
+    "repo": "limburatorul/archive-labs",
+    "homepage": "https://protagonistlabs.app/archivelabs/",
+    "category": "files-sync",
+    "description": "Archive manager for Windows, built on 7-Zip: opens 7z, ZIP, RAR, TAR and ISO, makes 7z, ZIP and TAR, and adds a menu to Explorer.",
+    "license": "MIT",
+    "added": "2026-12-28"
+  },
+  {
+    "name": "Agent Check Lite",
+    "repo": "Alvin59567/agent-check-lite",
+    "homepage": "https://aivin-agent-check.curvedhydrangea8.chatgpt.site/duplicate-receipt.html",
+    "category": "developer-tools-cli",
+    "description": "Python CLI for AI developers to catch repeated, missing or reordered tool calls in recorded agent runs before merging.",
+    "license": "MIT",
+    "added": "2026-12-28"
+  },
+  {
+    "name": "Phosphore for Garmin",
+    "repo": "Norulab/phosphore-connect-iq",
+    "homepage": "https://norulab.com/garmin-watch-faces/phosphore/",
+    "category": "automation-iot",
+    "description": "A Garmin Connect IQ watch face that draws a time-driven Lissajous curve above a seven-segment clock.",
+    "license": "MIT",
+    "added": "2026-12-29"
+  },
+  {
+    "name": "GSX",
+    "repo": "meritt/gsx.rs",
+    "homepage": "https://github.com/meritt/gsx.rs",
+    "category": "developer-tools-cli",
+    "description": "Formats Markdown-style content for Telegram Bot API HTML, Discord and other publishing targets, with transformation diagnostics.",
+    "license": "MIT",
+    "added": "2026-12-29"
+  },
+  {
+    "name": "AkiTTY",
+    "repo": "defai-digital/akitty",
+    "homepage": "https://akitty.automatosx.com/",
+    "category": "developer-tools-cli",
+    "description": "An Apple Silicon Mac terminal that lets developers detach a local or Linux SSH workspace and reattach to the same running shell.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/defai-digital/akitty/blob/main/docs/USER_GUIDE.md"
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "name": "BloodKit",
+    "repo": "z99wE/BloodKit",
+    "homepage": "https://www.npmjs.com/package/@viktosou/bloodkit",
+    "category": "developer-tools-cli",
+    "description": "Packages Blood-language code as WebAssembly npm modules with JS/TS bindings, ABI checks, Vite integration and CI release checks.",
+    "license": "MIT",
+    "added": "2026-12-29"
+  },
+  {
+    "name": "itwalks",
+    "repo": "abdumutalipabay0/itwalks",
+    "homepage": "https://abdumutalipabay0.github.io/itwalks/",
+    "category": "science-education",
+    "description": "3D-printable robot dog for makers with hobby servos: parts, picture guide and ESP32 program, with a walk found in simulation.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/abdumutalipabay0/itwalks/blob/main/dog/build.md"
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
     "name": "UseAITools LLMs.txt & GEO Auditor",
     "repo": "xiaomo945/ai-seo-llms-txt-geo-auditor",
     "homepage": "https://useaitools.me/audit/",
