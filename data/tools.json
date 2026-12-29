@@ -6128,5 +6128,20 @@
       }
     ],
     "added": "2026-12-29"
+  },
+  {
+    "name": "QingKuang",
+    "repo": "ScalarCore/QingKuang",
+    "homepage": "https://qingkuang.nerionx.com/en/",
+    "category": "creator-media",
+    "description": "A Windows screenshot tool that lets you pin a snip above other windows and check locally recognized text against the original.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/ScalarCore/QingKuang/blob/main/README.en.md#start-in-english"
+      }
+    ],
+    "added": "2026-12-29"
   }
 ]
