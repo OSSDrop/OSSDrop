@@ -5570,5 +5570,14 @@
     "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "Phosphore for Garmin",
+    "repo": "Norulab/phosphore-connect-iq",
+    "homepage": "https://norulab.com/garmin-watch-faces/phosphore/",
+    "category": "automation-iot",
+    "description": "A Garmin Connect IQ watch face that draws a time-driven Lissajous curve above a seven-segment clock.",
+    "license": "MIT",
+    "added": "2026-12-29"
   }
 ]
