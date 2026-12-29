@@ -5570,5 +5570,20 @@
     "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "AISIX",
+    "repo": "api7/aisix",
+    "homepage": "https://api7.ai/ai-gateway",
+    "category": "ai-coding-agents",
+    "description": "Self-hosted Rust gateway that routes model calls from AI applications and agents with token limits and failover.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.api7.ai/ai-gateway/getting-started/aisix-oss"
+      }
+    ],
+    "added": "2026-12-29"
   }
 ]
