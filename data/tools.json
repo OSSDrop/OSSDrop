@@ -6113,5 +6113,20 @@
       }
     ],
     "added": "2026-12-29"
+  },
+  {
+    "name": "RepoReady",
+    "repo": "ozgungul09/RepoReady",
+    "homepage": "https://ozgungul09.github.io/RepoReady/",
+    "category": "developer-tools-cli",
+    "description": "Helps maintainers spot README setup gaps and filename collisions in a browser or GitHub Actions pull request summary.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/ozgungul09/RepoReady#github-action"
+      }
+    ],
+    "added": "2026-12-29"
   }
 ]
