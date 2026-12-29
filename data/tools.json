@@ -5924,5 +5924,20 @@
       }
     ],
     "added": "2026-12-27"
+  },
+  {
+    "name": "WinHarbor",
+    "repo": "AtsukiMC/WinHarbor",
+    "homepage": "https://winharbor.hikariserver.com/en",
+    "category": "productivity",
+    "description": "Open Linux files in different Windows apps from a single desktop shortcut using Wine.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/AtsukiMC/WinHarbor/blob/main/docs/QUICKSTART.en.md"
+      }
+    ],
+    "added": "2026-12-28"
   }
 ]
