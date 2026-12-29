@@ -5570,5 +5570,14 @@
     "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "PeelCSS",
+    "repo": "Anthony-Pan/peelcss",
+    "homepage": "https://anthony-pan.github.io/peelcss/",
+    "category": "developer-tools-cli",
+    "description": "Helps frontend developers reduce HTML and CSS to a test case that fails at one viewport width and passes at another.",
+    "license": "MIT",
+    "added": "2026-12-29"
   }
 ]
