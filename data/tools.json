@@ -5789,5 +5789,14 @@
     "description": "Windows utility for users to see which applications connect to addresses on public threat lists.",
     "license": "MIT",
     "added": "2026-12-29"
+  },
+  {
+    "name": "Riffle",
+    "repo": "dorukyksl/riffle",
+    "homepage": "https://appriffle.com",
+    "category": "productivity",
+    "description": "Window switcher for Mac users with many windows: live previews of every desktop and search that tolerates typos.",
+    "license": "GPL-3.0",
+    "added": "2026-12-27"
   }
 ]
