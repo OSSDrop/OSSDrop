@@ -5798,5 +5798,14 @@
     "description": "Window switcher for Mac users with many windows: live previews of every desktop and search that tolerates typos.",
     "license": "GPL-3.0",
     "added": "2026-12-27"
+  },
+  {
+    "name": "BloodGit",
+    "repo": "Michalogene/bloodgit",
+    "homepage": "https://github.com/Michalogene/bloodgit",
+    "category": "developer-tools-cli",
+    "description": "Lightweight native Git client for Windows with a GUI, CLI and local MCP server.",
+    "license": "MIT",
+    "added": "2026-12-27"
   }
 ]
