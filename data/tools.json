@@ -5861,5 +5861,14 @@
       }
     ],
     "added": "2026-12-29"
+  },
+  {
+    "name": "Papier for Watchy",
+    "repo": "Norulab/watchy-papier",
+    "homepage": "https://norulab.com/en/watch-faces/#papier-watchy-v3",
+    "category": "automation-iot",
+    "description": "An e-paper watch face for Watchy with C++ source, build instructions and offline time setting on Watchy V3.",
+    "license": "GPL-3.0",
+    "added": "2026-12-29"
   }
 ]
