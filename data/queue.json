@@ -42,15 +42,6 @@
     "publishOn": "2026-12-28"
   },
   {
-    "name": "AI Study Companion",
-    "repo": "ebrahim-ch1334/ai-study-companion",
-    "homepage": "https://github.com/ebrahim-ch1334/ai-study-companion",
-    "category": "science-education",
-    "description": "Offline-first AI study companion for summaries, flashcards, quizzes, and study plans.",
-    "license": "MIT",
-    "publishOn": "2026-12-28"
-  },
-  {
     "name": "StreamKit",
     "repo": "saftman/streamkit",
     "homepage": "https://saftman.github.io/streamkit/",
@@ -120,15 +111,6 @@
         "url": "https://github.com/Evilpeach1/Blind-Fate/blob/main/README.md"
       }
     ],
-    "publishOn": "2026-12-29"
-  },
-  {
-    "name": "StudyCloud Assistant",
-    "repo": "ebrahim-ch1334/studycloud-assistant",
-    "homepage": "https://github.com/ebrahim-ch1334/studycloud-assistant",
-    "category": "science-education",
-    "description": "Student study planner and spaced-repetition flashcard app with AWS deployment architecture.",
-    "license": "MIT",
     "publishOn": "2026-12-29"
   },
   {
