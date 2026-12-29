@@ -6098,5 +6098,20 @@
       }
     ],
     "added": "2026-12-29"
+  },
+  {
+    "name": "Codex Decision Tree",
+    "repo": "1ring2rta/codex-decision-tree",
+    "homepage": "https://1ring2rta.github.io/codex-decision-tree/",
+    "category": "ai-coding-agents",
+    "description": "Review and edit the choices Codex CLI made in your session, then follow their dependencies to see which work needs revision.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/1ring2rta/codex-decision-tree/blob/main/docs/guide.md"
+      }
+    ],
+    "added": "2026-12-29"
   }
 ]
