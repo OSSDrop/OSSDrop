@@ -5789,5 +5789,20 @@
     "description": "Windows utility for users to see which applications connect to addresses on public threat lists.",
     "license": "MIT",
     "added": "2026-12-29"
+  },
+  {
+    "name": "SuperCI",
+    "repo": "supercorp-ai/superci",
+    "homepage": "https://superci.dev",
+    "category": "devops-self-hosted",
+    "description": "Routes GitHub Actions and GitLab CI jobs to the first available runner on your own machines or in your cloud accounts.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://superci.dev/docs/getting-started"
+      }
+    ],
+    "added": "2026-12-29"
   }
 ]
