@@ -5978,5 +5978,20 @@
     "description": "Generate typed Blood bindings and Rust shims for supported Rust crate APIs.",
     "license": "MIT OR Apache-2.0",
     "added": "2026-12-27"
+  },
+  {
+    "name": "PactLock",
+    "repo": "Sloan-Yang/PactLock",
+    "homepage": "https://sloan-yang.com/application/PactLock-EN",
+    "category": "productivity",
+    "description": "Block games or distracting apps on Windows, macOS or Android and ask a trusted friend to approve unlocking them.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Sloan-Yang/PactLock/blob/main/README.en.md"
+      }
+    ],
+    "added": "2026-12-28"
   }
 ]
