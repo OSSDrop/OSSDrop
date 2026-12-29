@@ -6017,5 +6017,14 @@
     "description": "Archive manager for Windows, built on 7-Zip: opens 7z, ZIP, RAR, TAR and ISO, makes 7z, ZIP and TAR, and adds a menu to Explorer.",
     "license": "MIT",
     "added": "2026-12-28"
+  },
+  {
+    "name": "Agent Check Lite",
+    "repo": "Alvin59567/agent-check-lite",
+    "homepage": "https://aivin-agent-check.curvedhydrangea8.chatgpt.site/duplicate-receipt.html",
+    "category": "developer-tools-cli",
+    "description": "Python CLI for AI developers to catch repeated, missing or reordered tool calls in recorded agent runs before merging.",
+    "license": "MIT",
+    "added": "2026-12-28"
   }
 ]
