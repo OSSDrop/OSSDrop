@@ -5570,5 +5570,20 @@
     "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "Agenterm",
+    "repo": "Heming9/agenterm",
+    "homepage": "https://agenterm.net",
+    "category": "ai-coding-agents",
+    "description": "MCP server that lets developers use their AI agent to check logs in a remote terminal after the other person approves access.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Heming9/agenterm/blob/main/docs/usage.md"
+      }
+    ],
+    "added": "2026-12-29"
   }
 ]
