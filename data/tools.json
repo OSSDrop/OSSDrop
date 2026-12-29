@@ -5969,5 +5969,14 @@
       }
     ],
     "added": "2026-12-29"
+  },
+  {
+    "name": "Transferrin",
+    "repo": "Michalogene/transferrin",
+    "homepage": "https://github.com/Michalogene/transferrin",
+    "category": "developer-tools-cli",
+    "description": "Generate typed Blood bindings and Rust shims for supported Rust crate APIs.",
+    "license": "MIT OR Apache-2.0",
+    "added": "2026-12-27"
   }
 ]
