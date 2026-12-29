@@ -5570,5 +5570,20 @@
     "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "AkiTTY",
+    "repo": "defai-digital/akitty",
+    "homepage": "https://akitty.automatosx.com/",
+    "category": "developer-tools-cli",
+    "description": "An Apple Silicon Mac terminal that lets developers detach a local or Linux SSH workspace and reattach to the same running shell.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/defai-digital/akitty/blob/main/docs/USER_GUIDE.md"
+      }
+    ],
+    "added": "2026-12-29"
   }
 ]
