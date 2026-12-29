@@ -5570,5 +5570,20 @@
     "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "FreeSeek",
+    "repo": "WikG1018/FreeSeekApp",
+    "homepage": "https://wikg1018.github.io/FreeSeekApp/en/",
+    "category": "ai-coding-agents",
+    "description": "Bring-your-own-key AI chat client for Android, Windows and web with conversation import and multi-character narration.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/WikG1018/FreeSeekApp/blob/master/docs/README.md"
+      }
+    ],
+    "added": "2026-12-29"
   }
 ]
