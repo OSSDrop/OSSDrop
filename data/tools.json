@@ -5570,5 +5570,14 @@
     "description": "OpenCode terminal plugin that reprices recorded steps with local rate cards to show long-context tier jumps and cache-read costs.",
     "license": "MIT",
     "added": "2026-12-27"
+  },
+  {
+    "name": "GSX",
+    "repo": "meritt/gsx.rs",
+    "homepage": "https://github.com/meritt/gsx.rs",
+    "category": "developer-tools-cli",
+    "description": "Formats Markdown-style content for Telegram Bot API HTML, Discord and other publishing targets, with transformation diagnostics.",
+    "license": "MIT",
+    "added": "2026-12-29"
   }
 ]
