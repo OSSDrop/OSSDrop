@@ -6044,5 +6044,20 @@
     "description": "Formats Markdown-style content for Telegram Bot API HTML, Discord and other publishing targets, with transformation diagnostics.",
     "license": "MIT",
     "added": "2026-12-29"
+  },
+  {
+    "name": "AkiTTY",
+    "repo": "defai-digital/akitty",
+    "homepage": "https://akitty.automatosx.com/",
+    "category": "developer-tools-cli",
+    "description": "An Apple Silicon Mac terminal that lets developers detach a local or Linux SSH workspace and reattach to the same running shell.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/defai-digital/akitty/blob/main/docs/USER_GUIDE.md"
+      }
+    ],
+    "added": "2026-12-29"
   }
 ]
