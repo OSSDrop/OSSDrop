@@ -6068,5 +6068,20 @@
     "description": "Packages Blood-language code as WebAssembly npm modules with JS/TS bindings, ABI checks, Vite integration and CI release checks.",
     "license": "MIT",
     "added": "2026-12-29"
+  },
+  {
+    "name": "itwalks",
+    "repo": "abdumutalipabay0/itwalks",
+    "homepage": "https://abdumutalipabay0.github.io/itwalks/",
+    "category": "science-education",
+    "description": "3D-printable robot dog for makers with hobby servos: parts, picture guide and ESP32 program, with a walk found in simulation.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/abdumutalipabay0/itwalks/blob/main/dog/build.md"
+      }
+    ],
+    "added": "2026-12-27"
   }
 ]
