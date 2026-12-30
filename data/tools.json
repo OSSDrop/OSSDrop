@@ -5795,7 +5795,7 @@
     "repo": "alibaba-damo-academy/yugoo-design",
     "homepage": "https://yugoo.org/",
     "category": "ai-coding-agents",
-    "description": "Interactive design system for developers to edit workflows and permissions with an AI agent before it writes code.",
+    "description": "An interactive design system that combines AI guidance with editable visual panels so you can shape what your agent creates.",
     "license": "Apache-2.0",
     "links": [
       {
