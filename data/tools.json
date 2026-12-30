@@ -1,5 +1,14 @@
 [
   {
+    "name": "Genora AI Toolkit",
+    "repo": "fergussonalex840-source/genora-ai-toolkit",
+    "homepage": "https://github.com/fergussonalex840-source/genora-ai-toolkit",
+    "category": "developer-tools-cli",
+    "description": "Offline Python CLI for validating prompts and detecting regressions in recorded LLM responses with deterministic checks.",
+    "license": "MIT",
+    "added": "2026-12-30"
+  },
+  {
     "name": "Aider",
     "repo": "Aider-AI/aider",
     "homepage": "https://aider.chat",
