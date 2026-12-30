@@ -5789,5 +5789,20 @@
     "description": "Windows utility for users to see which applications connect to addresses on public threat lists.",
     "license": "MIT",
     "added": "2026-12-29"
+  },
+  {
+    "name": "Traycer",
+    "repo": "traycerai/traycer",
+    "homepage": "https://traycer.ai",
+    "category": "ai-coding-agents",
+    "description": "Desktop app for developers to run and review multiple coding agents in parallel; clients open source (MIT); host and cloud backend closed.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.traycer.ai"
+      }
+    ],
+    "added": "2026-12-30"
   }
 ]
