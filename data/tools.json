@@ -5747,7 +5747,7 @@
     "repo": "XJOC/mijhar",
     "homepage": "https://mijascope.pages.dev/",
     "category": "data-databases",
-    "description": "Teams can run SQL dashboards on their own server with one Rust binary and drill into the rows behind a chart.",
+    "description": "Self-hosted dashboards for MySQL, MariaDB, PostgreSQL and SQLite in one small Rust binary; a light alternative to Metabase.",
     "license": "MIT",
     "links": [
       {
