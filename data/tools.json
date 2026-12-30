@@ -5789,5 +5789,14 @@
     "description": "Windows utility for users to see which applications connect to addresses on public threat lists.",
     "license": "MIT",
     "added": "2026-12-29"
+  },
+  {
+    "name": "Norulab Pebble Collection",
+    "repo": "Norulab/pebble-collection",
+    "homepage": "https://norulab.com/en/watch-faces/#atelier-pebble",
+    "category": "automation-iot",
+    "description": "Fifteen animated watch faces for Pebble owners, with C source code and ready-to-install PBW files.",
+    "license": "MIT",
+    "added": "2026-12-30"
   }
 ]
