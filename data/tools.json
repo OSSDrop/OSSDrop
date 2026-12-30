@@ -5789,5 +5789,14 @@
     "description": "Windows utility for users to see which applications connect to addresses on public threat lists.",
     "license": "MIT",
     "added": "2026-12-29"
+  },
+  {
+    "name": "NazoState",
+    "repo": "nazozero/nazo-state",
+    "homepage": "https://github.com/nazozero/nazo-state",
+    "category": "data-databases",
+    "description": "Rust key-value database for standalone RESP2/RESP3 services and embedded applications, with native WAL persistence.",
+    "license": "Apache-2.0",
+    "added": "2026-12-30"
   }
 ]
