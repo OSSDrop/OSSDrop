@@ -5789,5 +5789,20 @@
     "description": "Windows utility for users to see which applications connect to addresses on public threat lists.",
     "license": "MIT",
     "added": "2026-12-29"
+  },
+  {
+    "name": "skydive_worker",
+    "repo": "octer-ai/skydive_worker",
+    "homepage": "https://github.com/octer-ai/skydive_worker",
+    "category": "productivity",
+    "description": "Mac workspace for teams to track Feishu requests, schedule follow-ups and reuse lessons with Skydive.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/octer-ai/skydive_worker/blob/main/INSTALL.en.md"
+      }
+    ],
+    "added": "2026-12-30"
   }
 ]
