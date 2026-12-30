@@ -5789,5 +5789,20 @@
     "description": "Windows utility for users to see which applications connect to addresses on public threat lists.",
     "license": "MIT",
     "added": "2026-12-29"
+  },
+  {
+    "name": "Ordine",
+    "repo": "forge-town/ordine",
+    "homepage": "https://ordine.ai",
+    "category": "ai-coding-agents",
+    "description": "Developers can combine scripts and AI agents in reusable workflows with typed inputs and track each run.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.ordine.ai"
+      }
+    ],
+    "added": "2026-12-30"
   }
 ]
