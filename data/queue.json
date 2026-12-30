@@ -1,101 +1,5 @@
 [
   {
-    "name": "Riffle",
-    "repo": "dorukyksl/riffle",
-    "homepage": "https://appriffle.com",
-    "category": "productivity",
-    "description": "Window switcher for Mac users with many windows: live previews of every desktop and search that tolerates typos.",
-    "license": "GPL-3.0",
-    "publishOn": "2026-12-30"
-  },
-  {
-    "name": "BloodGit",
-    "repo": "Michalogene/bloodgit",
-    "homepage": "https://github.com/Michalogene/bloodgit",
-    "category": "developer-tools-cli",
-    "description": "Lightweight native Git client for Windows with a GUI, CLI and local MCP server.",
-    "license": "MIT",
-    "publishOn": "2026-12-30"
-  },
-  {
-    "name": "Plex AI",
-    "repo": "pnetcloud/plex-ai",
-    "homepage": "https://pnet.cloud/projects/plex-ai",
-    "category": "ai-coding-agents",
-    "description": "Coordinate coding subagents in Codex, Claude Code and Antigravity with a model profile for each role.",
-    "license": "MIT",
-    "links": [
-      {
-        "label": "docs",
-        "url": "https://github.com/pnetcloud/plex-ai/blob/main/docs/README.md"
-      }
-    ],
-    "publishOn": "2026-12-30"
-  },
-  {
-    "name": "FileCat",
-    "repo": "benny-cz/FileCat",
-    "homepage": "https://www.filecat.eu/",
-    "category": "files-sync",
-    "description": "Open-source multi-panel file manager with tabs and built-in file previews for Windows, Linux and macOS.",
-    "license": "MIT",
-    "publishOn": "2026-12-30"
-  },
-  {
-    "name": "Runbend",
-    "repo": "chidori31/runbend",
-    "homepage": "https://chidori31.github.io/runbend/",
-    "category": "devops-self-hosted",
-    "description": "Replay GitHub Actions runs to see which faster jobs would shorten CI and plan the smallest total time cut for a deadline.",
-    "license": "MIT",
-    "links": [
-      {
-        "label": "docs",
-        "url": "https://github.com/chidori31/runbend/blob/main/docs/cli.md"
-      }
-    ],
-    "publishOn": "2026-12-30"
-  },
-  {
-    "name": "Agenterm",
-    "repo": "Heming9/agenterm",
-    "homepage": "https://agenterm.net",
-    "category": "ai-coding-agents",
-    "description": "MCP server that lets developers use their AI agent to check logs in a remote terminal after the other person approves access.",
-    "license": "Apache-2.0",
-    "links": [
-      {
-        "label": "docs",
-        "url": "https://github.com/Heming9/agenterm/blob/main/docs/usage.md"
-      }
-    ],
-    "publishOn": "2026-12-30"
-  },
-  {
-    "name": "Papier for Watchy",
-    "repo": "Norulab/watchy-papier",
-    "homepage": "https://norulab.com/en/watch-faces/#papier-watchy-v3",
-    "category": "automation-iot",
-    "description": "An e-paper watch face for Watchy with C++ source, build instructions and offline time setting on Watchy V3.",
-    "license": "GPL-3.0",
-    "publishOn": "2026-12-30"
-  },
-  {
-    "name": "AISIX",
-    "repo": "api7/aisix",
-    "homepage": "https://api7.ai/ai-gateway",
-    "category": "ai-coding-agents",
-    "description": "Self-hosted Rust gateway that routes model calls from AI applications and agents with token limits and failover.",
-    "license": "Apache-2.0",
-    "links": [
-      {
-        "label": "docs",
-        "url": "https://docs.api7.ai/ai-gateway/getting-started/aisix-oss"
-      }
-    ],
-    "publishOn": "2026-12-30"
-  },
-  {
     "name": "Proven",
     "repo": "proven-api/Proven",
     "homepage": "https://provenapi.org",
@@ -108,7 +12,7 @@
         "url": "https://docs.provenapi.org/examples/voting#last-vote"
       }
     ],
-    "publishOn": "2026-12-30"
+    "publishOn": "2026-12-31"
   },
   {
     "name": "neckrez-cli",
@@ -117,7 +21,7 @@
     "category": "developer-tools-cli",
     "description": "Terminal client to rent, reboot and delete cloud servers on Neckrez, a paid host. One Python file, no dependencies.",
     "license": "MIT",
-    "publishOn": "2026-12-30"
+    "publishOn": "2026-12-31"
   },
   {
     "name": "MicDrop",
@@ -132,7 +36,7 @@
         "url": "https://github.com/maskarauder/MicDrop/blob/main/docs/SHARE_PC_AUDIO.md"
       }
     ],
-    "publishOn": "2026-12-30"
+    "publishOn": "2026-12-31"
   },
   {
     "name": "WinHarbor",
@@ -147,7 +51,7 @@
         "url": "https://github.com/AtsukiMC/WinHarbor/blob/main/docs/QUICKSTART.en.md"
       }
     ],
-    "publishOn": "2026-12-30"
+    "publishOn": "2026-12-31"
   },
   {
     "name": "News on Air",
@@ -162,7 +66,7 @@
         "url": "https://github.com/hulutu1987/News-on-Air/blob/main/Service/SELF_HOSTING.md"
       }
     ],
-    "publishOn": "2026-12-30"
+    "publishOn": "2026-12-31"
   },
   {
     "name": "Shipkeep",
@@ -177,7 +81,7 @@
         "url": "https://docs.shipkeep.dev"
       }
     ],
-    "publishOn": "2026-12-30"
+    "publishOn": "2026-12-31"
   },
   {
     "name": "Transferrin",
@@ -186,7 +90,7 @@
     "category": "developer-tools-cli",
     "description": "Generate typed Blood bindings and Rust shims for supported Rust crate APIs.",
     "license": "MIT OR Apache-2.0",
-    "publishOn": "2026-12-30"
+    "publishOn": "2027-01-01"
   },
   {
     "name": "PactLock",
@@ -201,7 +105,7 @@
         "url": "https://github.com/Sloan-Yang/PactLock/blob/main/README.en.md"
       }
     ],
-    "publishOn": "2026-12-30"
+    "publishOn": "2027-01-01"
   },
   {
     "name": "SyncGuard",
@@ -216,7 +120,7 @@
         "url": "https://github.com/chidori31/SyncGuard/blob/main/docs/INTEGRATION_CONTRACTS.md"
       }
     ],
-    "publishOn": "2026-12-30"
+    "publishOn": "2027-01-01"
   },
   {
     "name": "Archive Labs",
@@ -225,7 +129,7 @@
     "category": "files-sync",
     "description": "Archive manager for Windows, built on 7-Zip: opens 7z, ZIP, RAR, TAR and ISO, makes 7z, ZIP and TAR, and adds a menu to Explorer.",
     "license": "MIT",
-    "publishOn": "2026-12-30"
+    "publishOn": "2027-01-01"
   },
   {
     "name": "Agent Check Lite",
@@ -234,7 +138,7 @@
     "category": "developer-tools-cli",
     "description": "Python CLI for AI developers to catch repeated, missing or reordered tool calls in recorded agent runs before merging.",
     "license": "MIT",
-    "publishOn": "2026-12-30"
+    "publishOn": "2027-01-01"
   },
   {
     "name": "Phosphore for Garmin",
@@ -243,7 +147,7 @@
     "category": "automation-iot",
     "description": "A Garmin Connect IQ watch face that draws a time-driven Lissajous curve above a seven-segment clock.",
     "license": "MIT",
-    "publishOn": "2026-12-30"
+    "publishOn": "2027-01-01"
   },
   {
     "name": "GSX",
@@ -252,7 +156,7 @@
     "category": "developer-tools-cli",
     "description": "Formats Markdown-style content for Telegram Bot API HTML, Discord and other publishing targets, with transformation diagnostics.",
     "license": "MIT",
-    "publishOn": "2026-12-30"
+    "publishOn": "2027-01-01"
   },
   {
     "name": "AkiTTY",
@@ -267,7 +171,7 @@
         "url": "https://github.com/defai-digital/akitty/blob/main/docs/USER_GUIDE.md"
       }
     ],
-    "publishOn": "2026-12-30"
+    "publishOn": "2027-01-01"
   },
   {
     "name": "BloodKit",
@@ -276,7 +180,7 @@
     "category": "developer-tools-cli",
     "description": "Packages Blood-language code as WebAssembly npm modules with JS/TS bindings, ABI checks, Vite integration and CI release checks.",
     "license": "MIT",
-    "publishOn": "2026-12-30"
+    "publishOn": "2027-01-02"
   },
   {
     "name": "itwalks",
@@ -291,7 +195,7 @@
         "url": "https://github.com/abdumutalipabay0/itwalks/blob/main/dog/build.md"
       }
     ],
-    "publishOn": "2026-12-30"
+    "publishOn": "2027-01-02"
   },
   {
     "name": "UseAITools LLMs.txt & GEO Auditor",
@@ -306,7 +210,7 @@
         "url": "https://xiaomo945.github.io/ai-seo-llms-txt-geo-auditor/"
       }
     ],
-    "publishOn": "2026-12-30"
+    "publishOn": "2027-01-02"
   },
   {
     "name": "Codex Decision Tree",
@@ -321,7 +225,7 @@
         "url": "https://github.com/1ring2rta/codex-decision-tree/blob/main/docs/guide.md"
       }
     ],
-    "publishOn": "2026-12-30"
+    "publishOn": "2027-01-02"
   },
   {
     "name": "RepoReady",
@@ -336,6 +240,108 @@
         "url": "https://github.com/ozgungul09/RepoReady#github-action"
       }
     ],
-    "publishOn": "2026-12-30"
+    "publishOn": "2027-01-02"
+  },
+  {
+    "name": "PathMatrix",
+    "repo": "deshbylight/PathMatrix",
+    "homepage": "https://github.com/deshbylight/PathMatrix",
+    "category": "developer-tools-cli",
+    "description": "PathMatrix helps Windows CLI maintainers catch filename and content regressions when comparing two builds in CI.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/deshbylight/PathMatrix/blob/main/docs/action.md"
+      }
+    ],
+    "publishOn": "2026-12-31"
+  },
+  {
+    "name": "TabRetake",
+    "repo": "gnawbit/tabretake",
+    "homepage": "https://gnawbit.github.io/tabretake/",
+    "category": "developer-tools-cli",
+    "description": "A local CLI for web developers to replay saved browser steps and update README GIFs and demo videos after UI changes.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/gnawbit/tabretake/blob/main/docs/guide.md"
+      }
+    ],
+    "publishOn": "2026-12-31"
+  },
+  {
+    "name": "Circularity",
+    "repo": "kunal12krishna/Circularity",
+    "homepage": "https://circularity.pages.dev/",
+    "category": "creator-media",
+    "description": "Mac app for anyone who shares files: drop a file on a wheel that opens mid-drag to convert it or fit it under an email limit.",
+    "license": "MIT",
+    "publishOn": "2026-12-31"
+  },
+  {
+    "name": "AIGov Core",
+    "repo": "AIGovDev/aigov-core",
+    "homepage": "https://govbase.dev",
+    "category": "ai-coding-agents",
+    "description": "Open-source runtime authorization and verifiable evidence for AI agent actions at cooperating execution boundaries.",
+    "license": "AGPL-3.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/AIGovDev/aigov-core/tree/main/docs"
+      }
+    ],
+    "publishOn": "2027-01-01"
+  },
+  {
+    "name": "WorkflowXRay",
+    "repo": "jaimecab/WorkflowXRay",
+    "homepage": "https://jaimecab.github.io/WorkflowXRay/",
+    "category": "devops-self-hosted",
+    "description": "Inspect GitHub Actions job dependencies and matrix combinations to estimate runner costs before a push.",
+    "license": "Apache-2.0",
+    "publishOn": "2027-01-02"
+  },
+  {
+    "name": "TidyStage",
+    "repo": "scweos/TidyStage",
+    "homepage": "https://scweos.github.io/TidyStage/",
+    "category": "files-sync",
+    "description": "A local file manager that lets you choose which duplicate files to keep and undo a whole batch of moves.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/scweos/TidyStage/blob/main/docs/engineering.md"
+      }
+    ],
+    "publishOn": "2027-01-02"
+  },
+  {
+    "name": "FreeSeek",
+    "repo": "WikG1018/FreeSeekApp",
+    "homepage": "https://wikg1018.github.io/FreeSeekApp/en/",
+    "category": "ai-coding-agents",
+    "description": "Bring-your-own-key AI chat client for Android, Windows and web with conversation import and multi-character narration.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/WikG1018/FreeSeekApp/blob/master/docs/README.md"
+      }
+    ],
+    "publishOn": "2027-01-02"
+  },
+  {
+    "name": "PeelCSS",
+    "repo": "Anthony-Pan/peelcss",
+    "homepage": "https://anthony-pan.github.io/peelcss/",
+    "category": "developer-tools-cli",
+    "description": "Helps frontend developers reduce HTML and CSS to a test case that fails at one viewport width and passes at another.",
+    "license": "MIT",
+    "publishOn": "2027-01-02"
   }
 ]

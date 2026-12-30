@@ -5747,7 +5747,7 @@
     "repo": "XJOC/mijhar",
     "homepage": "https://mijascope.pages.dev/",
     "category": "data-databases",
-    "description": "Teams can run SQL dashboards on their own server with one Rust binary and drill into the rows behind a chart.",
+    "description": "Self-hosted dashboards for MySQL, MariaDB, PostgreSQL and SQLite in one small Rust binary; a light alternative to Metabase.",
     "license": "MIT",
     "links": [
       {
@@ -5789,6 +5789,126 @@
     "description": "Windows utility for users to see which applications connect to addresses on public threat lists.",
     "license": "MIT",
     "added": "2026-12-29"
+  },
+  {
+    "name": "Riffle",
+    "repo": "dorukyksl/riffle",
+    "homepage": "https://appriffle.com",
+    "category": "productivity",
+    "description": "Window switcher for Mac users with many windows: live previews of every desktop and search that tolerates typos.",
+    "license": "GPL-3.0",
+    "added": "2026-12-30"
+  },
+  {
+    "name": "BloodGit",
+    "repo": "Michalogene/bloodgit",
+    "homepage": "https://github.com/Michalogene/bloodgit",
+    "category": "developer-tools-cli",
+    "description": "Lightweight native Git client for Windows with a GUI, CLI and local MCP server.",
+    "license": "MIT",
+    "added": "2026-12-30"
+  },
+  {
+    "name": "Plex AI",
+    "repo": "pnetcloud/plex-ai",
+    "homepage": "https://pnet.cloud/projects/plex-ai",
+    "category": "ai-coding-agents",
+    "description": "Coordinate coding subagents in Codex, Claude Code and Antigravity with a model profile for each role.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/pnetcloud/plex-ai/blob/main/docs/README.md"
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "name": "FileCat",
+    "repo": "benny-cz/FileCat",
+    "homepage": "https://www.filecat.eu/",
+    "category": "files-sync",
+    "description": "Open-source multi-panel file manager with tabs and built-in file previews for Windows, Linux and macOS.",
+    "license": "MIT",
+    "added": "2026-12-30"
+  },
+  {
+    "name": "Runbend",
+    "repo": "chidori31/runbend",
+    "homepage": "https://chidori31.github.io/runbend/",
+    "category": "devops-self-hosted",
+    "description": "Replay GitHub Actions runs to see which faster jobs would shorten CI and plan the smallest total time cut for a deadline.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/chidori31/runbend/blob/main/docs/cli.md"
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "name": "Agenterm",
+    "repo": "Heming9/agenterm",
+    "homepage": "https://agenterm.net",
+    "category": "ai-coding-agents",
+    "description": "MCP server that lets developers use their AI agent to check logs in a remote terminal after the other person approves access.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Heming9/agenterm/blob/main/docs/usage.md"
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "name": "Papier for Watchy",
+    "repo": "Norulab/watchy-papier",
+    "homepage": "https://norulab.com/en/watch-faces/#papier-watchy-v3",
+    "category": "automation-iot",
+    "description": "An e-paper watch face for Watchy with C++ source, build instructions and offline time setting on Watchy V3.",
+    "license": "GPL-3.0",
+    "added": "2026-12-30"
+  },
+  {
+    "name": "AISIX",
+    "repo": "api7/aisix",
+    "homepage": "https://api7.ai/ai-gateway",
+    "category": "ai-coding-agents",
+    "description": "Self-hosted Rust gateway that routes model calls from AI applications and agents with token limits and failover.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.api7.ai/ai-gateway/getting-started/aisix-oss"
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "name": "LynxDB",
+    "repo": "lynxbase/lynxdb",
+    "homepage": "https://lynxdb.org/",
+    "category": "data-databases",
+    "description": "Log analytics database for SQL and PPL queries on local files and existing Parquet or Iceberg data on S3.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.lynxdb.org/"
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "name": "cats&dogs",
+    "repo": "hulutu1987/cats-and-dogs",
+    "homepage": "https://github.com/hulutu1987/cats-and-dogs",
+    "category": "communication-social",
+    "description": "A fully open-source public social platform inspired by X and Weibo that supports AI tools but prohibits AI-generated content.",
+    "license": "MIT",
+    "added": "2026-12-30"
   },
   {
     "name": "Yugoo Design",
