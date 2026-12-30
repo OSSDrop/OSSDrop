@@ -1,5 +1,14 @@
 [
   {
+    "name": "Bazarr+",
+    "repo": "LavX/bazarr",
+    "homepage": "https://lavx.github.io/bazarr/",
+    "category": "creator-media",
+    "description": "Self-hosted subtitle discovery, transcription, translation, editing and synchronization for movies, TV and sports.",
+    "license": "GPL-3.0",
+    "added": "2026-12-30"
+  },
+  {
     "name": "Aider",
     "repo": "Aider-AI/aider",
     "homepage": "https://aider.chat",
