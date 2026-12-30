@@ -5789,5 +5789,20 @@
     "description": "Windows utility for users to see which applications connect to addresses on public threat lists.",
     "license": "MIT",
     "added": "2026-12-29"
+  },
+  {
+    "name": "SpideyData MCP Server",
+    "repo": "spideydata/spideydata-mcp",
+    "homepage": "https://kieapi.com/mcp-server",
+    "category": "ai-coding-agents",
+    "description": "MCP server giving AI agents real-time Google SERP, structured web scraping, Reddit, and YouTube data.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://kieapi.com/api-docs/mcp"
+      }
+    ],
+    "added": "2026-12-30"
   }
 ]
