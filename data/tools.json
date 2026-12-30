@@ -5789,5 +5789,20 @@
     "description": "Windows utility for users to see which applications connect to addresses on public threat lists.",
     "license": "MIT",
     "added": "2026-12-29"
+  },
+  {
+    "name": "Yugoo Design",
+    "repo": "alibaba-damo-academy/yugoo-design",
+    "homepage": "https://yugoo.org/",
+    "category": "ai-coding-agents",
+    "description": "Interactive design system for developers to edit workflows and permissions with an AI agent before it writes code.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/alibaba-damo-academy/yugoo-design/blob/main/docs/wiki/README.en.md"
+      }
+    ],
+    "added": "2026-12-29"
   }
 ]
