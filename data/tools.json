@@ -5791,6 +5791,21 @@
     "added": "2026-12-29"
   },
   {
+    "name": "WordCut",
+    "repo": "zzgtylor/WordCut",
+    "homepage": "https://wordcut-studio-an7.pages.dev/",
+    "category": "creator-media",
+    "description": "Podcast and video editors can preview and apply cuts from tracked deletions in a Microsoft Word transcript.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/zzgtylor/WordCut/blob/v0.9.0/docs/word.md"
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
     "name": "Riffle",
     "repo": "dorukyksl/riffle",
     "homepage": "https://appriffle.com",
