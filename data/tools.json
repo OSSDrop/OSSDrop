@@ -5909,5 +5909,20 @@
     "description": "A fully open-source public social platform inspired by X and Weibo that supports AI tools but prohibits AI-generated content.",
     "license": "MIT",
     "added": "2026-12-30"
+  },
+  {
+    "name": "quorumproof-verify",
+    "repo": "Quorum-Proof/quorumproof-verify",
+    "homepage": "https://github.com/Quorum-Proof/quorumproof-verify",
+    "category": "developer-tools-cli",
+    "description": "Verifies SHA-256 file manifests and signed release evidence offline, for teams that need to show a build was not altered.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://quorumproof.com/docs/"
+      }
+    ],
+    "added": "2026-12-30"
   }
 ]
