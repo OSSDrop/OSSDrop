@@ -5789,5 +5789,20 @@
     "description": "Windows utility for users to see which applications connect to addresses on public threat lists.",
     "license": "MIT",
     "added": "2026-12-29"
+  },
+  {
+    "name": "Agent Preflight",
+    "repo": "gamail767yo-a11y/agent-preflight",
+    "homepage": "https://gamail767yo-a11y.github.io/agent-preflight/",
+    "category": "developer-tools-cli",
+    "description": "Read-only Go CLI that checks one local dev-server listener against the intended Git checkout before a browser or coding agent acts.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/gamail767yo-a11y/agent-preflight/blob/main/docs/field-note.md"
+      }
+    ],
+    "added": "2026-12-30"
   }
 ]
