@@ -5909,5 +5909,14 @@
     "description": "A fully open-source public social platform inspired by X and Weibo that supports AI tools but prohibits AI-generated content.",
     "license": "MIT",
     "added": "2026-12-30"
+  },
+  {
+    "name": "OpenStudy",
+    "repo": "dylanduong-work/OpenStudy",
+    "homepage": "https://dylanduong-work.github.io/OpenStudy/",
+    "category": "science-education",
+    "description": "Students can turn lectures into flashcards and replay the original explanation to check each answer before practicing.",
+    "license": "MIT",
+    "added": "2026-12-31"
   }
 ]
