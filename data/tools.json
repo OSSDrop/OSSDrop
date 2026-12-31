@@ -5909,5 +5909,20 @@
     "description": "A fully open-source public social platform inspired by X and Weibo that supports AI tools but prohibits AI-generated content.",
     "license": "MIT",
     "added": "2026-12-30"
+  },
+  {
+    "name": "PQStamp",
+    "repo": "umairinam76/Post-Quantum-Security",
+    "homepage": "https://umairinam76.github.io/Post-Quantum-Security/",
+    "category": "security-privacy",
+    "description": "Node.js and Python developers can sign and verify AI agent policies and configuration files with ML-DSA-65.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://umairinam76.github.io/Post-Quantum-Security/python-nodejs/"
+      }
+    ],
+    "added": "2026-12-31"
   }
 ]
