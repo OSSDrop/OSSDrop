@@ -5909,5 +5909,20 @@
     "description": "A fully open-source public social platform inspired by X and Weibo that supports AI tools but prohibits AI-generated content.",
     "license": "MIT",
     "added": "2026-12-30"
+  },
+  {
+    "name": "FeedLatch",
+    "repo": "kinglongxxx/feedlatch",
+    "homepage": "https://github.com/kinglongxxx/feedlatch",
+    "category": "finance-business",
+    "description": "Compares two supplier CSV exports offline so ecommerce teams can spot missing SKUs, stockouts and large price changes before import.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/kinglongxxx/feedlatch/tree/main/portable"
+      }
+    ],
+    "added": "2026-12-31"
   }
 ]
