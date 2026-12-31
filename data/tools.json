@@ -5924,5 +5924,128 @@
       }
     ],
     "added": "2026-12-30"
+  },
+  {
+    "name": "Proven",
+    "repo": "proven-api/Proven",
+    "homepage": "https://provenapi.org",
+    "category": "web-apis",
+    "description": "Experimental Rattle API framework where coding agents write handlers and prove they meet the contracts you review.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.provenapi.org/examples/voting#last-vote"
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "name": "neckrez-cli",
+    "repo": "Sauberr/neckrez-cli",
+    "homepage": "https://neckrez.tech",
+    "category": "developer-tools-cli",
+    "description": "Terminal client to rent, reboot and delete cloud servers on Neckrez, a paid host. One Python file, no dependencies.",
+    "license": "MIT",
+    "added": "2026-12-31"
+  },
+  {
+    "name": "MicDrop",
+    "repo": "maskarauder/MicDrop",
+    "homepage": "https://maskarauder.com/micdrop/",
+    "category": "creator-media",
+    "description": "Share Windows 11 audio with up to four iPhones or Android phones over Wi-Fi, each with its own volume control.",
+    "license": "MPL-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/maskarauder/MicDrop/blob/main/docs/SHARE_PC_AUDIO.md"
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "name": "WinHarbor",
+    "repo": "AtsukiMC/WinHarbor",
+    "homepage": "https://winharbor.hikariserver.com/en",
+    "category": "productivity",
+    "description": "Open Linux files in different Windows apps from a single desktop shortcut using Wine.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/AtsukiMC/WinHarbor/blob/main/docs/QUICKSTART.en.md"
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "name": "News on Air",
+    "repo": "hulutu1987/News-on-Air",
+    "homepage": "https://github.com/hulutu1987/News-on-Air",
+    "category": "creator-media",
+    "description": "An iOS and Android app for readers who want to compare how news outlets cover the same story across languages.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/hulutu1987/News-on-Air/blob/main/Service/SELF_HOSTING.md"
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "name": "Shipkeep",
+    "repo": "shipkeepdev/shipkeep",
+    "homepage": "https://shipkeep.dev",
+    "category": "devops-self-hosted",
+    "description": "Deploy Docker apps from GitHub to your own servers with automatic HTTPS and outbound agents.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.shipkeep.dev"
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "name": "PathMatrix",
+    "repo": "deshbylight/PathMatrix",
+    "homepage": "https://github.com/deshbylight/PathMatrix",
+    "category": "developer-tools-cli",
+    "description": "PathMatrix helps Windows CLI maintainers catch filename and content regressions when comparing two builds in CI.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/deshbylight/PathMatrix/blob/main/docs/action.md"
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "name": "TabRetake",
+    "repo": "gnawbit/tabretake",
+    "homepage": "https://gnawbit.github.io/tabretake/",
+    "category": "developer-tools-cli",
+    "description": "A local CLI for web developers to replay saved browser steps and update README GIFs and demo videos after UI changes.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/gnawbit/tabretake/blob/main/docs/guide.md"
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "name": "Circularity",
+    "repo": "kunal12krishna/Circularity",
+    "homepage": "https://circularity.pages.dev/",
+    "category": "creator-media",
+    "description": "Mac app for anyone who shares files: drop a file on a wheel that opens mid-drag to convert it or fit it under an email limit.",
+    "license": "MIT",
+    "added": "2026-12-31"
   }
 ]
