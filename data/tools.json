@@ -5653,6 +5653,21 @@
     "added": "2026-12-29"
   },
   {
+    "name": "Mimi",
+    "repo": "yuxino/Mimi",
+    "homepage": "https://mimi.yuxino.cn/",
+    "category": "creator-media",
+    "description": "Live bilingual captions for videos, streams and meetings across macOS, Windows, Linux and Android, with local macOS 26+ mode.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/yuxino/Mimi/blob/main/docs/usage.md"
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
     "name": "VPN Leak Guard",
     "repo": "ricco020/vpn-leak-guard",
     "homepage": "https://chromewebstore.google.com/detail/dlpikagegmmcphbaalmcedldgpnononn",
