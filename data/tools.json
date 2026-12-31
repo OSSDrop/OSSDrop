@@ -6032,5 +6032,20 @@
     "description": "Mac app for anyone who shares files: drop a file on a wheel that opens mid-drag to convert it or fit it under an email limit.",
     "license": "MIT",
     "added": "2026-12-31"
+  },
+  {
+    "name": "RetrySift",
+    "repo": "faridahmadkan/retrysift",
+    "homepage": "https://retrysift.faridahmad.com/",
+    "category": "developer-tools-cli",
+    "description": "Local Python CLI for debugging recurring MCP tool failures and comparing retries with task outcomes across agent runs.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://retrysift.faridahmad.com/docs/"
+      }
+    ],
+    "added": "2026-12-31"
   }
 ]
