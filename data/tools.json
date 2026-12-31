@@ -5909,5 +5909,14 @@
     "description": "A fully open-source public social platform inspired by X and Weibo that supports AI tools but prohibits AI-generated content.",
     "license": "MIT",
     "added": "2026-12-30"
+  },
+  {
+    "name": "goolux",
+    "repo": "Xnett-Dev/goolux",
+    "homepage": "https://goolux.ai",
+    "category": "ai-coding-agents",
+    "description": "Local-first AI coding harness with terminal, desktop and paired-browser clients, local or optional cloud models, and reviewable edits.",
+    "license": "Apache-2.0",
+    "added": "2026-12-31"
   }
 ]
