@@ -6032,5 +6032,20 @@
     "description": "Mac app for anyone who shares files: drop a file on a wheel that opens mid-drag to convert it or fit it under an email limit.",
     "license": "MIT",
     "added": "2026-12-31"
+  },
+  {
+    "name": "Spool",
+    "repo": "ashlrai/spool",
+    "homepage": "https://spoolsf.com",
+    "category": "ai-coding-agents",
+    "description": "Open-source software factory that pools coding agents, subscriptions and local or cloud compute to verify engineering changes.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://spoolsf.com/docs"
+      }
+    ],
+    "added": "2026-12-31"
   }
 ]
