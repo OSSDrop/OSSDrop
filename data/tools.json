@@ -5909,5 +5909,14 @@
     "description": "A fully open-source public social platform inspired by X and Weibo that supports AI tools but prohibits AI-generated content.",
     "license": "MIT",
     "added": "2026-12-30"
+  },
+  {
+    "name": "Copyhop",
+    "repo": "joaorabuge/copyhop",
+    "homepage": "https://joaorabuge.github.io/copyhop/",
+    "category": "devops-self-hosted",
+    "description": "Trace missing GitHub Actions artifacts through Docker build context and COPY with an offline browser tool and CLI.",
+    "license": "MIT",
+    "added": "2026-12-31"
   }
 ]
