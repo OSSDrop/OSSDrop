@@ -5909,5 +5909,14 @@
     "description": "A fully open-source public social platform inspired by X and Weibo that supports AI tools but prohibits AI-generated content.",
     "license": "MIT",
     "added": "2026-12-30"
+  },
+  {
+    "name": "FrameSpare",
+    "repo": "Michalogene/framespare",
+    "homepage": "https://github.com/Michalogene/framespare",
+    "category": "creator-media",
+    "description": "Incremental rendering for existing Remotion projects. Reuse unchanged frames and verify the result against a full render.",
+    "license": "MIT",
+    "added": "2026-12-31"
   }
 ]
