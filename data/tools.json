@@ -2041,6 +2041,21 @@
     "added": "2026-08-11"
   },
   {
+    "name": "Kiri",
+    "repo": "yuxino/Kiri",
+    "homepage": "https://kiri.yuxino.cn/",
+    "category": "creator-media",
+    "description": "Kiri is an open-source screenshot and screen recording app with offline text recognition for macOS, Windows and Linux.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/yuxino/Kiri/blob/main/docs/usage.md"
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
     "name": "Unsloth",
     "repo": "unslothai/unsloth",
     "homepage": "https://unsloth.ai/docs",
