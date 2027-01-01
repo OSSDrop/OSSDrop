@@ -1,5 +1,20 @@
 [
   {
+    "name": "VVAPI Cost Check",
+    "repo": "vvapi-labs/vvapi-cost-check",
+    "homepage": "https://github.com/vvapi-labs/vvapi-cost-check",
+    "category": "developer-tools-cli",
+    "description": "A Node.js CLI for developers to compare LLM token costs in CNY from JSON quotes and flag missing cache rates.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/vvapi-labs/vvapi-cost-check/blob/main/README.zh-CN.md"
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
     "name": "Aider",
     "repo": "Aider-AI/aider",
     "homepage": "https://aider.chat",
