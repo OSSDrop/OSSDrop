@@ -1,95 +1,5 @@
 [
   {
-    "name": "Transferrin",
-    "repo": "Michalogene/transferrin",
-    "homepage": "https://github.com/Michalogene/transferrin",
-    "category": "developer-tools-cli",
-    "description": "Generate typed Blood bindings and Rust shims for supported Rust crate APIs.",
-    "license": "MIT OR Apache-2.0",
-    "publishOn": "2027-01-01"
-  },
-  {
-    "name": "PactLock",
-    "repo": "Sloan-Yang/PactLock",
-    "homepage": "https://sloan-yang.com/application/PactLock-EN",
-    "category": "productivity",
-    "description": "Block games or distracting apps on Windows, macOS or Android and ask a trusted friend to approve unlocking them.",
-    "license": "MIT",
-    "links": [
-      {
-        "label": "docs",
-        "url": "https://github.com/Sloan-Yang/PactLock/blob/main/README.en.md"
-      }
-    ],
-    "publishOn": "2027-01-01"
-  },
-  {
-    "name": "SyncGuard",
-    "repo": "chidori31/SyncGuard",
-    "homepage": "https://github.com/chidori31/SyncGuard",
-    "category": "finance-business",
-    "description": "Helps integration teams match won Bitrix24 deals to orders in 1C and flag missing orders or mismatched amounts.",
-    "license": "MIT",
-    "links": [
-      {
-        "label": "docs",
-        "url": "https://github.com/chidori31/SyncGuard/blob/main/docs/INTEGRATION_CONTRACTS.md"
-      }
-    ],
-    "publishOn": "2027-01-01"
-  },
-  {
-    "name": "Archive Labs",
-    "repo": "limburatorul/archive-labs",
-    "homepage": "https://protagonistlabs.app/archivelabs/",
-    "category": "files-sync",
-    "description": "Archive manager for Windows, built on 7-Zip: opens 7z, ZIP, RAR, TAR and ISO, makes 7z, ZIP and TAR, and adds a menu to Explorer.",
-    "license": "MIT",
-    "publishOn": "2027-01-01"
-  },
-  {
-    "name": "Agent Check Lite",
-    "repo": "Alvin59567/agent-check-lite",
-    "homepage": "https://aivin-agent-check.curvedhydrangea8.chatgpt.site/duplicate-receipt.html",
-    "category": "developer-tools-cli",
-    "description": "Python CLI for AI developers to catch repeated, missing or reordered tool calls in recorded agent runs before merging.",
-    "license": "MIT",
-    "publishOn": "2027-01-01"
-  },
-  {
-    "name": "Phosphore for Garmin",
-    "repo": "Norulab/phosphore-connect-iq",
-    "homepage": "https://norulab.com/garmin-watch-faces/phosphore/",
-    "category": "automation-iot",
-    "description": "A Garmin Connect IQ watch face that draws a time-driven Lissajous curve above a seven-segment clock.",
-    "license": "MIT",
-    "publishOn": "2027-01-01"
-  },
-  {
-    "name": "GSX",
-    "repo": "meritt/gsx.rs",
-    "homepage": "https://github.com/meritt/gsx.rs",
-    "category": "developer-tools-cli",
-    "description": "Formats Markdown-style content for Telegram Bot API HTML, Discord and other publishing targets, with transformation diagnostics.",
-    "license": "MIT",
-    "publishOn": "2027-01-01"
-  },
-  {
-    "name": "AkiTTY",
-    "repo": "defai-digital/akitty",
-    "homepage": "https://akitty.automatosx.com/",
-    "category": "developer-tools-cli",
-    "description": "An Apple Silicon Mac terminal that lets developers detach a local or Linux SSH workspace and reattach to the same running shell.",
-    "license": "MIT",
-    "links": [
-      {
-        "label": "docs",
-        "url": "https://github.com/defai-digital/akitty/blob/main/docs/USER_GUIDE.md"
-      }
-    ],
-    "publishOn": "2027-01-01"
-  },
-  {
     "name": "BloodKit",
     "repo": "z99wE/BloodKit",
     "homepage": "https://www.npmjs.com/package/@viktosou/bloodkit",
@@ -157,21 +67,6 @@
       }
     ],
     "publishOn": "2027-01-02"
-  },
-  {
-    "name": "AIGov Core",
-    "repo": "AIGovDev/aigov-core",
-    "homepage": "https://govbase.dev",
-    "category": "ai-coding-agents",
-    "description": "Open-source runtime authorization and verifiable evidence for AI agent actions at cooperating execution boundaries.",
-    "license": "AGPL-3.0",
-    "links": [
-      {
-        "label": "docs",
-        "url": "https://github.com/AIGovDev/aigov-core/tree/main/docs"
-      }
-    ],
-    "publishOn": "2027-01-01"
   },
   {
     "name": "WorkflowXRay",
