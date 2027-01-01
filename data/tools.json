@@ -6010,6 +6010,21 @@
     "added": "2026-12-31"
   },
   {
+    "name": "Cool Beans",
+    "repo": "GoldenBerry-SO/CoolBeans",
+    "homepage": "https://coolbeans.tools",
+    "category": "devops-self-hosted",
+    "description": "A self-hosted license server that lets app developers set how many devices a customer can activate with one key.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://coolbeans.tools/docs/self-hosting"
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
     "name": "TabRetake",
     "repo": "gnawbit/tabretake",
     "homepage": "https://gnawbit.github.io/tabretake/",
@@ -6031,21 +6046,6 @@
     "category": "creator-media",
     "description": "Mac app for anyone who shares files: drop a file on a wheel that opens mid-drag to convert it or fit it under an email limit.",
     "license": "MIT",
-    "added": "2026-12-31"
-  },
-  {
-    "name": "Cool Beans",
-    "repo": "GoldenBerry-SO/CoolBeans",
-    "homepage": "https://coolbeans.tools",
-    "category": "devops-self-hosted",
-    "description": "A self-hosted license server that lets app developers set how many devices a customer can activate with one key.",
-    "license": "MIT",
-    "links": [
-      {
-        "label": "docs",
-        "url": "https://coolbeans.tools/docs/self-hosting"
-      }
-    ],
     "added": "2026-12-31"
   }
 ]
