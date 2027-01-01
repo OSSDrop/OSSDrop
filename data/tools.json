@@ -6032,5 +6032,20 @@
     "description": "Mac app for anyone who shares files: drop a file on a wheel that opens mid-drag to convert it or fit it under an email limit.",
     "license": "MIT",
     "added": "2026-12-31"
+  },
+  {
+    "name": "PaceDiff",
+    "repo": "ilatpitwlove/pacediff",
+    "homepage": "https://ilatpitwlove.github.io/pacediff/",
+    "category": "developer-tools-cli",
+    "description": "PaceDiff aligns two UI recordings locally so developers can spot a button that moves or disappears between screenshots.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/ilatpitwlove/pacediff/blob/main/docs/engine.md"
+      }
+    ],
+    "added": "2027-01-01"
   }
 ]
