@@ -6032,5 +6032,14 @@
     "description": "Mac app for anyone who shares files: drop a file on a wheel that opens mid-drag to convert it or fit it under an email limit.",
     "license": "MIT",
     "added": "2026-12-31"
+  },
+  {
+    "name": "Drama Studio",
+    "repo": "maralski/drama-studio",
+    "homepage": "https://github.com/maralski/drama-studio",
+    "category": "creator-media",
+    "description": "Turn scripts into multi-speaker narration on an Apple silicon Mac and check the spoken words against the original text.",
+    "license": "Apache-2.0",
+    "added": "2027-01-01"
   }
 ]
