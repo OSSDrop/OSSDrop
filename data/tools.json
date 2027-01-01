@@ -6137,5 +6137,20 @@
       }
     ],
     "added": "2027-01-01"
+  },
+  {
+    "name": "EU E-Invoice & XRechnung Validator",
+    "repo": "xiaomo945/b2b-einvoice-compliance-api-sdk",
+    "homepage": "https://tryouraitools.com/tools/peppol-en16931-xml-validator/",
+    "category": "finance-business",
+    "description": "MIT SDK and browser XML checker validating German XRechnung 3.0, Peppol BIS 3.0, and EN 16931 invoice rules (BR-DE-15, BR-DE-21, BR-CO-25).",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://einvoice-api.tryouraitools.com/docs"
+      }
+    ],
+    "added": "2026-12-30"
   }
 ]
