@@ -1,5 +1,14 @@
 [
   {
+    "name": "SketchReel",
+    "repo": "esskslifetech/SketchReel",
+    "homepage": "https://github.com/esskslifetech/SketchReel",
+    "category": "creator-media",
+    "description": "Desktop tool that redraws video in five sketch styles and exports MP4 with audio.",
+    "license": "Apache-2.0",
+    "added": "2027-01-01"
+  },
+  {
     "name": "Aider",
     "repo": "Aider-AI/aider",
     "homepage": "https://aider.chat",
