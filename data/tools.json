@@ -6137,5 +6137,20 @@
       }
     ],
     "added": "2027-01-01"
+  },
+  {
+    "name": "Codex Go",
+    "repo": "chongyangzhang92-hub/codex-go",
+    "homepage": "https://solnext.app/",
+    "category": "ai-coding-agents",
+    "description": "Run Codex CLI on an Android phone and preview the HTML it generates without a separate computer.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/chongyangzhang92-hub/codex-go/blob/main/docs/README.md"
+      }
+    ],
+    "added": "2027-01-02"
   }
 ]
