@@ -60,6 +60,8 @@ jobs:
       - name: Promote due queued tools (daily drip)
         if: github.event_name != 'pull_request'
         run: python scripts/promote_queue.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Rebuild README from tools.json
         run: python scripts/build_readme.py
