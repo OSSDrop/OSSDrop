@@ -6362,5 +6362,14 @@
       }
     ],
     "added": "2027-01-01"
+  },
+  {
+    "name": "8th Rank",
+    "repo": "Abhiraj-Tulsyan/eighth-rank",
+    "homepage": "https://8thrank.app/",
+    "category": "science-education",
+    "description": "An offline chess trainer that lets players turn mistakes from games against Stockfish into puzzles to practise later.",
+    "license": "GPL-3.0-or-later",
+    "added": "2027-01-01"
   }
 ]
