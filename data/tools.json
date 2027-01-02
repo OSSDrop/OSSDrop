@@ -6137,5 +6137,24 @@
       }
     ],
     "added": "2027-01-01"
+  },
+  {
+    "name": "Propilot Skill & MCP",
+    "repo": "propilot-ai/propilot-skill",
+    "homepage": "https://propilot.ai/en/developers",
+    "category": "data-databases",
+    "description": "Official MIT skill and remote MCP setup for querying Chile public records and macro data across 6 LatAm countries with citations, dates, and units.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://propilot.ai/en/developers"
+      },
+      {
+        "label": "mcp",
+        "url": "https://propilot.ai/mcp"
+      }
+    ],
+    "added": "2027-01-02"
   }
 ]
