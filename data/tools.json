@@ -6139,6 +6139,249 @@
     "added": "2027-01-01"
   },
   {
+    "name": "itwalks",
+    "repo": "abdumutalipabay0/itwalks",
+    "homepage": "https://abdumutalipabay0.github.io/itwalks/",
+    "category": "science-education",
+    "description": "3D-printable robot dog for makers with hobby servos: parts, picture guide and ESP32 program, with a walk found in simulation.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/abdumutalipabay0/itwalks/blob/main/dog/build.md"
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "name": "UseAITools LLMs.txt & GEO Auditor",
+    "repo": "xiaomo945/ai-seo-llms-txt-geo-auditor",
+    "homepage": "https://useaitools.me/audit/",
+    "category": "web-apis",
+    "description": "Open-source CLI auditor checking /llms.txt structure, Markdown content negotiation, JSON-LD @graph, and AI crawler robots.txt rules.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://xiaomo945.github.io/ai-seo-llms-txt-geo-auditor/"
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "name": "Codex Decision Tree",
+    "repo": "1ring2rta/codex-decision-tree",
+    "homepage": "https://1ring2rta.github.io/codex-decision-tree/",
+    "category": "ai-coding-agents",
+    "description": "Review and edit the choices Codex CLI made in your session, then follow their dependencies to see which work needs revision.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/1ring2rta/codex-decision-tree/blob/main/docs/guide.md"
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "name": "RepoReady",
+    "repo": "ozgungul09/RepoReady",
+    "homepage": "https://ozgungul09.github.io/RepoReady/",
+    "category": "developer-tools-cli",
+    "description": "Helps maintainers spot README setup gaps and filename collisions in a browser or GitHub Actions pull request summary.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/ozgungul09/RepoReady#github-action"
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "name": "WorkflowXRay",
+    "repo": "jaimecab/WorkflowXRay",
+    "homepage": "https://jaimecab.github.io/WorkflowXRay/",
+    "category": "devops-self-hosted",
+    "description": "Inspect GitHub Actions job dependencies and matrix combinations to estimate runner costs before a push.",
+    "license": "Apache-2.0",
+    "added": "2027-01-02"
+  },
+  {
+    "name": "TidyStage",
+    "repo": "scweos/TidyStage",
+    "homepage": "https://scweos.github.io/TidyStage/",
+    "category": "files-sync",
+    "description": "A local file manager that lets you choose which duplicate files to keep and undo a whole batch of moves.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/scweos/TidyStage/blob/main/docs/engineering.md"
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "name": "FreeSeek",
+    "repo": "WikG1018/FreeSeekApp",
+    "homepage": "https://wikg1018.github.io/FreeSeekApp/en/",
+    "category": "ai-coding-agents",
+    "description": "Bring-your-own-key AI chat client for Android, Windows and web with conversation import and multi-character narration.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/WikG1018/FreeSeekApp/blob/master/docs/README.md"
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "name": "PeelCSS",
+    "repo": "Anthony-Pan/peelcss",
+    "homepage": "https://anthony-pan.github.io/peelcss/",
+    "category": "developer-tools-cli",
+    "description": "Helps frontend developers reduce HTML and CSS to a test case that fails at one viewport width and passes at another.",
+    "license": "MIT",
+    "added": "2027-01-02"
+  },
+  {
+    "name": "Trace Engine",
+    "repo": "YourTraceApps/trace-engine",
+    "homepage": "https://yourtraceapp.com/engine",
+    "category": "devops-self-hosted",
+    "description": "Connects the Mac, Windows and Linux computers you own, so apps and AI models can run on whichever one is free.",
+    "license": "Apache-2.0",
+    "added": "2026-12-29"
+  },
+  {
+    "name": "Yugoo Design",
+    "repo": "alibaba-damo-academy/yugoo-design",
+    "homepage": "https://yugoo.org/",
+    "category": "ai-coding-agents",
+    "description": "An interactive design system that combines AI guidance with editable visual panels so you can shape what your agent creates.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/alibaba-damo-academy/yugoo-design/blob/main/docs/wiki/README.en.md"
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "name": "Tabularis",
+    "repo": "TabularisDB/tabularis",
+    "homepage": "https://tabularis.dev",
+    "category": "data-databases",
+    "description": "A SQL workspace for developers to query PostgreSQL, MySQL, MariaDB and SQLite on the desktop or in a browser.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://tabularis.dev/wiki"
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "name": "WordCut",
+    "repo": "zzgtylor/WordCut",
+    "homepage": "https://wordcut-studio-an7.pages.dev/",
+    "category": "creator-media",
+    "description": "Podcast and video editors can preview and apply cuts from tracked deletions in a Microsoft Word transcript.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/zzgtylor/WordCut/blob/v0.9.0/docs/word.md"
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "name": "CloneCheck",
+    "repo": "chaucong0/CloneCheck",
+    "homepage": "https://chaucong0.github.io/CloneCheck/",
+    "category": "developer-tools-cli",
+    "description": "Checks Git repositories for filenames that can prevent a checkout on Windows.",
+    "license": "MIT",
+    "added": "2026-12-31"
+  },
+  {
+    "name": "OpenStudy",
+    "repo": "dylanduong-work/OpenStudy",
+    "homepage": "https://dylanduong-work.github.io/OpenStudy/",
+    "category": "science-education",
+    "description": "Students can turn lectures into flashcards and replay the original explanation to check each answer before practicing.",
+    "license": "MIT",
+    "added": "2026-12-31"
+  },
+  {
+    "name": "Mimi",
+    "repo": "yuxino/Mimi",
+    "homepage": "https://mimi.yuxino.cn/",
+    "category": "creator-media",
+    "description": "Live bilingual captions for videos, streams and meetings across macOS, Windows, Linux and Android, with local macOS 26+ mode.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/yuxino/Mimi/blob/main/docs/usage.md"
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "name": "FeedLatch",
+    "repo": "kinglongxxx/feedlatch",
+    "homepage": "https://github.com/kinglongxxx/feedlatch",
+    "category": "finance-business",
+    "description": "Compares two supplier CSV exports offline so ecommerce teams can spot missing SKUs, stockouts and large price changes before import.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/kinglongxxx/feedlatch/tree/main/portable"
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "name": "Crowdians",
+    "repo": "Crowdians/crowdians-oss",
+    "homepage": "https://crowdians.com/landing/en",
+    "category": "notes-knowledge",
+    "description": "Developers can save decisions and their rationale as Markdown, review drafts, and find approved records across AI coding sessions.",
+    "license": "AGPL-3.0-only AND Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://crowdians.com/en/docs/mcp"
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "name": "8th Rank",
+    "repo": "Abhiraj-Tulsyan/eighth-rank",
+    "homepage": "https://8thrank.app/",
+    "category": "science-education",
+    "description": "An offline chess trainer that lets players turn mistakes from games against Stockfish into puzzles to practise later.",
+    "license": "GPL-3.0-or-later",
+    "added": "2027-01-01"
+  },
+  {
+    "name": "Drama Studio",
+    "repo": "maralski/drama-studio",
+    "homepage": "https://github.com/maralski/drama-studio",
+    "category": "creator-media",
+    "description": "Turn scripts into multi-speaker narration on an Apple silicon Mac and check the spoken words against the original text.",
+    "license": "Apache-2.0",
+    "added": "2027-01-01"
+  },
+  {
     "name": "Rowfox",
     "repo": "danielfullsite/rowfox",
     "homepage": "https://danielfullsite.github.io/rowfox/",
