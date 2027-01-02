@@ -6530,5 +6530,14 @@
       }
     ],
     "added": "2026-12-31"
+  },
+  {
+    "name": "goolux",
+    "repo": "Xnett-Dev/goolux",
+    "homepage": "https://goolux.ai",
+    "category": "ai-coding-agents",
+    "description": "Local-first AI coding harness for Linux with terminal, desktop and browser clients, local or optional cloud models, and reviewable edits.",
+    "license": "Apache-2.0",
+    "added": "2026-12-31"
   }
 ]
