@@ -6245,5 +6245,14 @@
     "description": "Helps frontend developers reduce HTML and CSS to a test case that fails at one viewport width and passes at another.",
     "license": "MIT",
     "added": "2027-01-02"
+  },
+  {
+    "name": "Trace Engine",
+    "repo": "YourTraceApps/trace-engine",
+    "homepage": "https://yourtraceapp.com/engine",
+    "category": "devops-self-hosted",
+    "description": "Connects the Mac, Windows and Linux computers you own, so apps and AI models can run on whichever one is free.",
+    "license": "Apache-2.0",
+    "added": "2026-12-29"
   }
 ]
