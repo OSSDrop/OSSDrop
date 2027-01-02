@@ -1,5 +1,14 @@
 [
   {
+    "name": "Checkline Community Edition",
+    "repo": "arjunangoth/checkline-community",
+    "homepage": "https://github.com/arjunangoth/checkline-community",
+    "category": "productivity",
+    "description": "Offline CSV reconciliation for recurring IT checks, flagging missing, late and ambiguous ticket records.",
+    "license": "MIT",
+    "added": "2027-01-03"
+  },
+  {
     "name": "Aider",
     "repo": "Aider-AI/aider",
     "homepage": "https://aider.chat",
