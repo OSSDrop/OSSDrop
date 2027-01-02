@@ -6137,5 +6137,14 @@
       }
     ],
     "added": "2027-01-01"
+  },
+  {
+    "name": "EvoMesh",
+    "repo": "qwerty0951/EvoMesh",
+    "homepage": "https://github.com/qwerty0951/EvoMesh",
+    "category": "ai-coding-agents",
+    "description": "Modular AI-agent workflow tools for skill routing, local processing, verification, benchmarks, and reviewed memory.",
+    "license": "MIT",
+    "added": "2027-01-02"
   }
 ]
