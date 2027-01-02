@@ -6539,5 +6539,20 @@
     "description": "Local-first AI coding harness for Linux with terminal, desktop and browser clients, local or optional cloud models, and reviewable edits.",
     "license": "Apache-2.0",
     "added": "2026-12-31"
+  },
+  {
+    "name": "HREN Studio",
+    "repo": "ofed3569-dotcom/HREN-Studio",
+    "homepage": "https://ofed3569-dotcom.github.io/HREN-Studio/",
+    "category": "ai-coding-agents",
+    "description": "Visual desktop app for training independent neural experts on local CPUs or GPUs and connecting them into computational graphs.",
+    "license": "GPL-3.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/ofed3569-dotcom/HREN-Studio/blob/main/docs/training.md"
+      }
+    ],
+    "added": "2026-12-31"
   }
 ]
