@@ -6644,5 +6644,14 @@
     "description": "Fifteen animated watch faces for Pebble owners, with C source code and ready-to-install PBW files.",
     "license": "MIT",
     "added": "2026-12-30"
+  },
+  {
+    "name": "Claude Code Breaking Changes",
+    "repo": "whereisdw/claude-code-breaking-changes",
+    "homepage": "https://github.com/whereisdw/claude-code-breaking-changes",
+    "category": "ai-coding-agents",
+    "description": "Auto-updated Claude Code breaking-changes table, machine-readable JSON, and MIT agent skill for pre-upgrade checks.",
+    "license": "MIT",
+    "added": "2026-12-31"
   }
 ]
