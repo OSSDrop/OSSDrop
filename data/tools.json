@@ -6506,5 +6506,14 @@
     "description": "Verifies SHA-256 file manifests and signed release evidence offline, for teams that need to show a build was not altered.",
     "license": "MIT",
     "added": "2026-12-30"
+  },
+  {
+    "name": "Copyhop",
+    "repo": "joaorabuge/copyhop",
+    "homepage": "https://joaorabuge.github.io/copyhop/",
+    "category": "devops-self-hosted",
+    "description": "Trace missing GitHub Actions artifacts through Docker build context and COPY with an offline browser tool and CLI.",
+    "license": "MIT",
+    "added": "2026-12-31"
   }
 ]
