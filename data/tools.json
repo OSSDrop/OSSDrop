@@ -6686,5 +6686,20 @@
     "description": "Incremental rendering for existing Remotion projects: reuse unchanged frames and verify the result against a full render.",
     "license": "MIT",
     "added": "2026-12-31"
+  },
+  {
+    "name": "dory2-metal",
+    "repo": "maralski/dory2-metal",
+    "homepage": "https://github.com/maralski/dory2-metal",
+    "category": "ai-coding-agents",
+    "description": "Runs NVIDIA’s Dory2.0-4B on Apple silicon Macs with a per-request choice of one to four passes through the same model layers.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/maralski/dory2-metal/blob/main/docs/api.md"
+      }
+    ],
+    "added": "2027-01-01"
   }
 ]
