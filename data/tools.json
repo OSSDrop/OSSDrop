@@ -6137,5 +6137,14 @@
       }
     ],
     "added": "2027-01-01"
+  },
+  {
+    "name": "Trayzero",
+    "repo": "roman10/trayzero",
+    "homepage": "https://github.com/roman10/trayzero",
+    "category": "productivity",
+    "description": "Trayzero helps GTD users turn inbox items into next actions and review projects offline.",
+    "license": "GPL-3.0",
+    "added": "2027-01-02"
   }
 ]
