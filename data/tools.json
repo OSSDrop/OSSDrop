@@ -6299,5 +6299,14 @@
       }
     ],
     "added": "2026-12-30"
+  },
+  {
+    "name": "CloneCheck",
+    "repo": "chaucong0/CloneCheck",
+    "homepage": "https://chaucong0.github.io/CloneCheck/",
+    "category": "developer-tools-cli",
+    "description": "Checks Git repositories for filenames that can prevent a checkout on Windows.",
+    "license": "MIT",
+    "added": "2026-12-31"
   }
 ]
