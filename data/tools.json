@@ -6653,5 +6653,14 @@
     "description": "Auto-updated Claude Code breaking-changes table, machine-readable JSON, and MIT agent skill for pre-upgrade checks.",
     "license": "MIT",
     "added": "2026-12-31"
+  },
+  {
+    "name": "Voltip",
+    "repo": "sunerpy/voltip",
+    "homepage": "https://voltip.firlab.app/",
+    "category": "productivity",
+    "description": "Cross-platform voice dictation with local or cloud speech recognition, customizable AI rewriting, and translation.",
+    "license": "AGPL-3.0-or-later",
+    "added": "2026-12-31"
   }
 ]
