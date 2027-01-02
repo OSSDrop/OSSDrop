@@ -6464,5 +6464,14 @@
       }
     ],
     "added": "2026-12-30"
+  },
+  {
+    "name": "Open Contexts",
+    "repo": "zshnb/open-contexts",
+    "homepage": "https://opencontexts.app/",
+    "category": "productivity",
+    "description": "Switch between open Mac windows by title or pinyin and organize related windows in saved groups across apps.",
+    "license": "Apache-2.0",
+    "added": "2026-12-30"
   }
 ]
