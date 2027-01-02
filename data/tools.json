@@ -6347,5 +6347,20 @@
       }
     ],
     "added": "2026-12-31"
+  },
+  {
+    "name": "Crowdians",
+    "repo": "Crowdians/crowdians-oss",
+    "homepage": "https://crowdians.com/landing/en",
+    "category": "notes-knowledge",
+    "description": "Developers can save decisions and their rationale as Markdown, review drafts, and find approved records across AI coding sessions.",
+    "license": "AGPL-3.0-only AND Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://crowdians.com/en/docs/mcp"
+      }
+    ],
+    "added": "2027-01-01"
   }
 ]
