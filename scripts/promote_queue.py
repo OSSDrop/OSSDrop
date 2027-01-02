@@ -71,6 +71,30 @@ for t in queue:
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_readme import problems  # noqa: E402
 
+
+def repo_gone(repo):
+    """True only when GitHub answers 404 twice. A newly promoted tool has no
+    snapshot star count to fall back on, so a deleted repo would crash the README
+    build and stop the whole drop (it did on Dec 28 2026 and Jan 2 2027). Network
+    or rate-limit errors are not treated as gone: the build handles those."""
+    import urllib.request, urllib.error, time
+    headers = {"User-Agent": "OSSDrop-list-builder", "Accept": "application/vnd.github+json"}
+    if os.environ.get("GITHUB_TOKEN"):
+        headers["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
+    for attempt in range(2):
+        try:
+            req = urllib.request.Request(f"https://api.github.com/repos/{repo}", headers=headers)
+            urllib.request.urlopen(req, timeout=30).close()
+            return False
+        except urllib.error.HTTPError as e:
+            if e.code != 404:
+                return False
+        except Exception:
+            return False
+        time.sleep(2)
+    return True
+
+
 promoted = []
 new_entries = []
 for t in list(due):
@@ -79,6 +103,8 @@ for t in list(due):
     entry = {k: v for k, v in t.items() if k != "publishOn"}
     entry["added"] = t.get("publishOn", today)  # what promotion will write
     bad = problems([entry])
+    if not bad and repo_gone(t["repo"]):
+        bad = [f"https://github.com/{t['repo']} returns 404 (deleted, renamed or private)"]
     if bad:
         print(f"::warning title=Held in queue::{t['name']}: " + "; ".join(bad), file=sys.stderr)
         due.remove(t)
