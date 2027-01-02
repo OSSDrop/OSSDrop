@@ -6473,5 +6473,20 @@
     "description": "Switch between open Mac windows by title or pinyin and organize related windows in saved groups across apps.",
     "license": "Apache-2.0",
     "added": "2026-12-30"
+  },
+  {
+    "name": "Ordine",
+    "repo": "forge-town/ordine",
+    "homepage": "https://ordine.ai",
+    "category": "ai-coding-agents",
+    "description": "Developers can combine scripts and AI agents in reusable workflows with typed inputs and track each run.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.ordine.ai"
+      }
+    ],
+    "added": "2026-12-30"
   }
 ]
