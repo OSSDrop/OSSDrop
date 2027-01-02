@@ -6626,5 +6626,14 @@
     "description": "Offline Python CLI for validating prompts and detecting regressions in recorded LLM responses with deterministic checks.",
     "license": "MIT",
     "added": "2026-12-30"
+  },
+  {
+    "name": "Homeport",
+    "repo": "limburatorul/homeport",
+    "homepage": "https://protagonistlabs.app/homeport/",
+    "category": "devops-self-hosted",
+    "description": "Dashboard for home servers that installs, updates, backs up and moves Docker containers between servers from the browser.",
+    "license": "AGPL-3.0",
+    "added": "2026-12-30"
   }
 ]
