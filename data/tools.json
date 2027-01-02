@@ -6137,5 +6137,20 @@
       }
     ],
     "added": "2027-01-01"
+  },
+  {
+    "name": "Phish Analyzer",
+    "repo": "MrNoisyBoy/phish-analyzer",
+    "homepage": "https://github.com/MrNoisyBoy/phish-analyzer",
+    "category": "security-privacy",
+    "description": "Review suspicious EML files offline and see which sender, link and attachment checks raised the risk score.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/MrNoisyBoy/phish-analyzer#readme"
+      }
+    ],
+    "added": "2027-01-02"
   }
 ]
