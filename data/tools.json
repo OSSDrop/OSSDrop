@@ -6137,5 +6137,20 @@
       }
     ],
     "added": "2027-01-01"
+  },
+  {
+    "name": "ADG Energy Vision",
+    "repo": "adgsenpai/adg-energy-vision",
+    "homepage": "https://github.com/adgsenpai/adg-energy-vision",
+    "category": "automation-iot",
+    "description": "Helps households track prepaid electricity usage by reading meter displays with an Android phone camera and OpenCV.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://adgstudios.co.za/blog/read-prepaid-electricity-meter-old-phone-opencv"
+      }
+    ],
+    "added": "2027-01-02"
   }
 ]
