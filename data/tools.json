@@ -6137,5 +6137,20 @@
       }
     ],
     "added": "2027-01-01"
+  },
+  {
+    "name": "obop",
+    "repo": "SpaceCorps/obop",
+    "homepage": "https://obop.dev/",
+    "category": "finance-business",
+    "description": "Self-hosted ERP for sales teams that turns confirmed customer orders into draft invoices.",
+    "license": "AGPL-3.0-only",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/SpaceCorps/obop/blob/main/docs/DEPLOY.md"
+      }
+    ],
+    "added": "2027-01-02"
   }
 ]
