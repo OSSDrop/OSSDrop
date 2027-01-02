@@ -6371,5 +6371,14 @@
     "description": "An offline chess trainer that lets players turn mistakes from games against Stockfish into puzzles to practise later.",
     "license": "GPL-3.0-or-later",
     "added": "2027-01-01"
+  },
+  {
+    "name": "Drama Studio",
+    "repo": "maralski/drama-studio",
+    "homepage": "https://github.com/maralski/drama-studio",
+    "category": "creator-media",
+    "description": "Turn scripts into multi-speaker narration on an Apple silicon Mac and check the spoken words against the original text.",
+    "license": "Apache-2.0",
+    "added": "2027-01-01"
   }
 ]
