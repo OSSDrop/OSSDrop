@@ -6701,5 +6701,14 @@
       }
     ],
     "added": "2027-01-01"
+  },
+  {
+    "name": "AI RSS Feeds",
+    "repo": "leontloveless/ai-rss-feeds",
+    "homepage": "https://rss.funsites.app/",
+    "category": "productivity",
+    "description": "Browse AI research, engineering blog and GitHub release feeds and export selected sources as OPML.",
+    "license": "MIT",
+    "added": "2027-01-01"
   }
 ]
