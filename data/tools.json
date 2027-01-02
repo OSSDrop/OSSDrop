@@ -6449,5 +6449,20 @@
       }
     ],
     "added": "2026-12-30"
+  },
+  {
+    "name": "ShotCache",
+    "repo": "42potatohead/shotcache",
+    "homepage": "https://github.com/42potatohead/shotcache",
+    "category": "creator-media",
+    "description": "Incremental build tool for animation and video pipelines that caches scene renders, AI assets, narration and final assembly.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/42potatohead/shotcache/tree/main/docs"
+      }
+    ],
+    "added": "2026-12-30"
   }
 ]
