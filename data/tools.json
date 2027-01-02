@@ -6497,5 +6497,14 @@
     "description": "Hard fork of Bazarr for self-hosted subtitle search, transcription, translation, editing and sync for movies, TV and sports.",
     "license": "GPL-3.0",
     "added": "2026-12-30"
+  },
+  {
+    "name": "quorumproof-verify",
+    "repo": "Quorum-Proof/quorumproof-verify",
+    "homepage": "https://github.com/Quorum-Proof/quorumproof-verify",
+    "category": "developer-tools-cli",
+    "description": "Verifies SHA-256 file manifests and signed release evidence offline, for teams that need to show a build was not altered.",
+    "license": "MIT",
+    "added": "2026-12-30"
   }
 ]
