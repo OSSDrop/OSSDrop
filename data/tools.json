@@ -6137,5 +6137,14 @@
       }
     ],
     "added": "2027-01-01"
+  },
+  {
+    "name": "CheckoutLens",
+    "repo": "Ramazik777/checkoutlens",
+    "homepage": "https://ramazik777.github.io/checkoutlens/",
+    "category": "developer-tools-cli",
+    "description": "Helps maintainers spot filenames in Git that can break Windows checkouts or collide on case-insensitive disks.",
+    "license": "MIT",
+    "added": "2027-01-02"
   }
 ]
