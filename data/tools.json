@@ -6554,5 +6554,20 @@
       }
     ],
     "added": "2026-12-31"
+  },
+  {
+    "name": "Cool Beans",
+    "repo": "GoldenBerry-SO/CoolBeans",
+    "homepage": "https://coolbeans.tools",
+    "category": "devops-self-hosted",
+    "description": "A self-hosted license server that lets app developers set how many devices a customer can activate with one key.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://coolbeans.tools/docs/self-hosting"
+      }
+    ],
+    "added": "2026-12-31"
   }
 ]
