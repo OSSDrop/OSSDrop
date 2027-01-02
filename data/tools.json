@@ -6569,5 +6569,14 @@
       }
     ],
     "added": "2026-12-31"
+  },
+  {
+    "name": "Lyrimuse",
+    "repo": "Yudaotor/lyrimuse",
+    "homepage": "https://yudaotor.github.io/lyrimuse/",
+    "category": "creator-media",
+    "description": "Word-synced lyrics for Apple Music, Spotify and 28 more Mac players, shown on the desktop, in the menu bar or under the notch.",
+    "license": "GPL-3.0",
+    "added": "2027-01-01"
   }
 ]
