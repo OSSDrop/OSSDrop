@@ -6380,5 +6380,20 @@
     "description": "Turn scripts into multi-speaker narration on an Apple silicon Mac and check the spoken words against the original text.",
     "license": "Apache-2.0",
     "added": "2027-01-01"
+  },
+  {
+    "name": "Rowfox",
+    "repo": "danielfullsite/rowfox",
+    "homepage": "https://danielfullsite.github.io/rowfox/",
+    "category": "developer-tools-cli",
+    "description": "Local CLI for analysts to catch missing rows and changed values in CSV exports even when totals match.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/danielfullsite/rowfox/blob/main/docs/xlsx-integrity.md"
+      }
+    ],
+    "added": "2027-01-01"
   }
 ]
