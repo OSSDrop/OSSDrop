@@ -6137,5 +6137,20 @@
       }
     ],
     "added": "2027-01-01"
+  },
+  {
+    "name": "Figaro",
+    "repo": "Metav-erse/figaro",
+    "homepage": "https://github.com/Metav-erse/figaro",
+    "category": "creator-media",
+    "description": "Figma Design plugin that creates editable cards and applies focused changes to selected layers from JSON recipes.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Metav-erse/figaro#readme"
+      }
+    ],
+    "added": "2027-01-02"
   }
 ]
