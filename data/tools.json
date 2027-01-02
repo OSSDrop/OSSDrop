@@ -6137,5 +6137,20 @@
       }
     ],
     "added": "2027-01-01"
+  },
+  {
+    "name": "Steam Wishlist Net ROI",
+    "repo": "xiaomo945/steam-wishlist-net-roi",
+    "homepage": "https://play.shouyou.me/tools/steam-wishlist-roi/",
+    "category": "creator-media",
+    "description": "Zero-dependency JS/TS formula and interactive browser calculator for Steam wishlist net revenue and indie game launch ROI.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://xiaomo945.github.io/steam-wishlist-net-roi/"
+      }
+    ],
+    "added": "2027-01-01"
   }
 ]
