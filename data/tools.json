@@ -6488,5 +6488,14 @@
       }
     ],
     "added": "2026-12-30"
+  },
+  {
+    "name": "Bazarr+",
+    "repo": "LavX/bazarr",
+    "homepage": "https://lavx.github.io/bazarr/",
+    "category": "creator-media",
+    "description": "Hard fork of Bazarr for self-hosted subtitle search, transcription, translation, editing and sync for movies, TV and sports.",
+    "license": "GPL-3.0",
+    "added": "2026-12-30"
   }
 ]
