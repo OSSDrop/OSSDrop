@@ -6137,5 +6137,20 @@
       }
     ],
     "added": "2027-01-01"
+  },
+  {
+    "name": "Ranking Evaluation Audit",
+    "repo": "eihabelradie/ranking-eval-audit",
+    "homepage": "https://github.com/eihabelradie/ranking-eval-audit",
+    "category": "developer-tools-cli",
+    "description": "Audit paired search and recommendation runs for candidate recall, judged coverage, and per-query changes.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/eihabelradie/ranking-eval-audit/discussions/18"
+      }
+    ],
+    "added": "2027-01-02"
   }
 ]
