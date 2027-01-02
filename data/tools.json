@@ -6395,5 +6395,20 @@
       }
     ],
     "added": "2027-01-01"
+  },
+  {
+    "name": "Figaro",
+    "repo": "Metav-erse/figaro",
+    "homepage": "https://github.com/Metav-erse/figaro",
+    "category": "creator-media",
+    "description": "Figma plugin that turns pasted AI-written JSON into an editable card or one-layer edit, with a preview before applying.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Metav-erse/figaro#readme"
+      }
+    ],
+    "added": "2027-01-02"
   }
 ]
