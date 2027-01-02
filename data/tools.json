@@ -4406,7 +4406,7 @@
     "repo": "matteocelani/quock",
     "homepage": "https://github.com/matteocelani/quock",
     "category": "ai-coding-agents",
-    "description": "Free iPhone app for chatting with Ollama Cloud models, with streaming replies and photo and PDF attachments.",
+    "description": "Privacy-first Ollama app for iPhone, iPad and Mac: small models run offline on the device, with Ollama Cloud for bigger ones.",
     "license": "MIT",
     "added": "2026-11-28"
   },
