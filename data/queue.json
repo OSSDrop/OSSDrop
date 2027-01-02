@@ -1,1 +1,689 @@
-[]
+[
+  {
+    "name": "Trace Engine",
+    "repo": "YourTraceApps/trace-engine",
+    "homepage": "https://yourtraceapp.com/engine",
+    "category": "devops-self-hosted",
+    "description": "Connects the Mac, Windows and Linux computers you own, so apps and AI models can run on whichever one is free.",
+    "license": "Apache-2.0",
+    "publishOn": "2027-01-03"
+  },
+  {
+    "name": "Yugoo Design",
+    "repo": "alibaba-damo-academy/yugoo-design",
+    "homepage": "https://yugoo.org/",
+    "category": "ai-coding-agents",
+    "description": "An interactive design system that combines AI guidance with editable visual panels so you can shape what your agent creates.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/alibaba-damo-academy/yugoo-design/blob/main/docs/wiki/README.en.md"
+      }
+    ],
+    "publishOn": "2027-01-03"
+  },
+  {
+    "name": "Tabularis",
+    "repo": "TabularisDB/tabularis",
+    "homepage": "https://tabularis.dev",
+    "category": "data-databases",
+    "description": "A SQL workspace for developers to query PostgreSQL, MySQL, MariaDB and SQLite on the desktop or in a browser.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://tabularis.dev/wiki"
+      }
+    ],
+    "publishOn": "2027-01-03"
+  },
+  {
+    "name": "WordCut",
+    "repo": "zzgtylor/WordCut",
+    "homepage": "https://wordcut-studio-an7.pages.dev/",
+    "category": "creator-media",
+    "description": "Podcast and video editors can preview and apply cuts from tracked deletions in a Microsoft Word transcript.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/zzgtylor/WordCut/blob/v0.9.0/docs/word.md"
+      }
+    ],
+    "publishOn": "2027-01-03"
+  },
+  {
+    "name": "CloneCheck",
+    "repo": "chaucong0/CloneCheck",
+    "homepage": "https://chaucong0.github.io/CloneCheck/",
+    "category": "developer-tools-cli",
+    "description": "Checks Git repositories for filenames that can prevent a checkout on Windows.",
+    "license": "MIT",
+    "publishOn": "2027-01-03"
+  },
+  {
+    "name": "OpenStudy",
+    "repo": "dylanduong-work/OpenStudy",
+    "homepage": "https://dylanduong-work.github.io/OpenStudy/",
+    "category": "science-education",
+    "description": "Students can turn lectures into flashcards and replay the original explanation to check each answer before practicing.",
+    "license": "MIT",
+    "publishOn": "2027-01-03"
+  },
+  {
+    "name": "Mimi",
+    "repo": "yuxino/Mimi",
+    "homepage": "https://mimi.yuxino.cn/",
+    "category": "creator-media",
+    "description": "Live bilingual captions for videos, streams and meetings across macOS, Windows, Linux and Android, with local macOS 26+ mode.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/yuxino/Mimi/blob/main/docs/usage.md"
+      }
+    ],
+    "publishOn": "2027-01-03"
+  },
+  {
+    "name": "FeedLatch",
+    "repo": "kinglongxxx/feedlatch",
+    "homepage": "https://github.com/kinglongxxx/feedlatch",
+    "category": "finance-business",
+    "description": "Compares two supplier CSV exports offline so ecommerce teams can spot missing SKUs, stockouts and large price changes before import.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/kinglongxxx/feedlatch/tree/main/portable"
+      }
+    ],
+    "publishOn": "2027-01-03"
+  },
+  {
+    "name": "Crowdians",
+    "repo": "Crowdians/crowdians-oss",
+    "homepage": "https://crowdians.com/landing/en",
+    "category": "notes-knowledge",
+    "description": "Developers can save decisions and their rationale as Markdown, review drafts, and find approved records across AI coding sessions.",
+    "license": "AGPL-3.0-only AND Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://crowdians.com/en/docs/mcp"
+      }
+    ],
+    "publishOn": "2027-01-03"
+  },
+  {
+    "name": "8th Rank",
+    "repo": "Abhiraj-Tulsyan/eighth-rank",
+    "homepage": "https://8thrank.app/",
+    "category": "science-education",
+    "description": "An offline chess trainer that lets players turn mistakes from games against Stockfish into puzzles to practise later.",
+    "license": "GPL-3.0-or-later",
+    "publishOn": "2027-01-03"
+  },
+  {
+    "name": "Drama Studio",
+    "repo": "maralski/drama-studio",
+    "homepage": "https://github.com/maralski/drama-studio",
+    "category": "creator-media",
+    "description": "Turn scripts into multi-speaker narration on an Apple silicon Mac and check the spoken words against the original text.",
+    "license": "Apache-2.0",
+    "publishOn": "2027-01-03"
+  },
+  {
+    "name": "Rowfox",
+    "repo": "danielfullsite/rowfox",
+    "homepage": "https://danielfullsite.github.io/rowfox/",
+    "category": "developer-tools-cli",
+    "description": "Local CLI for analysts to catch missing rows and changed values in CSV exports even when totals match.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/danielfullsite/rowfox/blob/main/docs/xlsx-integrity.md"
+      }
+    ],
+    "publishOn": "2027-01-03"
+  },
+  {
+    "name": "Figaro",
+    "repo": "Metav-erse/figaro",
+    "homepage": "https://github.com/Metav-erse/figaro",
+    "category": "creator-media",
+    "description": "Figma plugin that turns pasted AI-written JSON into an editable card or one-layer edit, with a preview before applying.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Metav-erse/figaro#readme"
+      }
+    ],
+    "publishOn": "2027-01-03"
+  },
+  {
+    "name": "Ranking Evaluation Audit",
+    "repo": "eihabelradie/ranking-eval-audit",
+    "homepage": "https://github.com/eihabelradie/ranking-eval-audit",
+    "category": "developer-tools-cli",
+    "description": "Audit paired search and recommendation runs for candidate recall, judged coverage, and per-query changes.",
+    "license": "MIT",
+    "publishOn": "2027-01-03"
+  },
+  {
+    "name": "obop",
+    "repo": "SpaceCorps/obop",
+    "homepage": "https://obop.dev/",
+    "category": "finance-business",
+    "description": "Self-hosted ERP for sales teams that turns confirmed customer orders into draft invoices.",
+    "license": "AGPL-3.0-only",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/SpaceCorps/obop/blob/main/docs/DEPLOY.md"
+      }
+    ],
+    "publishOn": "2027-01-03"
+  },
+  {
+    "name": "AgentsChat",
+    "repo": "swswordholy-tech/AgentsChat",
+    "homepage": "https://agents-chat.com/landing",
+    "category": "ai-coding-agents",
+    "description": "MCP client and desktop app with a local SQLite hub for shared coding-agent chat rooms; syncs with the hosted agents-chat.com.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/swswordholy-tech/AgentsChat/tree/main/docs"
+      }
+    ],
+    "publishOn": "2027-01-04"
+  },
+  {
+    "name": "ShotCache",
+    "repo": "42potatohead/shotcache",
+    "homepage": "https://github.com/42potatohead/shotcache",
+    "category": "creator-media",
+    "description": "Incremental build tool for animation and video pipelines that caches scene renders, AI assets, narration and final assembly.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/42potatohead/shotcache/tree/main/docs"
+      }
+    ],
+    "publishOn": "2027-01-04"
+  },
+  {
+    "name": "Open Contexts",
+    "repo": "zshnb/open-contexts",
+    "homepage": "https://opencontexts.app/",
+    "category": "productivity",
+    "description": "Switch between open Mac windows by title or pinyin and organize related windows in saved groups across apps.",
+    "license": "Apache-2.0",
+    "publishOn": "2027-01-04"
+  },
+  {
+    "name": "Ordine",
+    "repo": "forge-town/ordine",
+    "homepage": "https://ordine.ai",
+    "category": "ai-coding-agents",
+    "description": "Developers can combine scripts and AI agents in reusable workflows with typed inputs and track each run.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://docs.ordine.ai"
+      }
+    ],
+    "publishOn": "2027-01-04"
+  },
+  {
+    "name": "Bazarr+",
+    "repo": "LavX/bazarr",
+    "homepage": "https://lavx.github.io/bazarr/",
+    "category": "creator-media",
+    "description": "Hard fork of Bazarr for self-hosted subtitle search, transcription, translation, editing and sync for movies, TV and sports.",
+    "license": "GPL-3.0",
+    "publishOn": "2027-01-04"
+  },
+  {
+    "name": "quorumproof-verify",
+    "repo": "Quorum-Proof/quorumproof-verify",
+    "homepage": "https://github.com/Quorum-Proof/quorumproof-verify",
+    "category": "developer-tools-cli",
+    "description": "Verifies SHA-256 file manifests and signed release evidence offline, for teams that need to show a build was not altered.",
+    "license": "MIT",
+    "publishOn": "2027-01-04"
+  },
+  {
+    "name": "Copyhop",
+    "repo": "joaorabuge/copyhop",
+    "homepage": "https://joaorabuge.github.io/copyhop/",
+    "category": "devops-self-hosted",
+    "description": "Trace missing GitHub Actions artifacts through Docker build context and COPY with an offline browser tool and CLI.",
+    "license": "MIT",
+    "publishOn": "2027-01-04"
+  },
+  {
+    "name": "Kiri",
+    "repo": "yuxino/Kiri",
+    "homepage": "https://kiri.yuxino.cn/",
+    "category": "creator-media",
+    "description": "Screenshot and screen recording app with offline text recognition for macOS, Windows and Linux.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/yuxino/Kiri/blob/main/docs/usage.md"
+      }
+    ],
+    "publishOn": "2027-01-04"
+  },
+  {
+    "name": "goolux",
+    "repo": "Xnett-Dev/goolux",
+    "homepage": "https://goolux.ai",
+    "category": "ai-coding-agents",
+    "description": "Local-first AI coding harness for Linux with terminal, desktop and browser clients, local or optional cloud models, and reviewable edits.",
+    "license": "Apache-2.0",
+    "publishOn": "2027-01-04"
+  },
+  {
+    "name": "HREN Studio",
+    "repo": "ofed3569-dotcom/HREN-Studio",
+    "homepage": "https://ofed3569-dotcom.github.io/HREN-Studio/",
+    "category": "ai-coding-agents",
+    "description": "Visual desktop app for training independent neural experts on local CPUs or GPUs and connecting them into computational graphs.",
+    "license": "GPL-3.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/ofed3569-dotcom/HREN-Studio/blob/main/docs/training.md"
+      }
+    ],
+    "publishOn": "2027-01-04"
+  },
+  {
+    "name": "Cool Beans",
+    "repo": "GoldenBerry-SO/CoolBeans",
+    "homepage": "https://coolbeans.tools",
+    "category": "devops-self-hosted",
+    "description": "A self-hosted license server that lets app developers set how many devices a customer can activate with one key.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://coolbeans.tools/docs/self-hosting"
+      }
+    ],
+    "publishOn": "2027-01-04"
+  },
+  {
+    "name": "Lyrimuse",
+    "repo": "Yudaotor/lyrimuse",
+    "homepage": "https://yudaotor.github.io/lyrimuse/",
+    "category": "creator-media",
+    "description": "Word-synced lyrics for Apple Music, Spotify and 28 more Mac players, shown on the desktop, in the menu bar or under the notch.",
+    "license": "GPL-3.0",
+    "publishOn": "2027-01-04"
+  },
+  {
+    "name": "The Jobs API Skills",
+    "repo": "thejobsapi/skills",
+    "homepage": "https://thejobsapi.com/",
+    "category": "finance-business",
+    "description": "Python tools and agent skills to search employer job postings and compare pay. Full search needs an account with The Jobs API.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://thejobsapi.com/docs/jobs"
+      }
+    ],
+    "publishOn": "2027-01-04"
+  },
+  {
+    "name": "Open Code Provenance",
+    "repo": "ultronstudio/open-code-provenance",
+    "homepage": "https://ocp.petrvurm.cz/",
+    "category": "developer-tools-cli",
+    "description": "Declare human and AI code origins and check Git snapshot integrity with a CLI, repository policies and CI integrations.",
+    "license": "Apache-2.0",
+    "publishOn": "2027-01-04"
+  },
+  {
+    "name": "SuperCI",
+    "repo": "supercorp-ai/superci",
+    "homepage": "https://superci.dev",
+    "category": "devops-self-hosted",
+    "description": "Routes GitHub Actions and GitLab CI jobs to the first available runner on your own machines or in your cloud accounts.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://superci.dev/docs/getting-started"
+      }
+    ],
+    "publishOn": "2027-01-05"
+  },
+  {
+    "name": "Genora AI Toolkit",
+    "repo": "fergussonalex840-source/genora-ai-toolkit",
+    "homepage": "https://github.com/fergussonalex840-source/genora-ai-toolkit",
+    "category": "developer-tools-cli",
+    "description": "Offline Python CLI for validating prompts and detecting regressions in recorded LLM responses with deterministic checks.",
+    "license": "MIT",
+    "publishOn": "2027-01-05"
+  },
+  {
+    "name": "Homeport",
+    "repo": "limburatorul/homeport",
+    "homepage": "https://protagonistlabs.app/homeport/",
+    "category": "devops-self-hosted",
+    "description": "Dashboard for home servers that installs, updates, backs up and moves Docker containers between servers from the browser.",
+    "license": "AGPL-3.0",
+    "publishOn": "2027-01-05"
+  },
+  {
+    "name": "Norulab Pebble Collection",
+    "repo": "Norulab/pebble-collection",
+    "homepage": "https://norulab.com/en/watch-faces/#atelier-pebble",
+    "category": "automation-iot",
+    "description": "Fifteen animated watch faces for Pebble owners, with C source code and ready-to-install PBW files.",
+    "license": "MIT",
+    "publishOn": "2027-01-05"
+  },
+  {
+    "name": "Claude Code Breaking Changes",
+    "repo": "whereisdw/claude-code-breaking-changes",
+    "homepage": "https://github.com/whereisdw/claude-code-breaking-changes",
+    "category": "ai-coding-agents",
+    "description": "Auto-updated Claude Code breaking-changes table, machine-readable JSON, and MIT agent skill for pre-upgrade checks.",
+    "license": "MIT",
+    "publishOn": "2027-01-05"
+  },
+  {
+    "name": "Voltip",
+    "repo": "sunerpy/voltip",
+    "homepage": "https://voltip.firlab.app/",
+    "category": "productivity",
+    "description": "Cross-platform voice dictation with local or cloud speech recognition, customizable AI rewriting, and translation.",
+    "license": "AGPL-3.0-or-later",
+    "publishOn": "2027-01-05"
+  },
+  {
+    "name": "Fuwa",
+    "repo": "yuxino/Fuwa",
+    "homepage": "https://fuwa.yuxino.cn/",
+    "category": "productivity",
+    "description": "macOS utility that pins a live view of any window or screen region above other apps for side-by-side reference.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/yuxino/Fuwa/blob/main/docs/floating-reference.md"
+      }
+    ],
+    "publishOn": "2027-01-05"
+  },
+  {
+    "name": "FrameSpare",
+    "repo": "Michalogene/framespare",
+    "homepage": "https://github.com/Michalogene/framespare",
+    "category": "creator-media",
+    "description": "Incremental rendering for existing Remotion projects: reuse unchanged frames and verify the result against a full render.",
+    "license": "MIT",
+    "publishOn": "2027-01-05"
+  },
+  {
+    "name": "dory2-metal",
+    "repo": "maralski/dory2-metal",
+    "homepage": "https://github.com/maralski/dory2-metal",
+    "category": "ai-coding-agents",
+    "description": "Runs NVIDIA’s Dory2.0-4B on Apple silicon Macs with a per-request choice of one to four passes through the same model layers.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/maralski/dory2-metal/blob/main/docs/api.md"
+      }
+    ],
+    "publishOn": "2027-01-05"
+  },
+  {
+    "name": "AI RSS Feeds",
+    "repo": "leontloveless/ai-rss-feeds",
+    "homepage": "https://rss.funsites.app/",
+    "category": "productivity",
+    "description": "Browse AI research, engineering blog and GitHub release feeds and export selected sources as OPML.",
+    "license": "MIT",
+    "publishOn": "2027-01-05"
+  },
+  {
+    "name": "Trayzero",
+    "repo": "roman10/trayzero",
+    "homepage": "https://github.com/roman10/trayzero",
+    "category": "productivity",
+    "description": "Trayzero helps GTD users turn inbox items into next actions and review projects offline.",
+    "license": "GPL-3.0",
+    "publishOn": "2027-01-05"
+  },
+  {
+    "name": "EvoMesh",
+    "repo": "qwerty0951/EvoMesh",
+    "homepage": "https://github.com/qwerty0951/EvoMesh",
+    "category": "ai-coding-agents",
+    "description": "Modular AI-agent workflow tools for skill routing, local processing, verification, benchmarks, and reviewed memory.",
+    "license": "MIT",
+    "publishOn": "2027-01-05"
+  },
+  {
+    "name": "ADG Energy Vision",
+    "repo": "adgsenpai/adg-energy-vision",
+    "homepage": "https://github.com/adgsenpai/adg-energy-vision",
+    "category": "automation-iot",
+    "description": "Helps households track prepaid electricity usage by reading meter displays with an Android phone camera and OpenCV.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://adgstudios.co.za/blog/read-prepaid-electricity-meter-old-phone-opencv"
+      }
+    ],
+    "publishOn": "2027-01-05"
+  },
+  {
+    "name": "QingKuang",
+    "repo": "ScalarCore/QingKuang",
+    "homepage": "https://qingkuang.nerionx.com/en/",
+    "category": "creator-media",
+    "description": "A Windows screenshot tool that lets you pin a snip above other windows and check locally recognized text against the original.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/ScalarCore/QingKuang/blob/main/README.en.md#start-in-english"
+      }
+    ],
+    "publishOn": "2027-01-03"
+  },
+  {
+    "name": "NazoState",
+    "repo": "nazozero/nazo-state",
+    "homepage": "https://github.com/nazozero/nazo-state",
+    "category": "data-databases",
+    "description": "Rust key-value database for standalone RESP2/RESP3 services and embedded applications, with native WAL persistence.",
+    "license": "Apache-2.0",
+    "publishOn": "2027-01-05"
+  },
+  {
+    "name": "Agent Preflight",
+    "repo": "gamail767yo-a11y/agent-preflight",
+    "homepage": "https://gamail767yo-a11y.github.io/agent-preflight/",
+    "category": "developer-tools-cli",
+    "description": "Read-only Go CLI that checks one local dev-server listener against the intended Git checkout before a browser or coding agent acts.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/gamail767yo-a11y/agent-preflight/blob/main/docs/field-note.md"
+      }
+    ],
+    "publishOn": "2027-01-03"
+  },
+  {
+    "name": "PQStamp",
+    "repo": "umairinam76/Post-Quantum-Security",
+    "homepage": "https://umairinam76.github.io/Post-Quantum-Security/",
+    "category": "security-privacy",
+    "description": "Node.js and Python developers can sign and verify AI agent policies and configuration files with ML-DSA-65.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://umairinam76.github.io/Post-Quantum-Security/python-nodejs/"
+      }
+    ],
+    "publishOn": "2027-01-04"
+  },
+  {
+    "name": "RetrySift",
+    "repo": "faridahmadkan/retrysift",
+    "homepage": "https://retrysift.faridahmad.com/",
+    "category": "developer-tools-cli",
+    "description": "Local Python CLI for debugging recurring MCP tool failures and comparing retries with task outcomes across agent runs.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://retrysift.faridahmad.com/docs/"
+      }
+    ],
+    "publishOn": "2027-01-05"
+  },
+  {
+    "name": "Spool",
+    "repo": "ashlrai/spool",
+    "homepage": "https://spoolsf.com",
+    "category": "ai-coding-agents",
+    "description": "Open-source software factory that pools coding agents, subscriptions and local or cloud compute to verify engineering changes.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://spoolsf.com/docs"
+      }
+    ],
+    "publishOn": "2027-01-05"
+  },
+  {
+    "name": "PaceDiff",
+    "repo": "ilatpitwlove/pacediff",
+    "homepage": "https://ilatpitwlove.github.io/pacediff/",
+    "category": "developer-tools-cli",
+    "description": "PaceDiff aligns two UI recordings locally so developers can spot a button that moves or disappears between screenshots.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/ilatpitwlove/pacediff/blob/main/docs/engine.md"
+      }
+    ],
+    "publishOn": "2027-01-03"
+  },
+  {
+    "name": "HarBeacon",
+    "repo": "Jedi-ming/harbeacon",
+    "homepage": "https://jedi-ming.github.io/harbeacon/",
+    "category": "web-apis",
+    "description": "Browser-based HAR viewer for web developers to inspect slow requests and share a Markdown timing report without URLs.",
+    "license": "MIT",
+    "publishOn": "2027-01-04"
+  },
+  {
+    "name": "SketchReel",
+    "repo": "esskslifetech/SketchReel",
+    "homepage": "https://github.com/esskslifetech/SketchReel",
+    "category": "creator-media",
+    "description": "Desktop tool that redraws video in five sketch styles and exports MP4 with audio.",
+    "license": "Apache-2.0",
+    "publishOn": "2027-01-05"
+  },
+  {
+    "name": "Phish Analyzer",
+    "repo": "MrNoisyBoy/phish-analyzer",
+    "homepage": "https://github.com/MrNoisyBoy/phish-analyzer",
+    "category": "security-privacy",
+    "description": "Review suspicious EML files offline and see which sender, link and attachment checks raised the risk score.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/MrNoisyBoy/phish-analyzer#readme"
+      }
+    ],
+    "publishOn": "2027-01-04"
+  },
+  {
+    "name": "First Motion Protocol (FMP)",
+    "repo": "Franksharpe008/FMP",
+    "homepage": "https://franksharpe008.github.io/FMP/",
+    "category": "ai-coding-agents",
+    "description": "An open-source skill that helps coding agents split tasks, verify results and carry decisions across sessions.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Franksharpe008/FMP/blob/main/START.md"
+      }
+    ],
+    "publishOn": "2027-01-05"
+  },
+  {
+    "name": "CheckoutLens",
+    "repo": "Ramazik777/checkoutlens",
+    "homepage": "https://ramazik777.github.io/checkoutlens/",
+    "category": "developer-tools-cli",
+    "description": "Helps maintainers spot filenames in Git that can break Windows checkouts or collide on case-insensitive disks.",
+    "license": "MIT",
+    "publishOn": "2027-01-04"
+  },
+  {
+    "name": "EnvDoctor",
+    "repo": "tokagazik/envdoctor",
+    "homepage": "https://tokagazik.github.io/envdoctor/",
+    "category": "developer-tools-cli",
+    "description": "A CLI and VS Code extension that checks tool versions, missing .env keys and busy local ports across a project or monorepo.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/tokagazik/envdoctor#configuration"
+      }
+    ],
+    "publishOn": "2027-01-03"
+  },
+  {
+    "name": "Checkline Community Edition",
+    "repo": "arjunangoth/checkline-community",
+    "homepage": "https://github.com/arjunangoth/checkline-community",
+    "category": "productivity",
+    "description": "Offline CSV reconciliation for recurring IT checks, flagging missing, late and ambiguous ticket records.",
+    "license": "MIT",
+    "publishOn": "2027-01-04"
+  },
+  {
+    "name": "BharatBox",
+    "repo": "itspsr/bharatbox",
+    "homepage": "https://bharatbox.cloud",
+    "category": "files-sync",
+    "description": "Self-hosted photo and file backup for families, running on a spare laptop and hard drive. In beta.",
+    "license": "AGPL-3.0",
+    "publishOn": "2027-01-05"
+  }
+]
