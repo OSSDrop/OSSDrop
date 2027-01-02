@@ -6578,5 +6578,20 @@
     "description": "Word-synced lyrics for Apple Music, Spotify and 28 more Mac players, shown on the desktop, in the menu bar or under the notch.",
     "license": "GPL-3.0",
     "added": "2027-01-01"
+  },
+  {
+    "name": "The Jobs API Skills",
+    "repo": "thejobsapi/skills",
+    "homepage": "https://thejobsapi.com/",
+    "category": "finance-business",
+    "description": "Python tools and agent skills to search employer job postings and compare pay. Full search needs an account with The Jobs API.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://thejobsapi.com/docs/jobs"
+      }
+    ],
+    "added": "2027-01-01"
   }
 ]
