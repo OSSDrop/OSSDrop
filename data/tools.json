@@ -6143,7 +6143,7 @@
     "repo": "Metav-erse/figaro",
     "homepage": "https://github.com/Metav-erse/figaro",
     "category": "creator-media",
-    "description": "Figma Design plugin that creates editable cards and applies focused changes to selected layers from JSON recipes.",
+    "description": "Ask your AI to design a card or edit a layer, then apply its instructions in Figma as native editable layers.",
     "license": "MIT",
     "links": [
       {
