@@ -6515,5 +6515,20 @@
     "description": "Trace missing GitHub Actions artifacts through Docker build context and COPY with an offline browser tool and CLI.",
     "license": "MIT",
     "added": "2026-12-31"
+  },
+  {
+    "name": "Kiri",
+    "repo": "yuxino/Kiri",
+    "homepage": "https://kiri.yuxino.cn/",
+    "category": "creator-media",
+    "description": "Screenshot and screen recording app with offline text recognition for macOS, Windows and Linux.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/yuxino/Kiri/blob/main/docs/usage.md"
+      }
+    ],
+    "added": "2026-12-31"
   }
 ]
