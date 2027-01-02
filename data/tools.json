@@ -6662,5 +6662,20 @@
     "description": "Cross-platform voice dictation with local or cloud speech recognition, customizable AI rewriting, and translation.",
     "license": "AGPL-3.0-or-later",
     "added": "2026-12-31"
+  },
+  {
+    "name": "Fuwa",
+    "repo": "yuxino/Fuwa",
+    "homepage": "https://fuwa.yuxino.cn/",
+    "category": "productivity",
+    "description": "macOS utility that pins a live view of any window or screen region above other apps for side-by-side reference.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/yuxino/Fuwa/blob/main/docs/floating-reference.md"
+      }
+    ],
+    "added": "2026-12-31"
   }
 ]
