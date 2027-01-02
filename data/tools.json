@@ -6269,5 +6269,20 @@
       }
     ],
     "added": "2026-12-29"
+  },
+  {
+    "name": "Tabularis",
+    "repo": "TabularisDB/tabularis",
+    "homepage": "https://tabularis.dev",
+    "category": "data-databases",
+    "description": "A SQL workspace for developers to query PostgreSQL, MySQL, MariaDB and SQLite on the desktop or in a browser.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://tabularis.dev/wiki"
+      }
+    ],
+    "added": "2026-12-30"
   }
 ]
