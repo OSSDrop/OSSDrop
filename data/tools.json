@@ -6137,5 +6137,20 @@
       }
     ],
     "added": "2027-01-01"
+  },
+  {
+    "name": "The Jobs API Skills",
+    "repo": "thejobsapi/skills",
+    "homepage": "https://thejobsapi.com/",
+    "category": "finance-business",
+    "description": "Python tools and agent skills help job seekers search employer postings and compare pay by city, currency and pay period.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://thejobsapi.com/docs/jobs"
+      }
+    ],
+    "added": "2027-01-01"
   }
 ]
