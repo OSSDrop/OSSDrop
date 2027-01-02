@@ -6137,5 +6137,113 @@
       }
     ],
     "added": "2027-01-01"
+  },
+  {
+    "name": "itwalks",
+    "repo": "abdumutalipabay0/itwalks",
+    "homepage": "https://abdumutalipabay0.github.io/itwalks/",
+    "category": "science-education",
+    "description": "3D-printable robot dog for makers with hobby servos: parts, picture guide and ESP32 program, with a walk found in simulation.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/abdumutalipabay0/itwalks/blob/main/dog/build.md"
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "name": "UseAITools LLMs.txt & GEO Auditor",
+    "repo": "xiaomo945/ai-seo-llms-txt-geo-auditor",
+    "homepage": "https://useaitools.me/audit/",
+    "category": "web-apis",
+    "description": "Open-source CLI auditor checking /llms.txt structure, Markdown content negotiation, JSON-LD @graph, and AI crawler robots.txt rules.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://xiaomo945.github.io/ai-seo-llms-txt-geo-auditor/"
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "name": "Codex Decision Tree",
+    "repo": "1ring2rta/codex-decision-tree",
+    "homepage": "https://1ring2rta.github.io/codex-decision-tree/",
+    "category": "ai-coding-agents",
+    "description": "Review and edit the choices Codex CLI made in your session, then follow their dependencies to see which work needs revision.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/1ring2rta/codex-decision-tree/blob/main/docs/guide.md"
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "name": "RepoReady",
+    "repo": "ozgungul09/RepoReady",
+    "homepage": "https://ozgungul09.github.io/RepoReady/",
+    "category": "developer-tools-cli",
+    "description": "Helps maintainers spot README setup gaps and filename collisions in a browser or GitHub Actions pull request summary.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/ozgungul09/RepoReady#github-action"
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "name": "WorkflowXRay",
+    "repo": "jaimecab/WorkflowXRay",
+    "homepage": "https://jaimecab.github.io/WorkflowXRay/",
+    "category": "devops-self-hosted",
+    "description": "Inspect GitHub Actions job dependencies and matrix combinations to estimate runner costs before a push.",
+    "license": "Apache-2.0",
+    "added": "2027-01-02"
+  },
+  {
+    "name": "TidyStage",
+    "repo": "scweos/TidyStage",
+    "homepage": "https://scweos.github.io/TidyStage/",
+    "category": "files-sync",
+    "description": "A local file manager that lets you choose which duplicate files to keep and undo a whole batch of moves.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/scweos/TidyStage/blob/main/docs/engineering.md"
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "name": "FreeSeek",
+    "repo": "WikG1018/FreeSeekApp",
+    "homepage": "https://wikg1018.github.io/FreeSeekApp/en/",
+    "category": "ai-coding-agents",
+    "description": "Bring-your-own-key AI chat client for Android, Windows and web with conversation import and multi-character narration.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/WikG1018/FreeSeekApp/blob/master/docs/README.md"
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "name": "PeelCSS",
+    "repo": "Anthony-Pan/peelcss",
+    "homepage": "https://anthony-pan.github.io/peelcss/",
+    "category": "developer-tools-cli",
+    "description": "Helps frontend developers reduce HTML and CSS to a test case that fails at one viewport width and passes at another.",
+    "license": "MIT",
+    "added": "2027-01-02"
   }
 ]
