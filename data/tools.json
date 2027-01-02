@@ -6137,5 +6137,20 @@
       }
     ],
     "added": "2027-01-01"
+  },
+  {
+    "name": "EnvDoctor",
+    "repo": "tokagazik/envdoctor",
+    "homepage": "https://tokagazik.github.io/envdoctor/",
+    "category": "developer-tools-cli",
+    "description": "A CLI and VS Code extension that checks tool versions, missing .env keys and busy local ports across a project or monorepo.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/tokagazik/envdoctor#configuration"
+      }
+    ],
+    "added": "2027-01-02"
   }
 ]
