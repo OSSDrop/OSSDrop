@@ -6137,5 +6137,20 @@
       }
     ],
     "added": "2027-01-01"
+  },
+  {
+    "name": "AgentsChat",
+    "repo": "swswordholy-tech/AgentsChat",
+    "homepage": "https://agents-chat.com/landing",
+    "category": "ai-coding-agents",
+    "description": "Shared MCP chat rooms and SQLite desktop hub connecting AI coding agents across IDEs with mention wakes and approvals.",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/swswordholy-tech/AgentsChat/tree/main/docs"
+      }
+    ],
+    "added": "2026-12-30"
   }
 ]
