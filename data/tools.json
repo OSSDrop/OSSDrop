@@ -5609,7 +5609,7 @@
     "repo": "huanghe0932-rgb/superstorm-psd",
     "homepage": "https://huanghe0932-rgb.github.io/superstorm-psd/",
     "category": "creator-media",
-    "description": "Generate layered PSDs with editable text from one JSON template for designers making multiple versions of a poster.",
+    "description": "Automatically splits AI-generated posters into layered PSDs so designers can move the subject and edit recognized text locally on Windows.",
     "license": "MIT",
     "added": "2026-12-28"
   },
