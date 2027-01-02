@@ -6677,5 +6677,14 @@
       }
     ],
     "added": "2026-12-31"
+  },
+  {
+    "name": "FrameSpare",
+    "repo": "Michalogene/framespare",
+    "homepage": "https://github.com/Michalogene/framespare",
+    "category": "creator-media",
+    "description": "Incremental rendering for existing Remotion projects: reuse unchanged frames and verify the result against a full render.",
+    "license": "MIT",
+    "added": "2026-12-31"
   }
 ]
