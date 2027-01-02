@@ -1,14 +1,5 @@
 [
   {
-    "name": "BloodKit",
-    "repo": "z99wE/BloodKit",
-    "homepage": "https://www.npmjs.com/package/@viktosou/bloodkit",
-    "category": "developer-tools-cli",
-    "description": "Packages Blood-language code as WebAssembly npm modules with JS/TS bindings, ABI checks, Vite integration and CI release checks.",
-    "license": "MIT",
-    "publishOn": "2027-01-02"
-  },
-  {
     "name": "itwalks",
     "repo": "abdumutalipabay0/itwalks",
     "homepage": "https://abdumutalipabay0.github.io/itwalks/",
