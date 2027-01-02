@@ -6317,5 +6317,20 @@
     "description": "Students can turn lectures into flashcards and replay the original explanation to check each answer before practicing.",
     "license": "MIT",
     "added": "2026-12-31"
+  },
+  {
+    "name": "Mimi",
+    "repo": "yuxino/Mimi",
+    "homepage": "https://mimi.yuxino.cn/",
+    "category": "creator-media",
+    "description": "Live bilingual captions for videos, streams and meetings across macOS, Windows, Linux and Android, with local macOS 26+ mode.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/yuxino/Mimi/blob/main/docs/usage.md"
+      }
+    ],
+    "added": "2026-12-31"
   }
 ]
