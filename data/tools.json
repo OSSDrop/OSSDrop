@@ -6137,5 +6137,14 @@
       }
     ],
     "added": "2027-01-01"
+  },
+  {
+    "name": "Open Code Provenance",
+    "repo": "ultronstudio/open-code-provenance",
+    "homepage": "https://ocp.petrvurm.cz/",
+    "category": "developer-tools-cli",
+    "description": "Declare human and AI code origins and check Git snapshot integrity with a CLI, repository policies and CI integrations.",
+    "license": "Apache-2.0",
+    "added": "2027-01-02"
   }
 ]
