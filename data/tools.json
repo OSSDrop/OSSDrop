@@ -6137,5 +6137,20 @@
       }
     ],
     "added": "2027-01-01"
+  },
+  {
+    "name": "First Motion Protocol (FMP)",
+    "repo": "Franksharpe008/FMP",
+    "homepage": "https://franksharpe008.github.io/FMP/",
+    "category": "ai-coding-agents",
+    "description": "An open-source skill that helps coding agents split tasks, verify results and carry decisions across sessions.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/Franksharpe008/FMP/blob/main/START.md"
+      }
+    ],
+    "added": "2027-01-02"
   }
 ]
