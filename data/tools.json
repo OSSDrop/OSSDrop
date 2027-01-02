@@ -6245,5 +6245,14 @@
     "description": "Helps frontend developers reduce HTML and CSS to a test case that fails at one viewport width and passes at another.",
     "license": "MIT",
     "added": "2027-01-02"
+  },
+  {
+    "name": "superblood",
+    "repo": "yanstd888/superblood",
+    "homepage": "https://yanstd.dev/superblood/",
+    "category": "ai-coding-agents",
+    "description": "Pre-alpha coding-agent harness for small API quotas: 429 fallback, scope-lock, secret redaction, Telegram approvals.",
+    "license": "MIT",
+    "added": "2027-01-02"
   }
 ]
